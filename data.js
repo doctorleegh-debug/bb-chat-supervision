@@ -26515,8 +26515,8 @@ window.SUPERVISION_DATA = {
                 "country": "JP",
                 "procedure": "주름 보톡스·특수부위 보톡스",
                 "category": "가격",
-                "verdict": "normal",
-                "reason": "미간·턱끝은 주름 보톡스, 콧볼·입꼬리는 특수부위 보톡스로 나눠 브랜드별 1부위 가격을 안내했다. 수가표 10의 주름 보톡스(국산 32,900원·코어 42,900원·제오민 77,000원·앨러간 99,000원)와 특수부위(46,900원·60,000원·110,000원·143,000원) 금액, 부위 구분과 같다.",
+                "verdict": "fix",
+                "reason": "안내한 주름 보톡스와 특수부위 보톡스의 브랜드별 1부위 금액은 수가표와 같다. 다만 가이드 06은 마지막 예약 시간을 평일 19:30, 토요일·일요일 15:30으로 안내하는데 담당자는 일반 예약 접수 시간을 평일 10:00~19:00, 토일 10:00~16:00으로 안내했다.",
                 "questionDate": "2026-11-22",
                 "finalReplyDate": "2026-11-23",
                 "customer": [
@@ -26542,7 +26542,8 @@ window.SUPERVISION_DATA = {
                 "recordIds": [
                   "G-20261122-N1124-001"
                 ],
-                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1914103214&range=A4:Q4"
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1914103214&range=A4:Q4",
+                "severity": "confirmed"
               },
               {
                 "kind": "inflow",
@@ -50558,8 +50559,8 @@ window.SUPERVISION_DATA = {
                 "country": "JP",
                 "procedure": "미간 보톡스",
                 "category": "방문·예약 문의",
-                "verdict": "normal-ops",
-                "reason": "26일 미간 보톡스 방문을 희망하자 예약 접수 시간과 이름·생년월일·희망 시술·방문 일시를 회신하는 예약 양식을 안내했다. 가이드11의 일본어 예약 양식과 같은 항목이다.",
+                "verdict": "fix",
+                "reason": "가이드 11과 같은 예약 양식을 안내했다. 다만 가이드 06은 마지막 예약 시간을 평일 19:30, 토요일·일요일 15:30으로 안내하는데 담당자는 일반 예약 접수 시간을 평일 10:00~19:00, 토일 10:00~16:00으로 안내했다.",
                 "questionDate": "2026-11-14",
                 "finalReplyDate": "2026-11-14",
                 "customer": [
@@ -50576,7 +50577,8 @@ window.SUPERVISION_DATA = {
                     "ko": "저희 병원의 예약 접수 시간은 평일 10:00~19:00, 토요일·일요일 10:00~16:00입니다✨\n\n예약하실 때는 아래 양식을 작성하여 회신해 주세요✨\n\n1. 이름(로마자):\n2. 생년월일:\n3. 희망 시술:\n4. 희망 방문 일시:\n\n또한 궁금한 시술이나 문의 사항이 있으시면 언제든지 편하게 말씀해 주세요💗"
                   }
                 ],
-                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=368476573&range=A3:Q3"
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=368476573&range=A3:Q3",
+                "severity": "confirmed"
               },
               {
                 "id": "G-20261114-N1115-G003",
@@ -65300,8 +65302,8 @@ window.SUPERVISION_DATA = {
                 "country": "JP",
                 "procedure": "사각턱 보톡스",
                 "category": "브랜드별 가격",
-                "verdict": "normal",
-                "reason": "사각턱 보톡스50유닛 국산43,500원·코어톡스73,700원·제오민143,000원·앨러간197,000원 안내는 수가표17의 같은 브랜드·용량 금액과 같다. 별도로 다시 보낸 답변에서 예약 접수 시간을 평일10~19시·주말10~16시로 안내했다.",
+                "verdict": "fix",
+                "reason": "사각턱 보톡스 50유닛의 국산 43,500원·코어톡스 73,700원·제오민 143,000원·앨러간 197,000원은 수가표 17과 같다. 다만 가이드 06은 마지막 예약 시간을 평일 19:30, 토요일·일요일 15:30으로 안내하는데 담당자는 마지막 답변에서도 일반 예약 접수 시간을 평일 10:00~19:00, 토일 10:00~16:00으로 안내했다.",
                 "questionDate": "2026-11-09",
                 "finalReplyDate": "2026-11-09",
                 "customer": [
@@ -65326,7 +65328,8 @@ window.SUPERVISION_DATA = {
                     "ko": "안녕하세요😊💗\n\n저희 병원의 가격표이니 참고해 주세요✨\n\n또한 사각턱 보톡스(50단위 기준)의 가격은 다음과 같습니다.\n\n한국산：43,500원\n코어톡스：73,700원\n제오민：143,000원\n앨러간：197,000원\n\n저희 병원의 예약 접수 시간은 평일10:00〜19:00, 토요일·일요일10:00〜16:00입니다.\n\n그 밖에도 관심 있는 시술이나 궁금한 점이 있으시면 언제든 편하게 상담해 주세요🌸"
                   }
                 ],
-                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1633186735&range=A114:N114"
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1633186735&range=A114:N114",
+                "severity": "confirmed"
               },
               {
                 "id": "G-20261109-T007",
@@ -104308,7 +104311,7 @@ window.SUPERVISION_DATA = {
                 "procedure": "측두근·사각턱·침샘 보톡스",
                 "category": "가격·예약",
                 "verdict": "normal",
-                "reason": "AI 자동응답이 안내한 국산 사각턱+침샘 99,000원과 국산 측두근 77,000원, 합계 176,000원(부가세 포함)은 수가표 10의 같은 금액과 같다. 이어 고객이 원한 12월 2일 수요일 오후 7시 예약을 접수 양식과 예약 확정 안내로 마쳤다.",
+                "reason": "AI 자동응답이 안내한 국산 사각턱+침샘 99,000원은 수가표 17 홈페이지장바구니 시트의 침샘+사각턱B/국산 VAT 후 금액과 같고, 국산 측두근 77,000원은 수가표 17의 침샘or측두근B/국산/50u VAT 후 금액과 같아 합계 176,000원(부가세 포함)도 맞다. 이어 고객이 원한 12월 2일 수요일 오후 7시 예약을 접수 양식과 예약 확정 안내로 마쳤다.",
                 "questionDate": "2026-11-30",
                 "finalReplyDate": "2026-11-30",
                 "customer": [
