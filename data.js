@@ -200937,9 +200937,8 @@ window.SUPERVISION_DATA = {
                 "country": null,
                 "procedure": "엑소좀, LDM",
                 "category": "가격 안내",
-                "verdict": "fix",
-                "severity": "confirmed",
-                "reason": "직원은 LDM(20분)을 154,000원이라고 안내했는데 수가표 10·17의 LDM리프팅 20분 1회는 VAT 후 143,000원이다. 엑소좀 121,000원은 수가표 17의 앰플 엑소좀 금액과 같아 합계는 275,000원이 아니라 264,000원이다.",
+                "verdict": "followup",
+                "reason": "LDM 20분 154,000원과 엑소좀 121,000원을 합해 275,000원으로 안내해 합계 계산은 맞다. 수가표 17은 LDM 리프팅 20분 1회 금액을 VAT 전 130,000원·VAT 후 143,000원으로 구분하고 있는데, 안내한 154,000원의 부가세 포함 여부와 적용 가격 기준은 알리지 않았다.",
                 "questionDate": "2026-12-01",
                 "finalReplyDate": "2026-12-01",
                 "customer": [
