@@ -1,7 +1,7 @@
 window.SUPERVISION_DATA = {
   "meta": {
     "title": "뷰티블라썸 상담 품질 감독",
-    "updatedAt": "2026-12-02T00:16:44.319Z",
+    "updatedAt": "2026-12-03T00:58:57.446Z",
     "timeZone": "Asia/Seoul",
     "sheetUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit",
     "schedule": {
@@ -37,34 +37,34 @@ window.SUPERVISION_DATA = {
         "id": "gangnamunni",
         "name": "강남언니",
         "status": "report-partial",
-        "checkedAt": "2026-12-01T23:28:39.834Z",
+        "checkedAt": "2026-12-03T00:35:24.537Z",
         "accountVerified": true,
         "inboxVerified": true,
-        "auditDate": "2026-12-01",
-        "summary": "2026-12-01 · 확인한 상담 24건 · 지적 2건",
+        "auditDate": "2026-12-02",
+        "summary": "2026-12-02 · 확인한 상담 33건 · 지적 2건",
         "limit": "대화 본문을 확보한 상담만 포함합니다."
       },
       {
         "id": "kakao-clinic",
         "name": "카카오톡(병원계정)",
         "status": "report-partial",
-        "checkedAt": "2026-12-01T23:29:04.842Z",
+        "checkedAt": "2026-12-03T00:35:35.182Z",
         "accountVerified": true,
         "inboxVerified": true,
-        "auditDate": "2026-12-01",
-        "summary": "2026-12-01 · 확인한 상담 35건 · 지적 5건",
+        "auditDate": "2026-12-02",
+        "summary": "2026-12-02 · 확인한 상담 23건 · 지적 2건",
         "limit": "대화 본문을 확보한 상담만 포함합니다."
       },
       {
         "id": "babitalk",
         "name": "바비톡",
-        "status": "completed-noactivity",
-        "checkedAt": "2026-12-01T23:23:22.325Z",
+        "status": "report-partial",
+        "checkedAt": "2026-12-03T00:31:05.306Z",
         "accountVerified": true,
         "inboxVerified": true,
-        "auditDate": "2026-12-01",
-        "summary": "2026-12-01 상담 0개·메시지 0건의 당일 활동 없음 확인 기록",
-        "limit": "검수 범위: 해외 채팅상담 전체 16방과 5개 언어 목록을 끝까지 확인했다. 12월 1일 상담 0건을 기록했고 지적은 0건이다. 12월 1일에 추가 활동은 없었다. 12월 2일에 읽지 않은 새 채팅 메시지가 있는 1방은 열지 않았다. 실제 확인한 점검 범위에 한정하며, 상시 즉시 감시·푸시 수신은 검증되지 않았습니다."
+        "auditDate": "2026-12-02",
+        "summary": "2026-12-02 · 확인한 상담 1건 · 지적 1건",
+        "limit": "대화 본문을 확보한 상담만 포함합니다."
       }
     ]
   },
@@ -568,6 +568,2320 @@ window.SUPERVISION_DATA = {
       "days": [
         {
           "platform": "gangnamunni",
+          "date": "2026-12-02",
+          "status": "partial",
+          "auditState": "source-availability-partial",
+          "checkedAt": "2026-12-03T00:35:24.537Z",
+          "qaAuditCheckedAt": "2026-12-03T00:35:24.537Z",
+          "cutoffAt": "2026-12-02T23:59:59+09:00",
+          "eligibleRooms": null,
+          "messageCount": null,
+          "customerMessages": null,
+          "staffMessages": null,
+          "autoMessages": null,
+          "systemMessages": null,
+          "deletedMessages": null,
+          "reviewedRooms": 27,
+          "verdicts": null,
+          "countries": [],
+          "cases": [],
+          "casesComplete": false,
+          "reviewEntries": [],
+          "conversations": [],
+          "issues": [],
+          "followUps": [],
+          "reviewScope": "전체 상태 목록에서 12월 2일 마지막 활동 방 34곳을 확인했다. 이번에 읽은 방 중 30곳에서 이 날짜의 메시지를 확인했으며 상담 33건을 기록했고 지적은 2건이다. 답변 전 새 채팅 메시지 4곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다.",
+          "availabilityCoverage": {
+            "targetDate": "2026-12-02",
+            "observedAt": "2026-12-03T00:35:24.537Z",
+            "evidenceScope": "native-safe-body-subset",
+            "providerDenominator": null,
+            "actualBodyReviewComplete": false,
+            "observedCandidateCount": 34,
+            "bodyRoomsOpened": 30,
+            "actualBodyDateMembership": "confirmed-subset",
+            "reason": "전체 상태 목록에서 12월 2일 마지막 활동 방 34곳을 확인했다. 이번에 읽은 방 중 30곳에서 이 날짜의 메시지를 확인했으며 상담 33건을 기록했고 지적은 2건이다. 답변 전 새 채팅 메시지 4곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다.",
+            "safetyNotes": [
+              "실행 당일(12월 3일) 활동 방은 열지 않았다."
+            ],
+            "exclusionNotes": [
+              "이미지 안의 내용은 판정하지 않았다."
+            ]
+          },
+          "qaAuditPrivacy": "restricted-originals",
+          "qaAuditRecords": [
+            {
+              "id": "G-20261202-N1203-001",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A76:Q76"
+            },
+            {
+              "id": "G-20261202-N1203-002",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A77:Q77"
+            },
+            {
+              "id": "G-20261202-N1203-003",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A78:Q78"
+            },
+            {
+              "id": "G-20261202-N1203-004",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A79:Q79"
+            },
+            {
+              "id": "G-20261202-N1203-005",
+              "country": "TH",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A80:Q80"
+            },
+            {
+              "id": "G-20261202-N1203-006",
+              "country": "TH",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A81:Q81"
+            },
+            {
+              "id": "G-20261202-N1203-007",
+              "country": "SG",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A82:Q82"
+            },
+            {
+              "id": "G-20261202-N1203-008",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A83:Q83"
+            },
+            {
+              "id": "G-20261202-N1203-009",
+              "country": "US",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A84:Q84"
+            },
+            {
+              "id": "G-20261202-N1203-010",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A85:Q85"
+            },
+            {
+              "id": "G-20261202-N1203-011",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A86:Q86"
+            },
+            {
+              "id": "G-20261202-N1203-012",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A87:Q87"
+            },
+            {
+              "id": "G-20261202-N1203-013",
+              "country": "US",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A88:Q88"
+            },
+            {
+              "id": "G-20261202-N1203-014",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A89:Q89"
+            },
+            {
+              "id": "G-20261202-N1203-015",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A90:Q90"
+            },
+            {
+              "id": "G-20261202-N1203-016",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A91:Q91"
+            },
+            {
+              "id": "G-20261202-N1203-017",
+              "country": "AU",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A92:Q92"
+            },
+            {
+              "id": "G-20261202-N1203-018",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A93:Q93"
+            },
+            {
+              "id": "G-20261202-N1203-019",
+              "country": "TH",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A94:Q94"
+            },
+            {
+              "id": "G-20261202-N1203-020",
+              "country": "TH",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A95:Q95"
+            },
+            {
+              "id": "G-20261202-N1203-021",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A96:Q96"
+            },
+            {
+              "id": "G-20261202-N1203-022",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A97:Q97"
+            },
+            {
+              "id": "G-20261202-N1203-023",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A98:Q98"
+            },
+            {
+              "id": "G-20261202-N1203-024",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A99:Q99"
+            },
+            {
+              "id": "G-20261202-N1203-025",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A100:Q100"
+            },
+            {
+              "id": "G-20261202-N1203-026",
+              "country": "US",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A101:Q101"
+            },
+            {
+              "id": "G-20261202-N1203-027",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A102:Q102"
+            },
+            {
+              "id": "G-20261202-N1203-028",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 6,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 8,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A103:Q103"
+            },
+            {
+              "id": "G-20261202-N1203-029",
+              "country": "AU",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A104:Q104"
+            },
+            {
+              "id": "G-20261202-N1203-030",
+              "country": "TH",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A105:Q105"
+            },
+            {
+              "id": "G-20261202-N1203-031",
+              "country": "TH",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A106:Q106"
+            },
+            {
+              "id": "G-20261202-N1203-032",
+              "country": "JP",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A107:Q107"
+            },
+            {
+              "id": "G-20261202-N1203-033",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A108:Q108"
+            },
+            {
+              "id": "G-20261202-N1203-U001",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "unread",
+              "question": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "답변 전 새 채팅 메시지",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A110:Q110",
+              "scopeNote": "답변 전 새 채팅 메시지",
+              "recordKind": "unread-candidate",
+              "targetDayState": "unknown",
+              "targetDate": "2026-12-02",
+              "hasOriginal": false
+            },
+            {
+              "id": "G-20261202-N1203-U002",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "unread",
+              "question": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "답변 전 새 채팅 메시지",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A111:Q111",
+              "scopeNote": "답변 전 새 채팅 메시지",
+              "recordKind": "unread-candidate",
+              "targetDayState": "unknown",
+              "targetDate": "2026-12-02",
+              "hasOriginal": false
+            },
+            {
+              "id": "G-20261202-N1203-U003",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "unread",
+              "question": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "답변 전 새 채팅 메시지",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A112:Q112",
+              "scopeNote": "답변 전 새 채팅 메시지",
+              "recordKind": "unread-candidate",
+              "targetDayState": "unknown",
+              "targetDate": "2026-12-02",
+              "hasOriginal": false
+            },
+            {
+              "id": "G-20261202-N1203-U004",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "unread",
+              "question": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "답변 전 새 채팅 메시지",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A113:Q113",
+              "scopeNote": "답변 전 새 채팅 메시지",
+              "recordKind": "unread-candidate",
+              "targetDayState": "unknown",
+              "targetDate": "2026-12-02",
+              "hasOriginal": false
+            }
+          ],
+          "qaReviewFinalization": {
+            "schemaVersion": 2,
+            "finalizedAt": "2026-12-03T00:58:57.446Z",
+            "finalStatus": "completed",
+            "sourceCoverage": "partial",
+            "exchanges": [
+              {
+                "kind": "inflow",
+                "country": "TW",
+                "procedure": "쥬베룩",
+                "category": "가격",
+                "verdict": "image",
+                "reason": "고객이 직접 쓴 글 없이 쥬베룩 이벤트 상품 페이지로 문의를 시작했고, 담당자가 가격 이미지 3장과 가격 참고 안내를 보낸 뒤 가장 개선하고 싶은 부위를 알려 주면 시술을 추천하겠다고 답했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "직접 작성한 질문 없음(쥬베룩 상품 유입)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "喬雅露的價格這邊可以先給您參考喔😊",
+                    "ko": "쥬베룩 가격은 여기서 먼저 참고하실 수 있도록 보내 드릴게요😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "您也可以跟我們說一下最想改善的位置，再幫您初步推薦比較合適的療程喔🤍",
+                    "ko": "가장 개선하고 싶은 부위를 말씀해 주시면, 비교적 잘 맞는 시술을 먼저 추천해 드릴게요🤍"
+                  }
+                ],
+                "id": "G-20261202-N1203-001",
+                "recordIds": [
+                  "G-20261202-N1203-001"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A76:Q76"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "확인되지 않음",
+                "category": "방문 일정 확인",
+                "verdict": "normal-ops",
+                "reason": "고객 문의 없이 병원이 다음 날 방문 일정을 먼저 확인했다. 일정이 바뀌면 알려 달라는 안내는 가이드 11의 예약 리마인드 문구와 같고, 합정역 3번 출구 옆 건물 6층 접수 안내는 공식 홈페이지의 오시는 길과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "您好，這裡是麗朵 Beauty Blossom 皮膚科🌸\n想跟您確認一下，明天 [1位] 於 [16:00] 的預約是否會如期前來呢？😊\n\n📍診所位於合井站 3 號出口旁的大樓，抵達後直接至 6 樓櫃台報到即可。\n詳細地址及地圖導航，可至 LINE 選單點選「地址」查看。\n\n若行程有任何變動，再麻煩提前告訴我們～\n期待明天與您見面✨",
+                    "ko": "안녕하세요, 여기는 麗朵 Beauty Blossom 피부과입니다🌸\n내일 [1명] [16:00] 예약에 예정대로 오시는지 확인드리고 싶습니다😊\n\n📍병원은 합정역 3번 출구 옆 건물에 있으며, 도착하시면 바로 6층 접수대에서 접수하시면 됩니다.\n자세한 주소와 지도 길안내는 LINE 메뉴에서 「주소」를 눌러 확인하실 수 있습니다.\n\n일정에 변동이 있으시면 미리 알려 주세요~\n내일 뵙기를 기대합니다✨"
+                  }
+                ],
+                "id": "G-20261202-N1203-002",
+                "recordIds": [
+                  "G-20261202-N1203-002"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A77:Q77"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "피코슈어·리쥬란",
+                "category": "예약 접수",
+                "verdict": "normal-ops",
+                "reason": "고객이 일정 3개를 보내고 2인 예약을 요청하자 담당자가 가이드 11의 대만 예약 정보 양식으로 두 사람의 정보를 받아 예약을 접수했다. 예약 완료 안내는 가이드 11의 대만 예약 확정 양식과 같고 방문 전 유의사항도 모두 들어 있다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "圓\n고객이 제안한 일정 중\n하나를 선택해주세요\n제안받은 일정이 어렵다면,\n채팅으로 일정을 조율해주세요\n2026년 12월 3일 11:00\n2026년 12월 3일 10:30\n2026년 12월 3일 10:00\n이 일정으로 확정하기",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "預約2人",
+                    "ko": "2인 예약"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "KAO CHIA YUAN\n[생년월일 가림]\n雀斑皮秒雷射\n10:30\n\nTSENG WAN SHENG\n[생년월일 가림]\n黃金微針、麗珠蘭\n10:30",
+                    "ko": "KAO CHIA YUAN\n[생년월일 가림]\n주근깨 피코초 레이저\n10:30\n\nTSENG WAN SHENG\n[생년월일 가림]\n골드 마이크로니들, 리쥬란\n10:30"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "✍️ 預約資訊填寫\n若需要預約的話，再麻煩您填寫以下資訊並傳給我們，謝謝😊\n\n・護照英文姓名（姓氏在前/統一大寫）：\n・生日（西元 YYYY/MM/DD）：\n・希望療程：\n・預約日期&時間：\n・是否希望進行皮膚檢測：\n※ 不確定療程也沒關係，可填「現場諮詢」\n👭 若有同行的朋友，請每位分別填寫一份預約資訊喔！\n\n📌 預約前請留意\n收到您的資訊後，我們會盡快確認並協助安排預約。",
+                    "ko": "✍️ 예약 정보 작성\n예약이 필요하시면 아래 정보를 작성해서 보내 주세요, 감사합니다😊\n\n・여권 영문 이름(성 먼저/모두 대문자)：\n・생년월일(서기 YYYY/MM/DD)：\n・희망 시술：\n・예약 날짜&시간：\n・피부 검사 희망 여부：\n※ 시술이 정해지지 않았어도 괜찮아요, '현장 상담'이라고 적어 주셔도 됩니다\n👭 함께 오시는 친구가 있으면 한 분씩 각각 예약 정보를 작성해 주세요！\n\n📌 예약 전 참고해 주세요\n정보를 받은 뒤 최대한 빨리 확인하고 예약을 도와드리겠습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "再麻煩您幫我們提供二位的資料，這邊為您登記預約喔~",
+                    "ko": "두 분의 정보를 제공해 주시면 이쪽에서 예약을 등록해 드릴게요~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "好的沒問題！這邊幫兩位預約喔！",
+                    "ko": "네, 알겠습니다! 두 분 예약해 드릴게요!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "🌸 Beauty Blossom 預約完成 ✅\n\n📅 預約日期：12月3日\n⏰ 預約時間：10時30分\n👤 預約人數：2位\n\n📍 診所地址\n首爾特別市麻浦區楊花路66號\nMedione Medical Center 6樓\n（合井站3號出口）\n💡 英文／韓文地址及地圖導航，可至 LINE 選單點選「地址」查看。\n\n📌 來院前請留意\n・來院時請務必攜帶護照，以便辦理登記。\n・如需更改或取消預約，請提前透過 LINE 與我們聯繫。\n・若當天僅進行諮詢、未接受療程，將收取 ₩10,000 諮詢費。\n\n感謝您的預約，期待您的到來💗",
+                    "ko": "🌸 Beauty Blossom 예약 완료 ✅\n\n📅 예약 날짜：12월 3일\n⏰ 예약 시간：10시 30분\n👤 예약 인원：2명\n\n📍 병원 주소\n서울특별시 마포구 양화로 66\nMedione Medical Center 6층\n（합정역 3번 출구）\n💡 영문/한글 주소 및 지도 길안내는 LINE 메뉴에서 「주소」를 눌러 확인하실 수 있습니다.\n\n📌 내원 전 유의사항\n・내원 시 접수를 위해 반드시 여권을 지참해 주세요.\n・예약을 변경하거나 취소하시려면 미리 LINE으로 연락해 주세요.\n・당일 상담만 받고 시술을 받지 않으시면 상담료 ₩10,000이 부과됩니다.\n\n예약해 주셔서 감사합니다. 방문을 기다리겠습니다💗"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "預約已經完成，之後若有問題都可以再向我們詢問喔！🌸",
+                    "ko": "예약이 완료되었습니다. 이후에 궁금한 점이 있으시면 언제든 다시 문의해 주세요! 🌸"
+                  }
+                ],
+                "id": "G-20261202-N1203-003",
+                "recordIds": [
+                  "G-20261202-N1203-003"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A78:Q78"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "확인되지 않음",
+                "category": "예약 시간 확인",
+                "verdict": "fix",
+                "severity": "confirmed",
+                "reason": "같은 방에서 담당자가 보낸 대만 예약 확정 안내(가이드 11 대만예약확정 양식, 예약 시간 칸)에는 12월 3일 10시 30분으로 적혀 있었는데, 전날 오후 보낸 방문 확인 안내에는 예약 시간이 10:00으로 적혀 서로 달랐다. 인원은 두 안내 모두 2명으로 같고 시간만 다르며, 고객이 10:30이라고 바로잡자 담당자가 10:30이 맞다고 정정했으므로 방문 확인 안내의 시간 오기가 확인된다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "是10:30",
+                    "ko": "10:30이에요"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "您好，這裡是麗朵 Beauty Blossom 皮膚科🌸\n想跟您確認一下，明天 [2位] 於 [10:00] 的預約是否會如期前來呢？😊\n\n📍診所位於合井站 3 號出口旁的大樓，抵達後直接至 6 樓櫃台報到即可。\n詳細地址及地圖導航，可至 LINE 選單點選「地址」查看。\n\n若行程有任何變動，再麻煩提前告訴我們～\n期待明天與您見面✨",
+                    "ko": "안녕하세요, 여기는 麗朵 Beauty Blossom 피부과입니다🌸\n내일 [2명] [10:00] 예약에 예정대로 오시는지 확인드리고 싶습니다😊\n\n📍병원은 합정역 3번 출구 옆 건물에 있으며, 도착하시면 바로 6층 접수대에서 접수하시면 됩니다.\n자세한 주소와 지도 길안내는 LINE 메뉴에서 「주소」를 눌러 확인하실 수 있습니다.\n\n일정에 변동이 있으시면 미리 알려 주세요~\n내일 뵙기를 기대합니다✨"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "不好意思，是10:30沒錯!",
+                    "ko": "죄송합니다, 10:30이 맞습니다!"
+                  }
+                ],
+                "id": "G-20261202-N1203-004",
+                "recordIds": [
+                  "G-20261202-N1203-004"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A79:Q79"
+              },
+              {
+                "kind": "consult",
+                "country": "TH",
+                "procedure": "리니어지",
+                "category": "샷 수·통증·붓기·통역",
+                "verdict": "normal",
+                "reason": "가이드 02는 리니어지 후 붉은기·부기가 일주일 안에 가라앉는다고 안내하고, 가이드 16은 적합한 범위가 피부·지방 두께에 따라 달라 진료 때 설명한다고 한다. 담당자도 샷 수는 볼살의 원인에 따라 의사가 정하고 부기는 약 1주 안에 호전된다고 답해 같다. 태국어 통역사가 항상 있다는 안내는 운영 응대로 문제없다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "อยากสอบถามว่า 500 ช้อตเหมาะกับคนแก้มเยอะแค่ไหนหรอคะ",
+                    "ko": "500샷은 볼살이 많은 사람에게 어느 정도 적합한가요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "สนใจ 500 shot ค่ะ เจ้บไหมคะเครื่องนี้",
+                    "ko": "500샷에 관심 있어요. 이 기계는 아픈가요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "ต้องการล่ามตอนเข้าคลินิก",
+                    "ko": "병원에 방문할 때 통역사가 필요해요."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "บวมไหมคะหลังทำ",
+                    "ko": "시술 후에 붓나요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "LinearZ 500 shots ถ้ากังวลเรื่องแก้มเยอะ กรอบหน้าไม่ชัด หรือเหนียง ถือว่าเป็นจำนวนที่ค่อนข้างเหมาะสำหรับการทำบริเวณช่วงล่างของใบหน้าค่ะ 😊\n\nแต่จำนวนช็อตที่เหมาะจริง ๆ จะขึ้นอยู่กับว่าแก้มเยอะจากไขมัน ความหย่อนคล้อย หรือทั้งสองอย่าง คุณหมอจะประเมินโครงหน้าและวางตำแหน่งยิงให้เหมาะกับแต่ละเคสอีกครั้งค่ะ",
+                    "ko": "LinearZ 500샷은 볼살이 신경 쓰이거나 얼굴선이 또렷하지 않거나 턱밑살이 고민이신 경우, 얼굴 하부를 시술하기에 꽤 적합한 샷 수예요 😊\n\n다만 실제로 적합한 샷 수는 볼살이 지방 때문인지, 처짐 때문인지, 아니면 둘 다인지에 따라 달라집니다. 의사 선생님이 얼굴 골격을 평가하고 사례별로 맞게 시술 위치를 다시 정해 주실 거예요."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "ตอนนี้ทางคลินิกมีโปรโมชั่นอยู่ตามภาพเลยนะครับ\nหากมีข้อสงสัยใดๆเพิ่มเติมสามารถแอดไลน์มาสอบถามได้เลยครับ มีแอดมินคนไทยและล่ามไทยให้บริการอยู่ตลอดนะครับ🥰🙏",
+                    "ko": "현재 병원에서 진행 중인 프로모션은 사진과 같습니다.\n추가로 궁금하신 점이 있으시면 LINE을 추가해서 문의하셔도 됩니다. 태국인 관리자와 태국어 통역사가 항상 대기하고 있습니다🥰🙏",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "คุณลูกค้าครับ ระหว่างทำ LinearZ อาจรู้สึกร้อน จี๊ด ๆ หรือปวดตึงได้ โดยระดับความเจ็บจะแตกต่างกันไปในแต่ละบุคคล หากคุณลูกค้าไวต่อความเจ็บ คุณหมอจะประเมินและแนะนำเรื่องการใช้ยาชาแบบทาให้ครับ 😊\n\nหลังทำอาจมีอาการบวมหรือรอยแดงเล็กน้อยชั่วคราว ซึ่งส่วนใหญ่จะค่อย ๆ ดีขึ้นภายใน 1 สัปดาห์ ทั้งนี้ ระยะเวลาการฟื้นตัวของแต่ละท่านอาจแตกต่างกันครับ",
+                    "ko": "고객님, LinearZ 시술 중에는 뜨겁거나 찌릿찌릿하거나 뻐근하게 아플 수 있습니다. 통증 정도는 사람마다 다릅니다. 통증에 민감하시면 의사 선생님이 평가하고 바르는 마취 사용에 대해 안내해 드릴 겁니다 😊\n\n시술 후에는 일시적으로 약간의 부기나 붉은기가 있을 수 있으며, 대부분 1주일 이내에 서서히 좋아집니다. 다만 회복 기간은 사람마다 다를 수 있습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "มีล่ามไทยคอยบริการอยู่ตลอดเลยค่ะะ",
+                    "ko": "태국어 통역사가 항상 대기하고 있어요."
+                  }
+                ],
+                "id": "G-20261202-N1203-005",
+                "recordIds": [
+                  "G-20261202-N1203-005"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A80:Q80"
+              },
+              {
+                "kind": "consult",
+                "country": "TH",
+                "procedure": "주름 보톡스",
+                "category": "가격",
+                "verdict": "image",
+                "reason": "고객이 추가 가격을 묻자 프로모션 이미지를 보내고, 시술 없이 상담만 받을 때의 10,000원과 예약 의사를 함께 안내했다. 10,000원 안내는 가이드 11의 태국어 예약 당일 알림 문구와 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "ราคาเพิ่มเติม",
+                    "ko": "추가 가격"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "สวัสดีครับ ตอนนี้ทางคลินิกมีโปรโมชั่นอยู่ตามภาพเลยนะครับ\nหากมีข้อสงสัยใดๆเพิ่มเติมสามารถแอดไลน์มาสอบถามได้เลยครับ มีแอดมินคนไทยและล่ามไทยให้บริการอยู่ตลอดนะครับ🥰🙏",
+                    "ko": "안녕하세요. 현재 병원에서 진행 중인 프로모션은 사진과 같습니다.\n추가로 궁금하신 점이 있으시면 LINE을 추가해서 문의하셔도 됩니다. 태국인 관리자와 태국어 통역사가 항상 대기하고 있습니다🥰🙏",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "คุณลูกค้าครับ หากเข้ามารับคำปรึกษาเพียงอย่างเดียวโดยไม่ได้ทำหัตถการ จะมีค่าปรึกษา 10,000 วอนครับ 😊",
+                    "ko": "고객님, 시술 없이 상담만 받으시는 경우에는 상담료 10,000원이 있습니다 😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "คุณลูกค้าสนใจนัดหมายไหมครับ?😊",
+                    "ko": "고객님, 예약을 원하시나요?😊"
+                  }
+                ],
+                "id": "G-20261202-N1203-006",
+                "recordIds": [
+                  "G-20261202-N1203-006"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A81:Q81"
+              },
+              {
+                "kind": "consult",
+                "country": "SG",
+                "procedure": "맞춤 기본 피부관리(수분·진정)",
+                "category": "시술 설명",
+                "verdict": "normal",
+                "reason": "프로모션 이미지와 함께 소노케어와 크라이오셀 두 가지로 관리를 설명했다. 가이드 01은 크라이오를 냉각 헤드를 피부에 대어 열감과 불편을 줄이는 진정관리로 설명해 담당자의 설명과 같고, 수가표 10은 기본관리 구성에 소노와 크라이오를 함께 둔다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Tell me more about this procedure",
+                    "ko": "이 시술에 대해 더 알려 주세요"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! Please see the image for our clinic’s current promotions.\nIf you have any questions, feel free to contact us on WhatsApp. Our English-speaking staff and interpreters are always here to help. 🥰🙏",
+                    "ko": "안녕하세요! 저희 병원의 현재 프로모션은 이미지를 참고해 주세요.\n궁금한 점이 있으시면 WhatsApp으로 편하게 연락해 주세요. 영어를 하는 직원과 통역사가 항상 도와드립니다. 🥰🙏",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "1. Sono Care\n   A skincare treatment that uses gentle ultrasonic vibrations with moisturizing gels or ampoules to help hydrate and soothe the skin. It is used to care for skin that feels dry or tight.\n\n2. Cryocell\n   A cooling treatment that uses a chilled handpiece placed against the skin to lower its surface temperature. It helps soothe temporary heat or irritation, such as after laser treatments.",
+                    "ko": "1. 소노케어\n   보습 젤이나 앰플과 함께 부드러운 초음파 진동을 사용해 피부에 수분을 공급하고 진정시키는 피부 관리입니다. 건조하거나 당기는 느낌이 드는 피부를 관리할 때 사용합니다.\n\n2. 크라이오셀\n   차갑게 한 핸드피스를 피부에 대어 피부 표면 온도를 낮추는 쿨링 관리입니다. 레이저 시술 후처럼 일시적인 열감이나 자극을 진정시키는 데 도움이 됩니다."
+                  }
+                ],
+                "id": "G-20261202-N1203-007",
+                "recordIds": [
+                  "G-20261202-N1203-007"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A82:Q82"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "확인되지 않음",
+                "category": "통역 지원",
+                "verdict": "normal-ops",
+                "reason": "현장에 중국어를 하는 직원이 있는지 묻자 병원에 중국어 통역 직원이 있어 걱정하지 않아도 된다고 답했고, 앞서 고객의 감사 인사에는 추가 문의를 환영한다고 인사했다. 사람 직원의 운영 응대로 문제없다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "謝謝",
+                    "ko": "감사합니다"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "請問現場人員會中文嗎？",
+                    "ko": "현장 직원분들은 중국어를 하시나요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "後續如果還有任何問題，或是有想再了解的療程，都可以隨時跟我們說～\n謝謝您🤍",
+                    "ko": "이후에 궁금한 점이나 더 알아보고 싶은 시술이 있으시면 언제든 말씀해 주세요~\n감사합니다🤍"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我們院內都有中文翻譯人員，這個不用擔心喔✅",
+                    "ko": "저희 병원에는 중국어 통역 직원이 있어서 이 부분은 걱정하지 않으셔도 돼요✅"
+                  }
+                ],
+                "id": "G-20261202-N1203-008",
+                "recordIds": [
+                  "G-20261202-N1203-008"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A83:Q83"
+              },
+              {
+                "kind": "ops",
+                "country": "US",
+                "procedure": "확인되지 않음",
+                "category": "예약 취소",
+                "verdict": "normal-ops",
+                "reason": "날씨 때문에 예약을 취소하고 싶다는 요청에 담당자가 취소가 가능하다고 답하고 다른 날짜로 변경할지 물었다. 가이드 06 질문220과 가이드 11의 예약 취소 문구가 취소 요청을 받아 주고 이후 상담을 안내하는 응대와 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello, I need to cancel my appointment due to the weather.",
+                    "ko": "안녕하세요, 날씨 때문에 예약을 취소해야 해요."
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Of course, we can cancel your appointment. Would you prefer to reschedule for another date instead? 😊",
+                    "ko": "물론입니다, 예약을 취소해 드릴 수 있어요. 대신 다른 날짜로 일정을 변경하시겠어요? 😊"
+                  }
+                ],
+                "id": "G-20261202-N1203-009",
+                "recordIds": [
+                  "G-20261202-N1203-009"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A84:Q84"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "확인되지 않음",
+                "category": "예약",
+                "verdict": "normal-ops",
+                "reason": "고객이 방문 일정을 골라 보내자 담당자가 예약 정보 작성 양식을 보내고 작성을 요청했다. 양식 문구는 가이드 11의 번체 중국어 예약 양식과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "張\n고객이 제안한 일정 중\n하나를 선택해주세요\n제안받은 일정이 어렵다면,\n채팅으로 일정을 조율해주세요\n2026년 12월 11일 13:00\n2026년 12월 11일 14:00\n2026년 12월 11일 15:00\n이 일정으로 확정하기",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "✍️ 預約資訊填寫\n若需要預約的話，再麻煩您填寫以下資訊並傳給我們，謝謝😊\n\n・護照英文姓名（姓氏在前/統一大寫）：\n・生日（西元 YYYY/MM/DD）：\n・希望療程：\n・預約日期&時間：\n・是否希望進行皮膚檢測：\n※ 不確定療程也沒關係，可填「現場諮詢」\n👭 若有同行的朋友，請每位分別填寫一份預約資訊喔！\n\n📌 預約前請留意\n收到您的資訊後，我們會盡快確認並協助安排預約。",
+                    "ko": "✍️ 예약 정보 작성\n예약이 필요하시면 아래 정보를 작성해서 보내 주세요, 감사합니다😊\n\n・여권 영문 이름(성 먼저/모두 대문자)：\n・생년월일(서기 YYYY/MM/DD)：\n・희망 시술：\n・예약 날짜&시간：\n・피부 검사 희망 여부：\n※ 시술이 정해지지 않았어도 괜찮아요, '현장 상담'이라고 적어 주셔도 됩니다\n👭 함께 오시는 친구가 있으면 한 분씩 각각 예약 정보를 작성해 주세요！\n\n📌 예약 전 참고해 주세요\n정보를 받은 뒤 최대한 빨리 확인하고 예약을 도와드리겠습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "再麻煩您幫我們填寫資料，這邊就可以為您安排預約喔!",
+                    "ko": "번거로우시겠지만 정보를 작성해 주시면 이쪽에서 예약을 잡아 드릴 수 있어요!"
+                  }
+                ],
+                "id": "G-20261202-N1203-010",
+                "recordIds": [
+                  "G-20261202-N1203-010"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A85:Q85"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "포텐자 펌핑·리쥬란·쥬베룩 조합",
+                "category": "시술 추천",
+                "verdict": "normal",
+                "reason": "얼굴 패인 흉터와 모공 고민에 포텐자를 권한 것은 가이드 02·06이 포텐자를 모공·여드름 흉터에 쓰는 시술로 설명한 것과 같다. 리쥬란은 재생·탄력, 쥬베룩은 콜라겐·모공·피부결이라는 설명도 가이드 02와 맞고, 조합은 상담에서 정한다는 답은 가이드 01과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "請問臉部有凹疤跟毛孔粗大是打這個黃金微針Pumping+麗珠蘭組合最好嗎？",
+                    "ko": "얼굴에 패인 흉터와 넓은 모공이 있는데, 이 골드 마이크로니들 펌핑+리쥬란 조합으로 받는 게 가장 좋을까요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "如果主要是在意臉部凹疤＋毛孔粗大，黃金微針確實會是很適合的療程方向喔😊",
+                    "ko": "주로 얼굴의 패인 흉터와 넓은 모공이 고민이시라면, 골드 마이크로니들이 정말 잘 맞는 시술 방향이에요😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "簡單來說：\n麗珠蘭會比較偏修復、彈性、細緻膚質；\n喬雅露則會比較偏膠原增生、毛孔、凹疤跟膚質不平整。",
+                    "ko": "간단히 말씀드리면:\n리쥬란은 재생, 탄력, 결을 곱게 하는 쪽에 가깝고,\n쥬베룩은 콜라겐 생성, 모공, 패인 흉터와 고르지 못한 피부결 쪽에 가까워요."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "這二個搭配都可以參考看看，諮詢時也會根據您的膚況推薦合適的療程給您!",
+                    "ko": "이 두 가지 조합 모두 참고해 보세요. 상담 때 피부 상태에 맞는 시술을 추천해 드릴 거예요!"
+                  }
+                ],
+                "id": "G-20261202-N1203-011",
+                "recordIds": [
+                  "G-20261202-N1203-011"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A86:Q86"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "포텐자 골드 마이크로니들",
+                "category": "시술 전 주의사항",
+                "verdict": "normal",
+                "reason": "시술 전 며칠은 산 필링·레티놀·각질 제거 등 자극적인 관리를 피하고 보습·자외선 차단만 하라는 안내다. 가이드 01은 포텐자 전에 최근 필링과 자극 제품 사용을 확인하도록 하고, 가이드 09는 시술 후 산 성분·레티놀 제품을 피하라고 해 방향이 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "那我在1/22號療程前有什麼需要特別注意的嗎？",
+                    "ko": "그럼 1/22 시술 전에 특별히 주의해야 할 점이 있나요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "療程前幾天建議先避免刷酸、A醇／外用A酸、去角質、磨砂或其他刺激性保養，讓皮膚維持比較穩定的狀態~",
+                    "ko": "시술 전 며칠은 산 필링(刷酸), 레티놀/외용 A산, 각질 제거, 스크럽 또는 기타 자극적인 스킨케어를 피하시고 피부를 비교적 안정된 상태로 유지하시길 권해 드려요~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "這段時間正常保濕、防曬就可以了!",
+                    "ko": "그 기간에는 평소처럼 보습과 자외선 차단만 하시면 돼요!"
+                  }
+                ],
+                "id": "G-20261202-N1203-012",
+                "recordIds": [
+                  "G-20261202-N1203-012"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A87:Q87"
+              },
+              {
+                "kind": "inflow",
+                "country": "US",
+                "procedure": "주름 보톡스",
+                "category": "프로모션 안내",
+                "verdict": "image",
+                "reason": "상품 유입으로 시작해 고객이 직접 쓴 글이 없고, 담당자가 프로모션 이미지를 보내며 WhatsApp으로 문의하라고 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "직접 작성한 질문 없음(주름 보톡스 상품 유입)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! Please see the image for our clinic’s current promotions.\nIf you have any questions, feel free to contact us on WhatsApp. Our English-speaking staff and interpreters are always here to help. 🥰🙏",
+                    "ko": "안녕하세요! 저희 병원의 현재 프로모션은 이미지를 참고해 주세요.\n궁금한 점이 있으시면 WhatsApp으로 편하게 연락해 주세요. 영어를 하는 직원과 통역사가 항상 도와드립니다. 🥰🙏",
+                    "image": true
+                  }
+                ],
+                "id": "G-20261202-N1203-013",
+                "recordIds": [
+                  "G-20261202-N1203-013"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A88:Q88"
+              },
+              {
+                "kind": "inflow",
+                "country": "TW",
+                "procedure": "입술 필러",
+                "category": "가격",
+                "verdict": "image",
+                "reason": "상품 유입으로 시작해 고객이 직접 쓴 글이 없고, 담당자가 필러 가격을 이미지로 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "직접 작성한 질문 없음(입술 필러 상품 유입)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "玻尿酸的價格這邊可以先給您參考喔😊",
+                    "ko": "히알루론산(필러) 가격을 먼저 참고하실 수 있게 보내 드려요😊"
+                  }
+                ],
+                "id": "G-20261202-N1203-014",
+                "recordIds": [
+                  "G-20261202-N1203-014"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A89:Q89"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "확인되지 않음",
+                "category": "예약 취소 문의",
+                "verdict": "normal-ops",
+                "reason": "앱 예약을 취소할 수 있는지 묻자 병원에 잡힌 예약 일정이 아직 없다고 확인해 답했다. 사람 직원의 예약 운영 응대로 문제없다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "不好意思，我還沒確定好出國的時間，app裡的預約可以取消嗎🙏💦",
+                    "ko": "죄송합니다, 아직 출국 시기를 정하지 못했는데 앱에 있는 예약을 취소할 수 있나요?🙏💦"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "目前這邊確認尚未安排預約的日期喔~",
+                    "ko": "지금 저희 쪽에서 확인해 보니 아직 예약이 잡힌 날짜가 없어요~"
+                  }
+                ],
+                "id": "G-20261202-N1203-015",
+                "recordIds": [
+                  "G-20261202-N1203-015"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A90:Q90"
+              },
+              {
+                "kind": "inflow",
+                "country": "TW",
+                "procedure": "포텐자 골드 마이크로니들(300발)",
+                "category": "가격",
+                "verdict": "image",
+                "reason": "상품 유입으로 시작해 고객이 직접 쓴 글이 없고, 담당자가 포텐자 골드 마이크로니들 가격을 이미지로 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "직접 작성한 질문 없음(포텐자 골드 마이크로니들(300발) 상품 유입)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "黃金微針的價格這邊可以先給您參考喔😊",
+                    "ko": "골드 마이크로니들의 가격은 먼저 참고하실 수 있도록 보내 드려요😊"
+                  }
+                ],
+                "id": "G-20261202-N1203-016",
+                "recordIds": [
+                  "G-20261202-N1203-016"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A91:Q91"
+              },
+              {
+                "kind": "inflow",
+                "country": "AU",
+                "procedure": "인모드 V라인 리프팅",
+                "category": "프로모션 안내",
+                "verdict": "image",
+                "reason": "상품 유입으로 시작해 고객이 직접 쓴 글이 없고, 담당자가 프로모션 이미지를 보내며 WhatsApp으로 문의하라고 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "직접 작성한 질문 없음(인모드 V라인 리프팅 상품 유입)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! Please see the image for our clinic’s current promotions.\nIf you have any questions, feel free to contact us on WhatsApp. Our English-speaking staff and interpreters are always here to help. 🥰🙏",
+                    "ko": "안녕하세요! 저희 병원의 현재 프로모션은 이미지를 참고해 주세요.\n궁금한 점이 있으시면 WhatsApp으로 편하게 연락해 주세요. 영어를 하는 직원과 통역사가 항상 도와드립니다. 🥰🙏",
+                    "image": true
+                  }
+                ],
+                "id": "G-20261202-N1203-017",
+                "recordIds": [
+                  "G-20261202-N1203-017"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A92:Q92"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "저작근 보톡스·턱 지방분해주사",
+                "category": "예약",
+                "verdict": "normal-ops",
+                "reason": "고객이 방문 일정과 예약 의사를 보내자 예약 정보 양식을 안내했고, 고객이 작성해 보낸 일시로 예약 완료 안내를 보냈다. 안내의 주소·합정역 3번 출구·여권 지참과 시술 없이 상담만 받을 때의 10,000원 조건은 가이드 11의 대만 예약 확정 문구와 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "鄭\n고객이 제안한 일정 중\n하나를 선택해주세요\n제안받은 일정이 어렵다면,\n채팅으로 일정을 조율해주세요\n2026년 12월 5일 11:00\n2026년 12월 5일 11:30\n2026년 12월 5일 12:00\n이 일정으로 확정하기",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我想預約",
+                    "ko": "예약하고 싶어요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "・護照英文姓名（姓氏在前/統一大寫）：\nCHENG YU HAN\n・生日（西元 YYYY/MM/DD）：\n[생년월일 가림]\n・希望療程：\n咀嚼肌肉毒 下巴溶脂針\n・預約日期&時間：\n12/5 11:30\n・是否希望進行皮膚檢測：不確定\n※ 不確定療程也沒關係，可填「現場諮詢」\n👭 若有同行的朋友，請每位分別填寫一份預約資訊喔！",
+                    "ko": "・여권 영문 이름(성 먼저/모두 대문자)：\nCHENG YU HAN\n・생년월일(서기 YYYY/MM/DD)：\n[생년월일 가림]\n・희망 시술：\n저작근 보톡스 턱 지방분해주사\n・예약 날짜&시간：\n12/5 11:30\n・피부 검사 희망 여부：잘 모르겠어요\n※ 시술이 정해지지 않았어도 괜찮아요, '현장 상담'이라고 적어 주셔도 됩니다\n👭 함께 오시는 친구가 있으면 한 분씩 각각 예약 정보를 작성해 주세요！"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "✍️ 預約資訊填寫\n若需要預約的話，再麻煩您填寫以下資訊並傳給我們，謝謝😊\n\n・護照英文姓名（姓氏在前/統一大寫）：\n・生日（西元 YYYY/MM/DD）：\n・希望療程：\n・預約日期&時間：\n・是否希望進行皮膚檢測：\n※ 不確定療程也沒關係，可填「現場諮詢」\n👭 若有同行的朋友，請每位分別填寫一份預約資訊喔！\n\n📌 預約前請留意\n收到您的資訊後，我們會盡快確認並協助安排預約。",
+                    "ko": "✍️ 예약 정보 작성\n예약이 필요하시면 아래 정보를 작성해서 보내 주세요, 감사합니다😊\n\n・여권 영문 이름(성 먼저/모두 대문자)：\n・생년월일(서기 YYYY/MM/DD)：\n・희망 시술：\n・예약 날짜&시간：\n・피부 검사 희망 여부：\n※ 시술이 정해지지 않았어도 괜찮아요, '현장 상담'이라고 적어 주셔도 됩니다\n👭 함께 오시는 친구가 있으면 한 분씩 각각 예약 정보를 작성해 주세요！\n\n📌 예약 전 참고해 주세요\n정보를 받은 뒤 최대한 빨리 확인하고 예약을 도와드리겠습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "再麻煩您幫我們填寫表單，這邊為您安排預約，謝謝!",
+                    "ko": "번거로우시겠지만 양식을 작성해 주시면 이쪽에서 예약을 잡아 드릴게요, 감사합니다!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "🌸 Beauty Blossom 預約完成 ✅\n\n📅 預約日期：12月05日\n⏰ 預約時間：11時30分\n👤 預約人數：1位\n\n📍 診所地址\n首爾特別市麻浦區楊花路66號\nMedione Medical Center 6樓\n（合井站3號出口）\n💡 英文／韓文地址及地圖導航，可至 LINE 選單點選「地址」查看。\n\n📌 來院前請留意\n・來院時請務必攜帶護照，以便辦理登記。\n・如需更改或取消預約，請提前透過 LINE 與我們聯繫。\n・若當天僅進行諮詢、未接受療程，將收取 ₩10,000 諮詢費。\n\n感謝您的預約，期待您的到來💗",
+                    "ko": "🌸 Beauty Blossom 예약 완료 ✅\n\n📅 예약 날짜：12월 05일\n⏰ 예약 시간：11시 30분\n👤 예약 인원：1명\n\n📍 병원 주소\n서울특별시 마포구 양화로 66\nMedione Medical Center 6층\n（합정역 3번 출구）\n💡 영문/한글 주소 및 지도 길안내는 LINE 메뉴에서 「주소」를 눌러 확인하실 수 있습니다.\n\n📌 내원 전 유의사항\n・내원 시 접수를 위해 반드시 여권을 지참해 주세요.\n・예약을 변경하거나 취소하시려면 미리 LINE으로 연락해 주세요.\n・당일 상담만 받고 시술을 받지 않으시면 상담료 ₩10,000이 부과됩니다.\n\n예약해 주셔서 감사합니다. 방문을 기다리겠습니다💗"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "這邊已經幫您完成預約囉😊",
+                    "ko": "이쪽에서 예약을 완료해 드렸습니다😊"
+                  }
+                ],
+                "id": "G-20261202-N1203-018",
+                "recordIds": [
+                  "G-20261202-N1203-018"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A93:Q93"
+              },
+              {
+                "kind": "ops",
+                "country": "TH",
+                "procedure": "확인되지 않음",
+                "category": "문의 안내",
+                "verdict": "normal-ops",
+                "reason": "병원 문의로 채팅이 열렸고 고객이 직접 쓴 글 없이 병원이 궁금한 점은 언제든 문의해 달라고 먼저 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "หากมีข้อสงสัยใดๆสอบถามเพิ่มเติมได้ทุกเมื่อเลยนะครับบบ",
+                    "ko": "문의하실 내용이 있으시면 언제든지 추가로 물어봐 주세요~"
+                  }
+                ],
+                "id": "G-20261202-N1203-019",
+                "recordIds": [
+                  "G-20261202-N1203-019"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A94:Q94"
+              },
+              {
+                "kind": "inflow",
+                "country": "TH",
+                "procedure": "주름 보톡스",
+                "category": "이벤트·가격",
+                "verdict": "image",
+                "reason": "주름 보톡스 이벤트 상품 문의로 시작한 뒤 고객 글 없이 담당자가 프로모션 이미지를 보냈고, 추가 문의는 LINE으로 하면 태국인 관리자와 태국어 통역사가 도와준다고 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "직접 작성한 질문 없음(주름 보톡스 상품 유입)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "สวัสดีครับ ตอนนี้ทางคลินิกมีโปรโมชั่นอยู่ตามภาพเลยนะครับ\nหากมีข้อสงสัยใดๆเพิ่มเติมสามารถแอดไลน์มาสอบถามได้เลยครับ มีแอดมินคนไทยและล่ามไทยให้บริการอยู่ตลอดนะครับ🥰🙏",
+                    "ko": "안녕하세요. 현재 병원에서 진행 중인 프로모션은 사진과 같습니다.\n추가로 궁금하신 점이 있으시면 LINE을 추가해서 문의하셔도 됩니다. 태국인 관리자와 태국어 통역사가 항상 대기하고 있습니다🥰🙏",
+                    "image": true
+                  }
+                ],
+                "id": "G-20261202-N1203-020",
+                "recordIds": [
+                  "G-20261202-N1203-020"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A95:Q95"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "슈링크 유니버스",
+                "category": "예약 접수",
+                "verdict": "normal-ops",
+                "reason": "고객이 방문 희망 일정 세 개를 보내 선택을 요청하자 담당자가 여권 영문 이름·생일·희망 시술·예약 일시를 적어 보내는 예약 정보 양식을 안내하고 작성을 요청했다. 양식 문구는 직원 가이드 11의 번체 중국어 예약 양식과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "陳\n고객이 제안한 일정 중\n하나를 선택해주세요\n제안받은 일정이 어렵다면,\n채팅으로 일정을 조율해주세요\n2026년 12월 11일 12:30\n2026년 12월 11일 13:00\n2026년 12월 11일 13:30\n이 일정으로 확정하기",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "✍️ 預約資訊填寫\n若需要預約的話，再麻煩您填寫以下資訊並傳給我們，謝謝😊\n\n・護照英文姓名（姓氏在前/統一大寫）：\n・生日（西元 YYYY/MM/DD）：\n・希望療程：\n・預約日期&時間：\n・是否希望進行皮膚檢測：\n※ 不確定療程也沒關係，可填「現場諮詢」\n👭 若有同行的朋友，請每位分別填寫一份預約資訊喔！\n\n📌 預約前請留意\n收到您的資訊後，我們會盡快確認並協助安排預約。",
+                    "ko": "✍️ 예약 정보 작성\n예약이 필요하시면 아래 정보를 작성해서 보내 주세요, 감사합니다😊\n\n・여권 영문 이름(성 먼저/모두 대문자)：\n・생년월일(서기 YYYY/MM/DD)：\n・희망 시술：\n・예약 날짜&시간：\n・피부 검사 희망 여부：\n※ 시술이 정해지지 않았어도 괜찮아요, '현장 상담'이라고 적어 주셔도 됩니다\n👭 함께 오시는 친구가 있으면 한 분씩 각각 예약 정보를 작성해 주세요！\n\n📌 예약 전 참고해 주세요\n정보를 받은 뒤 최대한 빨리 확인하고 예약을 도와드리겠습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "再麻煩您幫我們填寫資料，這邊為您安排~",
+                    "ko": "번거로우시겠지만 자료를 작성해 주시면 이쪽에서 예약을 잡아 드리겠습니다~"
+                  }
+                ],
+                "id": "G-20261202-N1203-021",
+                "recordIds": [
+                  "G-20261202-N1203-021"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A96:Q96"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "써마지 FLX 300샷",
+                "category": "통역·가격·예약",
+                "verdict": "image",
+                "reason": "방문 때 중국어 통역이 필요하다는 문의에 병원에 중국어 통역 직원이 있다고 답하고 써마지 FLX 가격은 이미지로 안내했다. 예약이 필요하냐는 질문에는 대기를 피하려면 먼저 예약하라고 답했고, 직원 가이드 06도 당일 예약은 기존 예약자가 우선이라 대기시간이 생길 수 있다고 안내한다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "到院時需要中文翻譯服務",
+                    "ko": "내원 시 중국어 통역 서비스가 필요합니다"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "詢問鳳凰電波",
+                    "ko": "봉황전파에 대해 문의합니다"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "這需要事先預約嗎",
+                    "ko": "이건 사전 예약이 필요한가요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "我們院內都有中文翻譯人員，這個不用擔心喔✅",
+                    "ko": "저희 병원에는 중국어 통역 직원이 있어서 이 부분은 걱정하지 않으셔도 돼요✅"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "鳳凰電波的價格這邊可以先給您參考喔😊",
+                    "ko": "봉황전파 가격을 먼저 참고하실 수 있도록 보내 드립니다😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "建議可以先預約，比較能夠避免現場久候喔~",
+                    "ko": "먼저 예약하시는 것을 권해 드려요. 현장에서 오래 기다리시는 것을 피할 수 있어요~"
+                  }
+                ],
+                "id": "G-20261202-N1203-022",
+                "recordIds": [
+                  "G-20261202-N1203-022"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A97:Q97"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "주름 보톡스",
+                "category": "당일 예약·내원 시간",
+                "verdict": "normal-ops",
+                "reason": "오늘 예약할 수 있느냐는 질문에 영업시간이 10시부터 20시까지라고 답하고 보톡스만 받으면 19시, 다른 시술도 받으면 18시 30분 전 내원을 권했다. 직원 가이드 07은 평일 10~20시, 가이드 06은 마지막 예약을 평일 19시 30분으로 안내해 권한 시간이 그 안에 있고, 6층 접수와 주소 안내도 가이드와 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "今天可以約嗎",
+                    "ko": "오늘 예약할 수 있나요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "今天營業時間是早上十點到晚上八點，為了確保諮詢+施作時間充足，建議最晚七點前來院(只施作肉毒的話)",
+                    "ko": "오늘 영업시간은 오전 10시부터 오후 8시까지이며, 상담+시술 시간을 충분히 확보하기 위해 늦어도 7시 전에 내원하시길 권해 드립니다(보톡스만 시술하시는 경우)"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "若您還希望施作其他療程，建議六點半前來院喔!",
+                    "ko": "다른 시술도 함께 받으시려면 6시 반 전에 내원하시길 권해 드려요!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "直接幫我們到六樓櫃台報到就可以囉~",
+                    "ko": "6층 데스크로 바로 오셔서 접수해 주시면 돼요~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "📍麗朵 Beauty Blossom 皮膚科 地址 :\n首爾市麻浦區楊花路66號\n서울 마포구 양화로 66\n66 Yanghwa-ro, Mapo-gu, Seoul\n\nMedione 醫療中心 6樓（合井站3號出口）\nMedione Medical Center, 6th Floor\n\nGoogle Map：https://share.google/ULRwTEVm9PHDQ2mFr\nNaver Map：https://naver.me/x7nICmp3",
+                    "ko": "📍麗朵 Beauty Blossom 피부과 주소 :\n서울시 마포구 양화로 66\n서울 마포구 양화로 66\n66 Yanghwa-ro, Mapo-gu, Seoul\n\nMedione 메디컬센터 6층(합정역 3번 출구)\nMedione Medical Center, 6th Floor\n\nGoogle Map：https://share.google/ULRwTEVm9PHDQ2mFr\nNaver Map：https://naver.me/x7nICmp3"
+                  }
+                ],
+                "id": "G-20261202-N1203-023",
+                "recordIds": [
+                  "G-20261202-N1203-023"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A98:Q98"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "사각턱(교근) 보톡스·턱선 보톡스",
+                "category": "가격",
+                "verdict": "image",
+                "reason": "교근(저작근)과 턱선 리프팅 비용 문의에 담당자가 교근 보톡스와 턱선 보톡스 가격을 각각 참고하시라며 안내했고, 턱선 보톡스 가격은 이미지로 보냈다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "舉嚼肌+下顎線拉提價位多少",
+                    "ko": "교근+턱선 리프팅 가격이 어떻게 되나요"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "咀嚼肌肉毒可以參考這邊價格~",
+                    "ko": "저작근 보톡스는 이쪽 가격을 참고해 주세요~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "下顎綫肉毒可以參考這裏喲~",
+                    "ko": "턱선 보톡스는 여기를 참고해 주세요~",
+                    "image": true
+                  }
+                ],
+                "id": "G-20261202-N1203-024",
+                "recordIds": [
+                  "G-20261202-N1203-024"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A99:Q99"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "피부관리",
+                "category": "가격",
+                "verdict": "image",
+                "reason": "피부관리 시술이 있는지 묻자 담당자가 있다고 답하고 피부관리 가격 이미지를 보냈다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "有皮膚管理的項目嗎",
+                    "ko": "피부 관리 항목이 있나요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "有的喔~皮膚管理的價格這邊可以先給您參考喔😊",
+                    "ko": "있어요~ 피부 관리 가격을 먼저 참고하시도록 보내 드립니다😊"
+                  }
+                ],
+                "id": "G-20261202-N1203-025",
+                "recordIds": [
+                  "G-20261202-N1203-025"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A100:Q100"
+              },
+              {
+                "kind": "ops",
+                "country": "US",
+                "procedure": "피코슈어 토닝·피코 이레이저",
+                "category": "예약 취소",
+                "verdict": "normal-ops",
+                "reason": "고객이 예약 취소를 요청하자 담당자가 취소할 수 있다고 답하고 다른 날짜로 변경할지 물었다. 직원 가이드 06은 취소 요청을 확인하고 처리 결과를 안내하도록 하고, 가이드 07도 변경·취소 요청을 기록한 뒤 결과를 안내하도록 해 같은 절차다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-11-23",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello I’d like to\nCancel",
+                    "ko": "안녕하세요 취소를\n하고 싶습니다"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Of course, we can cancel your appointment. Would you prefer to reschedule for another date?😊",
+                    "ko": "물론입니다, 예약을 취소해 드릴 수 있습니다. 다른 날짜로 일정을 변경하시겠어요?😊"
+                  }
+                ],
+                "id": "G-20261202-N1203-026",
+                "recordIds": [
+                  "G-20261202-N1203-026"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A101:Q101"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "확인되지 않음",
+                "category": "중국어 통역",
+                "verdict": "normal-ops",
+                "reason": "방문 때 중국어 통역이 필요하다는 문의에 병원에 중국어 통역 직원이 있다고 답했다. 직원 가이드 07은 고객 언어에 맞춰 응대하도록 안내하며 사람 직원의 운영 응대로 문제없다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "到院時需要中文翻譯服務",
+                    "ko": "내원 시 중국어 통역 서비스가 필요합니다"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "沒問題！",
+                    "ko": "문제없어요!"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "我們院內都有中文翻譯人員，這個不用擔心喔✅",
+                    "ko": "저희 병원에는 중국어 통역 직원이 있어서 이 부분은 걱정하지 않으셔도 돼요✅"
+                  }
+                ],
+                "id": "G-20261202-N1203-027",
+                "recordIds": [
+                  "G-20261202-N1203-027"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A102:Q102"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "필러(얼굴 비대칭·볼 꺼짐)",
+                "category": "시술 추천·예약",
+                "verdict": "normal",
+                "reason": "얼굴 좌우 대칭 문의에 담당자가 근육·지방·처짐·꺼짐 중 원인을 먼저 봐야 한다고 답하고, 볼이 꺼진 경우 히알루론산 필러 보충을 안내했다. 직원 가이드 01은 처짐·볼륨 부족·지방을 먼저 확인하도록, 가이드 02는 필러가 꺼진 볼을 채운다고 안내해 같다. 이어 보낸 예약 정보 양식도 가이드 11의 번체 중국어 양식과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "想問如果要讓臉部兩邊線條對稱會建議做什麼項目",
+                    "ko": "얼굴 양쪽 라인을 대칭으로 만들려면 어떤 시술을 추천하시는지 여쭤보고 싶어요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我自己是覺得臉部凹陷",
+                    "ko": "저는 얼굴이 꺼져 있는 것 같아요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "還是去現場諮詢會比較清楚",
+                    "ko": "역시 현장에 가서 상담받는 게 더 확실하겠네요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "好那我再預約",
+                    "ko": "좋아요, 그럼 제가 다시 예약할게요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "好",
+                    "ko": "네"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "好！那我確認好時間預約！",
+                    "ko": "네! 그럼 시간을 확인하고 예약할게요!"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "您好，主要是需要先確認不對稱的原因，主要是來自肌肉、脂肪、鬆弛，還是臉部凹陷／骨架差異喔~",
+                    "ko": "안녕하세요, 먼저 비대칭의 원인을 확인해야 해요. 근육, 지방, 처짐, 아니면 얼굴 꺼짐/골격 차이에서 오는 것인지요~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "因為原因不同推薦施作的療程項目也會不同!",
+                    "ko": "원인에 따라 권해 드리는 시술 항목도 달라지거든요!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "所以現場諮詢後判斷原因推薦會比較準確喔~",
+                    "ko": "그래서 현장 상담 후 원인을 판단해 추천해 드리는 편이 더 정확해요~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "如果是一側臉頰或中臉比較凹、飽滿度不同，則可以考慮用玻尿酸做局部填充，讓左右輪廓看起來更平衡",
+                    "ko": "한쪽 볼이나 중안면이 더 꺼져 있거나 도톰한 정도가 다른 경우에는 히알루론산으로 부분 필러를 넣어 좌우 윤곽이 더 균형 있어 보이게 하는 것을 고려해 볼 수 있어요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我們都可以先安排預約，現場諮詢時再決定施作療程，都會根據您的需求推薦合適的項目給您~",
+                    "ko": "먼저 예약을 잡아 두시고, 현장 상담 때 시술을 결정하셔도 됩니다. 고객님의 필요에 맞춰 적합한 항목을 추천해 드려요~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "✍️ 預約資訊填寫\n若需要預約的話，再麻煩您填寫以下資訊並傳給我們，謝謝😊\n\n・護照英文姓名（姓氏在前/統一大寫）：\n・生日（西元 YYYY/MM/DD）：\n・希望療程：\n・預約日期&時間：\n・是否希望進行皮膚檢測：\n※ 不確定療程也沒關係，可填「現場諮詢」\n👭 若有同行的朋友，請每位分別填寫一份預約資訊喔！\n\n📌 預約前請留意\n收到您的資訊後，我們會盡快確認並協助安排預約。",
+                    "ko": "✍️ 예약 정보 작성\n예약이 필요하시면 아래 정보를 작성해서 보내 주세요, 감사합니다😊\n\n・여권 영문 이름(성 먼저/모두 대문자)：\n・생년월일(서기 YYYY/MM/DD)：\n・희망 시술：\n・예약 날짜&시간：\n・피부 검사 희망 여부：\n※ 시술이 정해지지 않았어도 괜찮아요, '현장 상담'이라고 적어 주셔도 됩니다\n👭 함께 오시는 친구가 있으면 한 분씩 각각 예약 정보를 작성해 주세요！\n\n📌 예약 전 참고해 주세요\n정보를 받은 뒤 최대한 빨리 확인하고 예약을 도와드리겠습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "若需要預約的話再幫我們填寫表單，謝謝",
+                    "ko": "예약이 필요하시면 양식을 작성해 주세요, 감사합니다"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "好的，有其他問題都可以再詢問，謝謝!",
+                    "ko": "네, 다른 문의가 있으시면 언제든 다시 문의해 주세요, 감사합니다!"
+                  }
+                ],
+                "id": "G-20261202-N1203-028",
+                "recordIds": [
+                  "G-20261202-N1203-028"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A103:Q103"
+              },
+              {
+                "kind": "ops",
+                "country": "AU",
+                "procedure": "인모드 V라인 리프팅",
+                "category": "예약 변경",
+                "verdict": "normal-ops",
+                "reason": "방문이 어렵다며 내일 와도 되냐고 묻자 담당자가 일정 변경이 가능하다고 답하고 내일 원하는 시간을 물었다. 직원 가이드 07도 변경 요청을 기록하고 새 일정이 가능한 시간인지 다시 확인하도록 안내해 같은 절차다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Can’t make it can I come in tomorrow?",
+                    "ko": "못 갈 것 같아요. 내일 가도 될까요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Of course, we can reschedule your appointment! What time would you prefer tomorrow?😊",
+                    "ko": "물론입니다, 예약을 변경해 드릴 수 있습니다! 내일은 몇 시가 좋으신가요?😊"
+                  }
+                ],
+                "id": "G-20261202-N1203-029",
+                "recordIds": [
+                  "G-20261202-N1203-029"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A104:Q104"
+              },
+              {
+                "kind": "consult",
+                "country": "TH",
+                "procedure": "주름 보톡스",
+                "category": "가격(프로모션)",
+                "verdict": "image",
+                "reason": "상품 유입 뒤 고객이 추가 가격을 묻자 담당자가 프로모션 이미지를 보내고, 더 궁금하거나 예약하려면 LINE을 추가하라며 태국인 관리자와 태국어 통역사가 있다고 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "ราคาเพิ่มเติม",
+                    "ko": "추가 가격"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "สวัสดีค่ะ ตอนนี้ทางคลินิกมีโปรโมชั่นอยู่ตามภาพเลยนะคะ\n\nหากมีข้อสงสัยใดๆเพิ่มเติมหรือต้องการจองคิวสามารถแอดไลน์มาสอบถามได้เลยค่ะ มีแอดมินคนไทยและล่ามไทยให้บริการอยู่ตลอดนะคะะ 🥰🙏",
+                    "ko": "안녕하세요, 지금 병원에서 이미지와 같은 프로모션을 진행하고 있어요.\n\n궁금한 점이 더 있거나 예약하고 싶으시면 LINE을 추가해서 문의하실 수 있어요. 태국인 관리자와 태국어 통역사가 항상 도와드리고 있어요 🥰🙏",
+                    "image": true
+                  }
+                ],
+                "id": "G-20261202-N1203-030",
+                "recordIds": [
+                  "G-20261202-N1203-030"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A105:Q105"
+              },
+              {
+                "kind": "consult",
+                "country": "TH",
+                "procedure": "주름 보톡스",
+                "category": "시술 부위·용량",
+                "verdict": "normal",
+                "reason": "주름 보톡스 3부위로 고를 수 있는 부위로 이마·미간·눈가·눈밑·콧등·턱을 든 것은 수가표 10 주름 보톡스 3부위 항목의 부위(이마, 미간, 눈가, 눈밑, 콧등, 자갈턱)와 같다. 유닛 수는 선택 부위와 근육 상태에 따라 의사가 정한다는 답은 가이드 06 질문 8과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Botoxริ้วรอย3จุดบริเวณจุดไหนบ้างคะ",
+                    "ko": "Botox 주름 3곳은 어느 부위들인가요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "กี่ยูนิตคะ",
+                    "ko": "몇 유닛인가요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "ลูกค้าสามารถเลือกได้ทั้ง หน้าผาก หว่างคิ้ว เหนือคิ้ว หางตา ใต้ตา สันจมูก คาง เลยค่ะะ",
+                    "ko": "고객님은 이마, 미간, 눈썹 위, 눈꼬리, 눈 밑, 콧등, 턱 모두 선택하실 수 있어요."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "จำนวนยูนิตจะไม่ได้กำหนดตายตัวค่ะ 😊 เพราะขึ้นอยู่กับว่าลูกค้าเลือกฉีดบริเวณไหนบ้าง และความแข็งแรงของกล้ามเนื้อแต่ละจุดไม่เท่ากัน\n\nคุณหมอจะประเมินหน้าผาก หว่างคิ้ว หางตา หรือจุดที่เลือกก่อน แล้วกำหนดจำนวนยูนิตที่เหมาะสมให้ค่ะ",
+                    "ko": "유닛 수는 정해져 있지 않아요 😊 고객님이 어느 부위에 주사를 맞기로 선택하느냐에 따라 다르고, 부위마다 근육의 강도도 같지 않기 때문이에요.\n\n의사 선생님이 이마, 미간, 눈꼬리 또는 선택하신 부위를 먼저 평가한 뒤 적절한 유닛 수를 정해 드릴 거예요."
+                  }
+                ],
+                "id": "G-20261202-N1203-031",
+                "recordIds": [
+                  "G-20261202-N1203-031"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A106:Q106"
+              },
+              {
+                "kind": "consult",
+                "country": "JP",
+                "procedure": "사각턱·침샘 보톡스",
+                "category": "예약 일정·프로모션 안내",
+                "verdict": "followup",
+                "reason": "일본 국적 고객이 12월 12일 12:30·13:00·13:30 일정을 선택했는데 담당자는 그 일정의 가부를 알리지 않고 프로모션 이미지와 LINE 문의만 안내했다. 가이드 11은 일본 고객의 예약·상담을 공식 LINE에서 받는다고 안내하는데, 일본어로 응대한 고객에게 태국어 직원·태국어 통역이 돕는다는 문구가 나가 일정 가부와 LINE 예약 접수 방법 안내가 빠졌다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "오\n고객이 제안한 일정 중\n하나를 선택해주세요\n제안받은 일정이 어렵다면,\n채팅으로 일정을 조율해주세요\n2026년 12월 12일 12:30\n2026년 12월 12일 13:00\n2026년 12월 12일 13:30\n이 일정으로 확정하기",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "こんにちは。現在、当院では画像に掲載のキャンペーンを実施しております。\nご不明な点やご質問がございましたら、当院のLINEを友だち追加のうえ、お気軽にお問い合わせください。タイ語対応スタッフとタイ語通訳がサポートいたします。🥰🙏",
+                    "ko": "안녕하세요. 현재 저희 병원에서는 이미지에 게재된 캠페인을 진행하고 있습니다.\n궁금한 점이나 질문이 있으시면 저희 병원 LINE을 친구 추가하신 뒤 편하게 문의해 주세요. 태국어 대응 직원과 태국어 통역이 도와드립니다. 🥰🙏",
+                    "image": true
+                  }
+                ],
+                "id": "G-20261202-N1203-032",
+                "recordIds": [
+                  "G-20261202-N1203-032"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A107:Q107"
+              },
+              {
+                "kind": "inflow",
+                "country": "TW",
+                "procedure": "슈링크 유니버스",
+                "category": "가격",
+                "verdict": "image",
+                "reason": "대만 고객이 슈링크 유니버스(海芙音波) 상품 문의로 시작한 뒤 고객 글 없이 담당자가 가격 이미지와 참고하시라는 안내 문장을 보냈다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "직접 작성한 질문 없음(슈링크 유니버스 상품 유입)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "海芙音波的價格這邊可以先給您參考喔😊",
+                    "ko": "海芙音波(하이푸 음파) 가격을 우선 참고하시도록 보내드립니다😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "如果還有任何問題，或是有想再了解的療程，都可以隨時跟我們說～\n謝謝您🤍",
+                    "ko": "추가로 궁금한 점이 있거나 더 알고 싶은 시술이 있으시면 언제든지 말씀해 주세요~\n감사합니다🤍"
+                  }
+                ],
+                "id": "G-20261202-N1203-033",
+                "recordIds": [
+                  "G-20261202-N1203-033"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A108:Q108"
+              }
+            ],
+            "merged": [],
+            "unavailable": {
+              "recordIds": [
+                "G-20261202-N1203-U001",
+                "G-20261202-N1203-U002",
+                "G-20261202-N1203-U003",
+                "G-20261202-N1203-U004"
+              ],
+              "reasons": [
+                {
+                  "reason": "답변 전 새 채팅 메시지",
+                  "recordIds": [
+                    "G-20261202-N1203-U001",
+                    "G-20261202-N1203-U002",
+                    "G-20261202-N1203-U003",
+                    "G-20261202-N1203-U004"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "platform": "gangnamunni",
           "date": "2026-12-01",
           "status": "partial",
           "auditState": "source-availability-partial",
@@ -581,7 +2895,7 @@ window.SUPERVISION_DATA = {
           "autoMessages": null,
           "systemMessages": null,
           "deletedMessages": null,
-          "reviewedRooms": 16,
+          "reviewedRooms": 23,
           "verdicts": null,
           "countries": [],
           "cases": [],
@@ -590,7 +2904,7 @@ window.SUPERVISION_DATA = {
           "conversations": [],
           "issues": [],
           "followUps": [],
-          "reviewScope": "전체 상태 목록에서 12월 1일 마지막 활동 방 28곳을 확인했다. 이번에 읽은 방 중 24곳에서 이 날짜의 메시지를 확인했으며 상담 24건을 기록했고 지적은 2건이다. 답변 전 새 채팅 메시지 4곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다.",
+          "reviewScope": "전체 상태 목록에서 12월 1일 마지막 활동 방 28곳을 확인했다. 이번에 읽은 방 중 24곳에서 이 날짜의 메시지를 확인했으며 상담 24건을 기록했고 지적은 2건이다. 답변 전 새 채팅 메시지 4곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다. 12월 2일에 읽을 수 있게 된 12월 1일 문의 9건을 이 날짜에 추가했다.",
           "availabilityCoverage": {
             "targetDate": "2026-12-01",
             "observedAt": "2026-12-01T23:28:39.834Z",
@@ -600,7 +2914,7 @@ window.SUPERVISION_DATA = {
             "observedCandidateCount": 28,
             "bodyRoomsOpened": 24,
             "actualBodyDateMembership": "confirmed-subset",
-            "reason": "전체 상태 목록에서 12월 1일 마지막 활동 방 28곳을 확인했다. 이번에 읽은 방 중 24곳에서 이 날짜의 메시지를 확인했으며 상담 24건을 기록했고 지적은 2건이다. 답변 전 새 채팅 메시지 4곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다.",
+            "reason": "전체 상태 목록에서 12월 1일 마지막 활동 방 28곳을 확인했다. 이번에 읽은 방 중 24곳에서 이 날짜의 메시지를 확인했으며 상담 24건을 기록했고 지적은 2건이다. 답변 전 새 채팅 메시지 4곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다. 12월 2일에 읽을 수 있게 된 12월 1일 문의 9건을 이 날짜에 추가했다.",
             "safetyNotes": [
               "실행 당일(12월 2일) 활동 방은 열지 않았다."
             ],
@@ -1365,11 +3679,254 @@ window.SUPERVISION_DATA = {
               "targetDayState": "unknown",
               "targetDate": "2026-12-01",
               "hasOriginal": false
+            },
+            {
+              "id": "G-20261201-N1203-001",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A12:Q12"
+            },
+            {
+              "id": "G-20261201-N1203-002",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A13:Q13"
+            },
+            {
+              "id": "G-20261201-N1203-003",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A14:Q14"
+            },
+            {
+              "id": "G-20261201-N1203-004",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A15:Q15"
+            },
+            {
+              "id": "G-20261201-N1203-005",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A16:Q16"
+            },
+            {
+              "id": "G-20261201-N1203-006",
+              "country": "AU",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A17:Q17"
+            },
+            {
+              "id": "G-20261201-N1203-007",
+              "country": "JP",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A18:Q18"
+            },
+            {
+              "id": "G-20261201-N1203-008",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A19:Q19"
+            },
+            {
+              "id": "G-20261201-N1203-009",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A20:Q20"
             }
           ],
           "qaReviewFinalization": {
             "schemaVersion": 2,
-            "finalizedAt": "2026-12-02T00:10:09.352Z",
+            "finalizedAt": "2026-12-03T00:58:57.446Z",
             "finalStatus": "completed",
             "sourceCoverage": "partial",
             "exchanges": [
@@ -2376,6 +4933,312 @@ window.SUPERVISION_DATA = {
                   "G-20261201-N1202-024"
                 ],
                 "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=4104907&range=A116:Q116"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "확인되지 않음",
+                "category": "짐 보관",
+                "verdict": "normal-ops",
+                "reason": "고객이 짐을 맡길 곳이 있는지 묻자 담당자가 보관할 곳이 있다고 답했고, 고객의 감사 인사에는 내일 만나자고 인사했다. 사람 직원의 시설 운영 응대로 문제없다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "你好 想詢問 如果有帶著行李有地方可以保管嗎",
+                    "ko": "안녕하세요, 여쭤보고 싶은데요, 짐을 가지고 가면 보관할 곳이 있나요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "沒問題謝謝",
+                    "ko": "문제없어요 감사합니다"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "有的",
+                    "ko": "네, 있어요"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "我們有可以寄放行李的地方喔~",
+                    "ko": "저희는 짐을 맡길 수 있는 곳이 있어요~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "那我們明天見喔~",
+                    "ko": "그럼 내일 뵐게요~"
+                  }
+                ],
+                "id": "G-20261201-N1203-001",
+                "recordIds": [
+                  "G-20261201-N1203-001"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A12:Q12"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "포텐자 골드 마이크로니들",
+                "category": "효과·횟수",
+                "verdict": "normal",
+                "reason": "한 번 받아도 효과가 있고 여러 번 쌓일수록 좋아진다는 답은 가이드 09 포텐자 안내문의 효과 설명(여러 차례 시술을 받으면 개선 효과가 더 뚜렷)과 같다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-01",
+                "customer": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "請問只做一次療程會有效果嗎？",
+                    "ko": "한 번만 시술받아도 효과가 있나요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "黃金微針的話一次也會有效果的~",
+                    "ko": "골드 마이크로니들은 한 번만 받아도 효과가 있어요~"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "當然多次療程的累積，之後間隔施作的時間就可以越來越長!",
+                    "ko": "물론 여러 번 시술이 쌓이면 이후 시술 간격을 점점 더 길게 가져가실 수 있어요!"
+                  }
+                ],
+                "id": "G-20261201-N1203-002",
+                "recordIds": [
+                  "G-20261201-N1203-002"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A13:Q13"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "확인되지 않음",
+                "category": "예약 문의 안내",
+                "verdict": "normal-ops",
+                "reason": "병원 문의로 채팅이 열린 뒤 고객 문의 없이 병원이 예약을 도와드릴지, 다른 문의가 있는지 먼저 물었다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-01",
+                "customer": [],
+                "staff": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "您好，要幫您預約嗎？或者是有其他問題都可以詢問，謝謝!",
+                    "ko": "안녕하세요, 예약을 도와드릴까요? 다른 궁금한 점이 있으시면 언제든 문의해 주세요, 감사합니다!"
+                  }
+                ],
+                "id": "G-20261201-N1203-003",
+                "recordIds": [
+                  "G-20261201-N1203-003"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A14:Q14"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "포텐자 골드 마이크로니들",
+                "category": "소요 시간·예약",
+                "verdict": "normal-ops",
+                "reason": "예약한 두 사람의 상담과 시술이 끝나는 시간을 묻자 1.5~2시간을 비워 두라고 안내했다. 사람 직원의 예약 운영 응대로 문제없다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "請問我上面預約的諮詢完加做完療程大概會花多久時間？兩個人都完成",
+                    "ko": "위에서 예약한 상담을 마치고 시술까지 끝내려면 대략 얼마나 걸리나요? 두 사람 모두 마치는 기준이에요"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "為了確保諮詢+施作療程時間充足，建議幫我們保留1.5-2小時喔~",
+                    "ko": "상담과 시술 시간을 충분히 확보하기 위해 1.5~2시간 정도 비워 두시길 권해 드려요~"
+                  }
+                ],
+                "id": "G-20261201-N1203-004",
+                "recordIds": [
+                  "G-20261201-N1203-004"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A15:Q15"
+              },
+              {
+                "kind": "inflow",
+                "country": "TW",
+                "procedure": "슈링크 유니버스",
+                "category": "가격",
+                "verdict": "image",
+                "reason": "슈링크 유니버스 이벤트 상품 문의로 시작한 뒤 고객 글 없이 담당자가 가격 카드와 안내 문장을 보냈고, 궁금한 점이 있으면 언제든 알려 달라고 안내했다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "직접 작성한 질문 없음(슈링크 유니버스 상품 유입)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "note": "카드 안내(본문 없음)"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "海芙音波的價格這邊可以先給您參考喔😊",
+                    "ko": "海芙音波(하이푸 음파) 가격을 우선 참고하시도록 보내드립니다😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "如果還有任何問題，或是有想再了解的療程，都可以隨時跟我們說～\n謝謝您🤍",
+                    "ko": "추가로 궁금한 점이 있거나 더 알고 싶은 시술이 있으시면 언제든지 말씀해 주세요~\n감사합니다🤍"
+                  }
+                ],
+                "id": "G-20261201-N1203-005",
+                "recordIds": [
+                  "G-20261201-N1203-005"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A16:Q16"
+              },
+              {
+                "kind": "ops",
+                "country": "AU",
+                "procedure": "인모드 V라인 리프팅",
+                "category": "예약 접수",
+                "verdict": "normal-ops",
+                "reason": "고객이 보낸 방문 희망 일정에 병원이 방문 확정 카드로 12월 2일 10시를 확정했고, 방문 당일 담당자가 'See you today'라고 인사했다. 사람 직원의 예약 운영 응대로 문제없다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "M\n고객이 제안한 일정 중\n하나를 선택해주세요\n제안받은 일정이 어렵다면,\n채팅으로 일정을 조율해주세요\n2026년 12월 2일 10:00\n2026년 12월 3일 10:00\n2026년 12월 2일 10:30\n이 일정으로 확정하기",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "See you today~😊",
+                    "ko": "오늘 뵙겠습니다~😊"
+                  }
+                ],
+                "id": "G-20261201-N1203-006",
+                "recordIds": [
+                  "G-20261201-N1203-006"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A17:Q17"
+              },
+              {
+                "kind": "consult",
+                "country": "JP",
+                "procedure": "소프웨이브·온다 리프팅",
+                "category": "가격",
+                "verdict": "normal",
+                "reason": "소프웨이브 300펄스 3,069,000원과 페이스 온다 100KJ 847,000원(VAT 포함)은 수가표 17 리프팅 시트의 같은 항목 금액과 같다. 수가표 17에 페이스 온다 120KJ 항목은 없고, 담당자도 120kJ는 부위에 따라 에너지양을 정한 뒤 최종 금액을 안내한다고 답했다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "価格について知りたいです",
+                    "ko": "가격에 대해 알고 싶습니다"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "ソフウェーブ300ショット(目から下、アゴ下~首まで)の料金と\nオンダリフト120kjの料金教えてください。",
+                    "ko": "소프웨이브 300샷(눈 아래부터 턱 아래~목까지)의 요금과\n온다리프트 120kJ의 요금을 알려 주세요."
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "こんにちは。ビューティーブロッサムクリニックです🌸\nお問い合わせいただき、ありがとうございます。\n\n12月のキャンペーン料金（税込）をご案内いたします。\n\n・ソフウェーブ 300パルス　3,069,000ウォン\n・お顔のオンダリフト 100 kJ　847,000ウォン\n\nソフウェーブにつきましては、ご希望の目の下からあご下・首までの範囲を300パルスで施術できるか、ご来院時のカウンセリングにて確認いたします。\n\nオンダリフトは、上記が100 kJの料金でございます。お問い合わせの120 kJにつきましては、施術部位に応じて追加で必要なエネルギー量を確認したうえで、最終的な料金をご案内いたします。\n\nご不明な点がございましたら、どうぞお気軽にお問い合わせくださいませ🤍",
+                    "ko": "안녕하세요. 뷰티블라썸 클리닉입니다🌸\n문의해 주셔서 감사합니다.\n\n12월 캠페인 요금(세금 포함)을 안내해 드립니다.\n\n・소프웨이브 300펄스　3,069,000원\n・얼굴 온다리프트 100 kJ　847,000원\n\n소프웨이브는 원하시는 눈 아래부터 턱 아래·목까지의 범위를 300펄스로 시술할 수 있는지 내원 시 상담에서 확인하겠습니다.\n\n온다리프트는 위 금액이 100 kJ 요금입니다. 문의하신 120 kJ는 시술 부위에 따라 추가로 필요한 에너지양을 확인한 뒤 최종 요금을 안내해 드리겠습니다.\n\n궁금한 점이 있으시면 편하게 문의해 주세요🤍"
+                  }
+                ],
+                "id": "G-20261201-N1203-007",
+                "recordIds": [
+                  "G-20261201-N1203-007"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A18:Q18"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "확인되지 않음",
+                "category": "방문 전날 예약 확인",
+                "verdict": "normal-ops",
+                "reason": "병원이 방문 전날 다음 날 2명 10시 예약에 예정대로 오는지 먼저 확인했고, 고객이 오겠다고 답하자 담당자가 확인 답과 6층 접수 안내를 보냈다. 변동이 있으면 미리 알려 달라는 문구와 합정역 3번 출구 옆 건물 6층 안내는 가이드 11의 예약 리마인드·대만 예약 문구와 공식 홈페이지의 접수 6층 안내와 같다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "會哟！明天早上10:00見",
+                    "ko": "갑니다! 내일 아침 10:00에 뵙겠습니다"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "您好，這裡是麗朵 Beauty Blossom 皮膚科🌸\n想跟您確認一下，明天 [2位] 於 [10:00] 的預約是否會如期前來呢？😊\n\n📍診所位於合井站 3 號出口旁的大樓，抵達後直接至 6 樓櫃台報到即可。\n詳細地址及地圖導航，可至 LINE 選單點選「地址」查看。\n\n若行程有任何變動，再麻煩提前告訴我們～\n期待明天與您見面✨",
+                    "ko": "안녕하세요, 여기는 麗朵 Beauty Blossom 피부과입니다🌸\n내일 [2명] [10:00] 예약에 예정대로 오시는지 확인드리고 싶습니다😊\n\n📍병원은 합정역 3번 출구 옆 건물에 있으며, 도착하시면 바로 6층 접수대에서 접수하시면 됩니다.\n자세한 주소와 지도 길안내는 LINE 메뉴에서 「주소」를 눌러 확인하실 수 있습니다.\n\n일정에 변동이 있으시면 미리 알려 주세요~\n내일 뵙기를 기대합니다✨"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "沒問題，謝謝您的回覆，晚點見囉😊",
+                    "ko": "알겠습니다, 답변 감사합니다. 이따 뵙겠습니다😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "幫我們到六樓櫃台報到就可以囉!",
+                    "ko": "6층 접수대로 가서 체크인해 주시면 됩니다!"
+                  }
+                ],
+                "id": "G-20261201-N1203-008",
+                "recordIds": [
+                  "G-20261201-N1203-008"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A19:Q19"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "슈링크 유니버스",
+                "category": "중국어 통역·가격표 안내",
+                "verdict": "image",
+                "reason": "중국어 통역이 필요하다는 문의에 병원에 중국어 통역 인력이 있다고 답하고 슈링크 유니버스 가격은 이미지로 안내했다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "到院時需要中文翻譯服務",
+                    "ko": "내원 시 중국어 통역 서비스가 필요합니다"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "海芙音波的價格這邊可以先給您參考喔😊",
+                    "ko": "海芙音波(하이푸 음파) 가격을 우선 참고하시도록 보내드립니다😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我們院內都有中文翻譯人員，這個不用擔心喔✅",
+                    "ko": "저희 병원에는 중국어 통역 직원이 있어서 이 부분은 걱정하지 않으셔도 돼요✅"
+                  }
+                ],
+                "id": "G-20261201-N1203-009",
+                "recordIds": [
+                  "G-20261201-N1203-009"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A20:Q20"
               }
             ],
             "merged": [],
@@ -2415,7 +5278,7 @@ window.SUPERVISION_DATA = {
           "autoMessages": null,
           "systemMessages": null,
           "deletedMessages": null,
-          "reviewedRooms": 28,
+          "reviewedRooms": 29,
           "verdicts": null,
           "countries": [],
           "cases": [],
@@ -2424,7 +5287,7 @@ window.SUPERVISION_DATA = {
           "conversations": [],
           "issues": [],
           "followUps": [],
-          "reviewScope": "전체 상태 목록에서 11월 30일 마지막 활동 방 41곳을 확인했다. 이번에 읽은 방 중 32곳에서 이 날짜의 메시지를 확인했으며 상담 20건을 기록했고 지적은 3건이다. 답변 전 새 채팅 메시지 9곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다. 11월 30일·12월 1일에 읽을 수 있게 된 11월 30일 문의 10건을 이 날짜에 추가했다.",
+          "reviewScope": "전체 상태 목록에서 11월 30일 마지막 활동 방 41곳을 확인했다. 이번에 읽은 방 중 32곳에서 이 날짜의 메시지를 확인했으며 상담 20건을 기록했고 지적은 3건이다. 답변 전 새 채팅 메시지 9곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다. 11월 30일·12월 1일에 읽을 수 있게 된 11월 30일 문의 10건을 이 날짜에 추가했다. 12월 2일에 읽을 수 있게 된 11월 30일 문의 4건을 이 날짜에 추가했다.",
           "availabilityCoverage": {
             "targetDate": "2026-11-30",
             "observedAt": "2026-12-01T00:37:01.411Z",
@@ -2434,7 +5297,7 @@ window.SUPERVISION_DATA = {
             "observedCandidateCount": 41,
             "bodyRoomsOpened": 32,
             "actualBodyDateMembership": "confirmed-subset",
-            "reason": "전체 상태 목록에서 11월 30일 마지막 활동 방 41곳을 확인했다. 이번에 읽은 방 중 32곳에서 이 날짜의 메시지를 확인했으며 상담 20건을 기록했고 지적은 3건이다. 답변 전 새 채팅 메시지 9곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다. 11월 30일·12월 1일에 읽을 수 있게 된 11월 30일 문의 10건을 이 날짜에 추가했다.",
+            "reason": "전체 상태 목록에서 11월 30일 마지막 활동 방 41곳을 확인했다. 이번에 읽은 방 중 32곳에서 이 날짜의 메시지를 확인했으며 상담 20건을 기록했고 지적은 3건이다. 답변 전 새 채팅 메시지 9곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다. 11월 30일·12월 1일에 읽을 수 있게 된 11월 30일 문의 10건을 이 날짜에 추가했다. 12월 2일에 읽을 수 있게 된 11월 30일 문의 4건을 이 날짜에 추가했다.",
             "safetyNotes": [
               "실행 당일(12월 1일) 활동 방은 열지 않았다."
             ],
@@ -3496,11 +6359,119 @@ window.SUPERVISION_DATA = {
               "targetDate": "2026-11-30",
               "hasOriginal": true,
               "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=4104907&range=A20:Q20"
+            },
+            {
+              "id": "G-20261130-N1203-001",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 7,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-11-30",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A5:Q5"
+            },
+            {
+              "id": "G-20261130-N1203-002",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-11-30",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A6:Q6"
+            },
+            {
+              "id": "G-20261130-N1203-003",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-11-30",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A7:Q7"
+            },
+            {
+              "id": "G-20261130-N1203-004",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-11-30",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A8:Q8"
             }
           ],
           "qaReviewFinalization": {
             "schemaVersion": 2,
-            "finalizedAt": "2026-12-02T00:10:09.352Z",
+            "finalizedAt": "2026-12-03T00:58:57.446Z",
             "finalStatus": "completed",
             "sourceCoverage": "partial",
             "exchanges": [
@@ -4550,6 +7521,187 @@ window.SUPERVISION_DATA = {
                   "G-20261130-N1202-010"
                 ],
                 "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=4104907&range=A20:Q20"
+              },
+              {
+                "kind": "ops",
+                "country": "TW",
+                "procedure": "현장 상담",
+                "category": "예약",
+                "verdict": "normal-ops",
+                "reason": "1월 22일 예약 가능 여부에 오전 10시부터 가능하다고 답했고, 저녁 8시까지 영업하므로 시술 시간을 고려해 마지막 예약을 18시 30분으로 권했다. 평일 진료시간 10~20시는 가이드 07과 같다. 고객이 두 사람의 예약 정보를 보내자 같은 일시의 예약 완료 안내를 보냈고, 시술 없이 상담만 받을 때의 10,000원 조건은 가이드 11의 대만 예약 확정 문구와 같다.",
+                "questionDate": "2026-11-30",
+                "finalReplyDate": "2026-12-01",
+                "customer": [
+                  {
+                    "date": "2026-11-30",
+                    "original": "您好，我和一位朋友想預約明年1月22日施打，想請問當天還有預約名額嗎？",
+                    "ko": "안녕하세요, 저와 친구 한 명이 내년 1월 22일에 시술을 받으려고 예약하고 싶은데, 그날 아직 예약 자리가 있나요?"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "・LI JUNWEI （姓氏在前/統一大寫）：\n・生日（西元 YYYY/MM/DD）：[생년월일 가림]\n・希望療程：現場諮詢\n・預約日期&時間：1/22 14:00\n・是否希望進行皮膚檢測：否",
+                    "ko": "・LI JUNWEI (성 먼저/모두 대문자)：\n・생년월일(서기 YYYY/MM/DD)：[생년월일 가림]\n・희망 시술：현장 상담\n・예약 날짜&시간：1/22 14:00\n・피부 검사 희망 여부：아니요"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "・LI YUNCHENG （姓氏在前/統一大寫）：\n・生日（西元 YYYY/MM/DD）：[생년월일 가림]\n・希望療程：現場諮詢\n・預約日期&時間：1/22 14:00\n・是否希望進行皮膚檢測：否",
+                    "ko": "・LI YUNCHENG (성 먼저/모두 대문자)：\n・생년월일(서기 YYYY/MM/DD)：[생년월일 가림]\n・희망 시술：현장 상담\n・예약 날짜&시간：1/22 14:00\n・피부 검사 희망 여부：아니요"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-11-30",
+                    "original": "可以的喔~",
+                    "ko": "가능해요~"
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "original": "1/22的話早上10點開始可以預約",
+                    "ko": "1/22이면 오전 10시부터 예약하실 수 있어요"
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "original": "當天營業到晚上八點，為了確保諮詢+施作時間充足，建議最晚預約時間是18:30喔!",
+                    "ko": "그날은 저녁 8시까지 영업하며, 상담과 시술 시간을 충분히 확보하기 위해 가장 늦은 예약 시간은 18:30을 권해 드려요!"
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "original": "✍️ 預約資訊填寫\n若需要預約的話，再麻煩您填寫以下資訊並傳給我們，謝謝😊\n\n・護照英文姓名（姓氏在前/統一大寫）：\n・生日（西元 YYYY/MM/DD）：\n・希望療程：\n・預約日期&時間：\n・是否希望進行皮膚檢測：\n※ 不確定療程也沒關係，可填「現場諮詢」\n👭 若有同行的朋友，請每位分別填寫一份預約資訊喔！\n\n📌 預約前請留意\n收到您的資訊後，我們會盡快確認並協助安排預約。",
+                    "ko": "✍️ 예약 정보 작성\n예약이 필요하시면 아래 정보를 작성해서 보내 주세요, 감사합니다😊\n\n・여권 영문 이름(성 먼저/모두 대문자)：\n・생년월일(서기 YYYY/MM/DD)：\n・희망 시술：\n・예약 날짜&시간：\n・피부 검사 희망 여부：\n※ 시술이 정해지지 않았어도 괜찮아요, '현장 상담'이라고 적어 주셔도 됩니다\n👭 함께 오시는 친구가 있으면 한 분씩 각각 예약 정보를 작성해 주세요！\n\n📌 예약 전 참고해 주세요\n정보를 받은 뒤 최대한 빨리 확인하고 예약을 도와드리겠습니다."
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "original": "若需要預約的話，再麻煩您幫我們填寫表單就可以囉~",
+                    "ko": "예약이 필요하시면 양식을 작성해 주시면 돼요~"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "🌸 Beauty Blossom 預約完成 ✅\n\n📅 預約日期：01月22日\n⏰ 預約時間：14時00分\n👤 預約人數：2位\n\n📍 診所地址\n首爾特別市麻浦區楊花路66號\nMedione Medical Center 6樓\n（合井站3號出口）\n💡 英文／韓文地址及地圖導航，可至 LINE 選單點選「地址」查看。\n\n📌 來院前請留意\n・來院時請務必攜帶護照，以便辦理登記。\n・如需更改或取消預約，請提前透過 LINE 與我們聯繫。\n・若當天僅進行諮詢、未接受療程，將收取 ₩10,000 諮詢費。\n\n感謝您的預約，期待您的到來💗",
+                    "ko": "🌸 Beauty Blossom 예약 완료 ✅\n\n📅 예약 날짜：01월 22일\n⏰ 예약 시간：14시 00분\n👤 예약 인원：2명\n\n📍 병원 주소\n서울특별시 마포구 양화로 66\nMedione Medical Center 6층\n（합정역 3번 출구）\n💡 영문/한글 주소 및 지도 길안내는 LINE 메뉴에서 「주소」를 눌러 확인하실 수 있습니다.\n\n📌 내원 전 유의사항\n・내원 시 접수를 위해 반드시 여권을 지참해 주세요.\n・예약을 변경하거나 취소하시려면 미리 LINE으로 연락해 주세요.\n・당일 상담만 받고 시술을 받지 않으시면 상담료 ₩10,000이 부과됩니다.\n\n예약해 주셔서 감사합니다. 방문을 기다리겠습니다💗"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "這邊已經幫您完成預約囉😊",
+                    "ko": "이쪽에서 예약을 완료해 드렸습니다😊"
+                  }
+                ],
+                "id": "G-20261130-N1203-001",
+                "recordIds": [
+                  "G-20261130-N1203-001"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A5:Q5"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "피부 검사(Eve-V Muse 3D)",
+                "category": "비용",
+                "verdict": "normal",
+                "reason": "피부 검사 정가 55,000원과 결제액 30만·50만·100만 원 이상 할인(27,500원·11,000원·무료)은 가이드 07의 피부진단 비용 안내와 같다. 상담만 받을 때는 10,000원이고 시술을 받으면 없다는 답도 가이드 11과 같다.",
+                "questionDate": "2026-11-30",
+                "finalReplyDate": "2026-11-30",
+                "customer": [
+                  {
+                    "date": "2026-11-30",
+                    "original": "請問皮膚檢測需要額外收費嗎？以及現場諮詢完當天就可以做完療程嗎？",
+                    "ko": "피부 검사는 추가 비용이 있나요? 그리고 현장 상담을 마친 당일에 시술까지 받을 수 있나요?"
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "original": "不好意思，想在請問現場諮詢要額外收費嗎？",
+                    "ko": "죄송하지만 하나 더 여쭤볼게요. 현장 상담은 추가 비용이 있나요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-11-30",
+                    "original": "• 若您希望進行 Eve-V Muse 3D 肌膚檢測，原價為 55,000 韓元。\n但可依當日療程消費金額享有以下優惠：\n✔️ 消費滿 300,000 韓元：優惠價 27,500 韓元\n✔️ 消費滿 500,000 韓元：優惠價 11,000 韓元\n✔️ 消費滿 1,000,000 韓元：免費\n當天現場咨詢完一般當天就能做完療程哦",
+                    "ko": "• Eve-V Muse 3D 피부 검사를 원하시면 정가는 55,000원입니다.\n다만 당일 시술 결제 금액에 따라 다음 혜택을 받으실 수 있어요:\n✔️ 300,000원 이상 결제: 할인가 27,500원\n✔️ 500,000원 이상 결제: 할인가 11,000원\n✔️ 1,000,000원 이상 결제: 무료\n당일 현장 상담을 마치면 보통 그날 바로 시술을 받으실 수 있어요"
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "original": "如果當天只進行諮詢，會收取 ₩10,000 韓元的諮詢費；但如果當天有進行任何療程項目，就不會另外收取這筆費用喔！😊",
+                    "ko": "당일 상담만 진행하시면 상담비 ₩10,000이 부과되지만, 당일 어떤 시술이라도 받으시면 이 비용은 따로 받지 않아요! 😊"
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "original": "皮膚檢測的基本費用為 55,000 韓元。若當日消費金額達到以下標準，即可享有相應優惠：\n消費滿 300,000 韓元：皮膚檢測費用為 27,500 韓元\n消費滿 500,000 韓元：皮膚檢測費用為 11,000 韓元\n消費滿 1,000,000 韓元：可免費進行皮膚檢測\n\n以上費用將根據當日實際消費金額計算，歡迎您參考。😊",
+                    "ko": "피부 검사 기본 비용은 55,000원입니다. 당일 결제 금액이 아래 기준에 도달하면 해당 혜택을 받으실 수 있어요:\n300,000원 이상 결제: 피부 검사 비용 27,500원\n500,000원 이상 결제: 피부 검사 비용 11,000원\n1,000,000원 이상 결제: 피부 검사 무료\n\n위 비용은 당일 실제 결제 금액에 따라 계산되니 참고해 주세요. 😊"
+                  }
+                ],
+                "id": "G-20261130-N1203-002",
+                "recordIds": [
+                  "G-20261130-N1203-002"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A6:Q6"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "포텐자 골드 마이크로니들",
+                "category": "가격",
+                "verdict": "image",
+                "reason": "1월 가격이 현재 이벤트가와 차이가 큰지 묻자 12월~2월 포텐자 골드 마이크로니들 가격표를 이미지로 보냈다.",
+                "questionDate": "2026-11-30",
+                "finalReplyDate": "2026-12-01",
+                "customer": [
+                  {
+                    "date": "2026-11-30",
+                    "original": "請問一月份黃家微針的價格跟目前的優惠價差異大嗎？",
+                    "ko": "1월 황가(黃家) 마이크로니들의 가격이 현재 할인가와 차이가 큰가요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-01",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "提供您目前黃金微針12月-2月的價格表喔~",
+                    "ko": "현재 골드 마이크로니들 12월~2월 가격표를 보내 드려요~"
+                  }
+                ],
+                "id": "G-20261130-N1203-003",
+                "recordIds": [
+                  "G-20261130-N1203-003"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A7:Q7"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "포텐자 골드 마이크로니들",
+                "category": "복용 약·시술 전후 주의",
+                "verdict": "normal",
+                "reason": "먹는 A산을 복용 중이라는 고객에게 임의로 약을 끊지 말고 현재 피부 상태를 본 뒤 시술 여부를 정한다고 답했다. 가이드 01은 포텐자 시술 전 사용하는 약과 자극 제품을 확인하도록 안내해 담당자의 답과 같은 방향이다.",
+                "questionDate": "2026-11-30",
+                "finalReplyDate": "2026-12-01",
+                "customer": [
+                  {
+                    "date": "2026-11-30",
+                    "original": "我目前有服用口服a酸20mg，一個禮拜吃兩顆，請問施打前後需要停藥嗎？",
+                    "ko": "저는 현재 먹는 A산 20mg을 일주일에 두 알 복용하고 있는데, 시술 전후로 약을 중단해야 하나요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "您目前是服用 口服 A 酸 20mg、一週 2 顆的話，先不用自行停藥喔😊",
+                    "ko": "현재 먹는 A산 20mg을 일주일에 2알 복용 중이시라면, 우선 스스로 약을 끊지 않으셔도 돼요😊"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "目前口服 A 酸並不是代表一定不能做黃金微針，不過因為 A 酸期間皮膚可能會比較乾燥、敏感、屏障較脆弱，所以還是需要先看您目前的膚況再決定~",
+                    "ko": "현재 먹는 A산을 복용 중이라고 해서 골드 마이크로니들을 꼭 받을 수 없다는 뜻은 아니에요. 다만 A산 복용 기간에는 피부가 더 건조하고 민감하며 장벽이 약해질 수 있어서, 먼저 현재 피부 상태를 보고 결정해야 해요~"
+                  }
+                ],
+                "id": "G-20261130-N1203-004",
+                "recordIds": [
+                  "G-20261130-N1203-004"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A8:Q8"
               }
             ],
             "merged": [],
@@ -4599,7 +7751,7 @@ window.SUPERVISION_DATA = {
           "autoMessages": null,
           "systemMessages": null,
           "deletedMessages": null,
-          "reviewedRooms": 28,
+          "reviewedRooms": 29,
           "verdicts": null,
           "countries": [],
           "cases": [],
@@ -4608,7 +7760,7 @@ window.SUPERVISION_DATA = {
           "conversations": [],
           "issues": [],
           "followUps": [],
-          "reviewScope": "28·29일 공동 후보 59방 중 안전한 44방을 읽었으며, 그중 20방에서 29일 메시지를 확인했다. 이 날짜의 새 상담은 15건·지적은 4건이다. 29일 마지막 활동 목록 34방 중 답변 전 새 채팅 15방과 확인 당시 당일 활동 5방은 열지 않았다. 두 날짜의 읽은 방 수에는 겹치는 방이 있다. 11월 29·30일에 읽을 수 있게 된 11월 29일 문의 16건을 이 날짜에 추가했다. 12월 1일에 읽을 수 있게 된 11월 29일 문의 7건을 이 날짜에 추가했다.",
+          "reviewScope": "28·29일 공동 후보 59방 중 안전한 44방을 읽었으며, 그중 20방에서 29일 메시지를 확인했다. 이 날짜의 새 상담은 15건·지적은 4건이다. 29일 마지막 활동 목록 34방 중 답변 전 새 채팅 15방과 확인 당시 당일 활동 5방은 열지 않았다. 두 날짜의 읽은 방 수에는 겹치는 방이 있다. 11월 29·30일에 읽을 수 있게 된 11월 29일 문의 16건을 이 날짜에 추가했다. 12월 1일에 읽을 수 있게 된 11월 29일 문의 7건을 이 날짜에 추가했다. 12월 2일에 읽을 수 있게 된 11월 29일 문의 1건을 이 날짜에 추가했다.",
           "availabilityCoverage": {
             "targetDate": "2026-11-29",
             "observedAt": "2026-11-29T23:39:05.396Z",
@@ -4618,7 +7770,7 @@ window.SUPERVISION_DATA = {
             "observedCandidateCount": 59,
             "bodyRoomsOpened": 20,
             "actualBodyDateMembership": "confirmed-subset",
-            "reason": "28·29일 공동 후보 59방 중 안전한 44방을 읽었으며, 그중 20방에서 29일 메시지를 확인했다. 이 날짜의 새 상담은 15건·지적은 4건이다. 29일 마지막 활동 목록 34방 중 답변 전 새 채팅 15방과 확인 당시 당일 활동 5방은 열지 않았다. 두 날짜의 읽은 방 수에는 겹치는 방이 있다. 11월 29·30일에 읽을 수 있게 된 11월 29일 문의 16건을 이 날짜에 추가했다. 12월 1일에 읽을 수 있게 된 11월 29일 문의 7건을 이 날짜에 추가했다.",
+            "reason": "28·29일 공동 후보 59방 중 안전한 44방을 읽었으며, 그중 20방에서 29일 메시지를 확인했다. 이 날짜의 새 상담은 15건·지적은 4건이다. 29일 마지막 활동 목록 34방 중 답변 전 새 채팅 15방과 확인 당시 당일 활동 5방은 열지 않았다. 두 날짜의 읽은 방 수에는 겹치는 방이 있다. 11월 29·30일에 읽을 수 있게 된 11월 29일 문의 16건을 이 날짜에 추가했다. 12월 1일에 읽을 수 있게 된 11월 29일 문의 7건을 이 날짜에 추가했다. 12월 2일에 읽을 수 있게 된 11월 29일 문의 1건을 이 날짜에 추가했다.",
             "safetyNotes": [
               "실행 당일(11월 30일) 활동 방은 열지 않았다."
             ],
@@ -6058,11 +9210,38 @@ window.SUPERVISION_DATA = {
               "targetDate": "2026-11-29",
               "hasOriginal": true,
               "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=4104907&range=A9:Q9"
+            },
+            {
+              "id": "G-20261129-N1203-001",
+              "country": "TW",
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-11-29",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A4:Q4"
             }
           ],
           "qaReviewFinalization": {
             "schemaVersion": 2,
-            "finalizedAt": "2026-12-02T00:10:09.352Z",
+            "finalizedAt": "2026-12-03T00:58:57.446Z",
             "finalStatus": "completed",
             "sourceCoverage": "partial",
             "exchanges": [
@@ -7715,6 +10894,50 @@ window.SUPERVISION_DATA = {
                   "G-20261129-N1202-007"
                 ],
                 "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=4104907&range=A9:Q9"
+              },
+              {
+                "kind": "consult",
+                "country": "TW",
+                "procedure": "포텐자 골드 마이크로니들(300발)",
+                "category": "통역·가격",
+                "verdict": "image",
+                "reason": "중국어 통역 요청에 병원에 중국어 통역 직원이 있다고 답하고 포텐자 골드 마이크로니들 가격은 이미지로 안내했다.",
+                "questionDate": "2026-11-29",
+                "finalReplyDate": "2026-11-30",
+                "customer": [
+                  {
+                    "date": "2026-11-29",
+                    "original": "到院時需要中文翻譯服務",
+                    "ko": "내원 시 중국어 통역 서비스가 필요합니다"
+                  },
+                  {
+                    "date": "2026-11-29",
+                    "original": "想更詳細了解施術／手術內容",
+                    "ko": "시술／수술 내용을 더 자세히 알고 싶습니다"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-11-30",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "original": "黃金微針的價格這邊可以先給您參考喔😊",
+                    "ko": "골드 마이크로니들의 가격은 먼저 참고하실 수 있도록 보내 드려요😊"
+                  },
+                  {
+                    "date": "2026-11-30",
+                    "original": "我們院內都有中文翻譯人員，這個不用擔心喔✅",
+                    "ko": "저희 병원에는 중국어 통역 직원이 있어서 이 부분은 걱정하지 않으셔도 돼요✅"
+                  }
+                ],
+                "id": "G-20261129-N1203-001",
+                "recordIds": [
+                  "G-20261129-N1203-001"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A4:Q4"
               }
             ],
             "merged": [],
@@ -104321,6 +107544,3324 @@ window.SUPERVISION_DATA = {
       "days": [
         {
           "platform": "kakao-clinic",
+          "date": "2026-12-02",
+          "status": "partial",
+          "auditState": "source-availability-partial",
+          "checkedAt": "2026-12-03T00:35:35.182Z",
+          "qaAuditCheckedAt": "2026-12-03T00:35:35.182Z",
+          "cutoffAt": "2026-12-02T23:59:59+09:00",
+          "eligibleRooms": null,
+          "messageCount": null,
+          "customerMessages": null,
+          "staffMessages": null,
+          "autoMessages": null,
+          "systemMessages": null,
+          "deletedMessages": null,
+          "reviewedRooms": 52,
+          "verdicts": null,
+          "countries": [],
+          "cases": [],
+          "casesComplete": false,
+          "reviewEntries": [],
+          "conversations": [],
+          "issues": [],
+          "followUps": [],
+          "reviewScope": "전체 상담 목록에서 12월 2일 마지막 활동 방 56곳을 확인했다. 이번에 읽은 방 중 54곳에서 이 날짜의 메시지를 확인했으며 상담 23건과 자동 알림 32건을 기록했고 지적은 2건이다. 읽지 않은 새 채팅 메시지 2곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다.",
+          "availabilityCoverage": {
+            "targetDate": "2026-12-02",
+            "observedAt": "2026-12-03T00:35:35.182Z",
+            "evidenceScope": "native-safe-body-subset",
+            "providerDenominator": null,
+            "actualBodyReviewComplete": false,
+            "observedCandidateCount": 56,
+            "bodyRoomsOpened": 54,
+            "actualBodyDateMembership": "confirmed-subset",
+            "reason": "전체 상담 목록에서 12월 2일 마지막 활동 방 56곳을 확인했다. 이번에 읽은 방 중 54곳에서 이 날짜의 메시지를 확인했으며 상담 23건과 자동 알림 32건을 기록했고 지적은 2건이다. 읽지 않은 새 채팅 메시지 2곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다.",
+            "safetyNotes": [
+              "실행 당일(12월 3일) 활동 방은 열지 않았다."
+            ],
+            "exclusionNotes": [
+              "이미지 안의 내용은 판정하지 않았다."
+            ]
+          },
+          "qaAuditPrivacy": "restricted-originals",
+          "qaAuditRecords": [
+            {
+              "id": "K-20261202-A1203-001",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A21:Q21"
+            },
+            {
+              "id": "K-20261202-A1203-002",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A22:Q22"
+            },
+            {
+              "id": "K-20261202-A1203-003",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A23:Q23"
+            },
+            {
+              "id": "K-20261202-A1203-004",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A24:Q24"
+            },
+            {
+              "id": "K-20261202-A1203-005",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A25:Q25"
+            },
+            {
+              "id": "K-20261202-A1203-006",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A26:Q26"
+            },
+            {
+              "id": "K-20261202-A1203-007",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A27:Q27"
+            },
+            {
+              "id": "K-20261202-A1203-008",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A28:Q28"
+            },
+            {
+              "id": "K-20261202-A1203-009",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A29:Q29"
+            },
+            {
+              "id": "K-20261202-A1203-010",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A30:Q30"
+            },
+            {
+              "id": "K-20261202-A1203-011",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A31:Q31"
+            },
+            {
+              "id": "K-20261202-A1203-012",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A32:Q32"
+            },
+            {
+              "id": "K-20261202-A1203-013",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A33:Q33"
+            },
+            {
+              "id": "K-20261202-A1203-014",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A34:Q34"
+            },
+            {
+              "id": "K-20261202-A1203-015",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A35:Q35"
+            },
+            {
+              "id": "K-20261202-A1203-016",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A36:Q36"
+            },
+            {
+              "id": "K-20261202-A1203-017",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A37:Q37"
+            },
+            {
+              "id": "K-20261202-A1203-018",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A38:Q38"
+            },
+            {
+              "id": "K-20261202-A1203-019",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A39:Q39"
+            },
+            {
+              "id": "K-20261202-A1203-020",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A40:Q40"
+            },
+            {
+              "id": "K-20261202-A1203-021",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A41:Q41"
+            },
+            {
+              "id": "K-20261202-A1203-022",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A42:Q42"
+            },
+            {
+              "id": "K-20261202-A1203-023",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A43:Q43"
+            },
+            {
+              "id": "K-20261202-A1203-024",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A44:Q44"
+            },
+            {
+              "id": "K-20261202-N1203-001",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A45:Q45"
+            },
+            {
+              "id": "K-20261202-N1203-002",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A46:Q46"
+            },
+            {
+              "id": "K-20261202-N1203-003",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A47:Q47"
+            },
+            {
+              "id": "K-20261202-N1203-004",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A48:Q48"
+            },
+            {
+              "id": "K-20261202-N1203-005",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A49:Q49"
+            },
+            {
+              "id": "K-20261202-N1203-006",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A50:Q50"
+            },
+            {
+              "id": "K-20261202-N1203-007",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A51:Q51"
+            },
+            {
+              "id": "K-20261202-N1203-008",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 6,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A52:Q52"
+            },
+            {
+              "id": "K-20261202-N1203-009",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A53:Q53"
+            },
+            {
+              "id": "K-20261202-N1203-010",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A54:Q54"
+            },
+            {
+              "id": "K-20261202-N1203-011",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A55:Q55"
+            },
+            {
+              "id": "K-20261202-N1203-012",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 9,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 6,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A56:Q56"
+            },
+            {
+              "id": "K-20261202-N1203-013",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A57:Q57"
+            },
+            {
+              "id": "K-20261202-N1203-014",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A58:Q58"
+            },
+            {
+              "id": "K-20261202-N1203-015",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A59:Q59"
+            },
+            {
+              "id": "K-20261202-N1203-016",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A60:Q60"
+            },
+            {
+              "id": "K-20261202-N1203-017",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A61:Q61"
+            },
+            {
+              "id": "K-20261202-N1203-018",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A62:Q62"
+            },
+            {
+              "id": "K-20261202-N1203-019",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 6,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 6,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A63:Q63"
+            },
+            {
+              "id": "K-20261202-N1203-020",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A64:Q64"
+            },
+            {
+              "id": "K-20261202-N1203-021",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A65:Q65"
+            },
+            {
+              "id": "K-20261202-N1203-022",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A66:Q66"
+            },
+            {
+              "id": "K-20261202-N1203-023",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 9,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 7,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A67:Q67"
+            },
+            {
+              "id": "K-20261202-N1203-024",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A68:Q68"
+            },
+            {
+              "id": "K-20261202-N1203-025",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A69:Q69"
+            },
+            {
+              "id": "K-20261202-N1203-026",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A70:Q70"
+            },
+            {
+              "id": "K-20261202-N1203-027",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A71:Q71"
+            },
+            {
+              "id": "K-20261202-N1203-028",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A72:Q72"
+            },
+            {
+              "id": "K-20261202-N1203-029",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A73:Q73"
+            },
+            {
+              "id": "K-20261202-N1203-030",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A74:Q74"
+            },
+            {
+              "id": "K-20261202-N1203-031",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A75:Q75"
+            }
+          ],
+          "qaReviewFinalization": {
+            "schemaVersion": 2,
+            "finalizedAt": "2026-12-03T00:58:57.446Z",
+            "finalStatus": "completed",
+            "sourceCoverage": "partial",
+            "exchanges": [
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-001",
+                "recordIds": [
+                  "K-20261202-A1203-001"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A21:Q21"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-002",
+                "recordIds": [
+                  "K-20261202-A1203-002"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A22:Q22"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-003",
+                "recordIds": [
+                  "K-20261202-A1203-003"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A23:Q23"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-004",
+                "recordIds": [
+                  "K-20261202-A1203-004"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A24:Q24"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-005",
+                "recordIds": [
+                  "K-20261202-A1203-005"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A25:Q25"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-006",
+                "recordIds": [
+                  "K-20261202-A1203-006"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A26:Q26"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-007",
+                "recordIds": [
+                  "K-20261202-A1203-007"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A27:Q27"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-008",
+                "recordIds": [
+                  "K-20261202-A1203-008"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A28:Q28"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-009",
+                "recordIds": [
+                  "K-20261202-A1203-009"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A29:Q29"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-010",
+                "recordIds": [
+                  "K-20261202-A1203-010"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A30:Q30"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-011",
+                "recordIds": [
+                  "K-20261202-A1203-011"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A31:Q31"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-012",
+                "recordIds": [
+                  "K-20261202-A1203-012"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A32:Q32"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-013",
+                "recordIds": [
+                  "K-20261202-A1203-013"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A33:Q33"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-014",
+                "recordIds": [
+                  "K-20261202-A1203-014"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A34:Q34"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-015",
+                "recordIds": [
+                  "K-20261202-A1203-015"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A35:Q35"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-016",
+                "recordIds": [
+                  "K-20261202-A1203-016"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A36:Q36"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-017",
+                "recordIds": [
+                  "K-20261202-A1203-017"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A37:Q37"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-018",
+                "recordIds": [
+                  "K-20261202-A1203-018"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A38:Q38"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-019",
+                "recordIds": [
+                  "K-20261202-A1203-019"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A39:Q39"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-020",
+                "recordIds": [
+                  "K-20261202-A1203-020"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A40:Q40"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-021",
+                "recordIds": [
+                  "K-20261202-A1203-021"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A41:Q41"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-022",
+                "recordIds": [
+                  "K-20261202-A1203-022"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A42:Q42"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-023",
+                "recordIds": [
+                  "K-20261202-A1203-023"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A43:Q43"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "note": "시술 후 주의사항 링크를 병원 채널이 자동으로 보냈다(공통 안내문)."
+                  }
+                ],
+                "id": "K-20261202-A1203-024",
+                "recordIds": [
+                  "K-20261202-A1203-024"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A44:Q44"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "여신티켓 방문확정 자동 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 여신티켓에서 방문확정 버튼을 누르는 방법을 자동으로 안내했다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🎀여신티켓 확정 부탁드립니다🎀\r\n\r\n여신티켓 > 마이> 티켓/예약 > 예약 탭 > 예약 카드 선택 > 화면 하단\r\n '방문확정하기' 버튼 눌러주시면 됩니다. 감사합니다.",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-001",
+                "recordIds": [
+                  "K-20261202-N1203-001"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A45:Q45"
+              },
+              {
+                "kind": "consult",
+                "country": null,
+                "procedure": "제오민 스킨보톡스(얼굴 전체)",
+                "category": "용량·시술 범위",
+                "verdict": "normal",
+                "reason": "AI 자동응답이 안내한 얼굴 전체 스킨보톡스 25유닛·희석 후 2cc는 가이드 06의 25유닛 이상 사용, 얼굴 전체 2cc 구성 안내와 같다. 주입 횟수는 개인별로 달라 사전에 안내하기 어렵다고 답한 것도 가이드 06의 부위별 용량 사전 안내 불가 기준과 같고, 시술 범위는 얼굴 전체로 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요. 제오민 얼굴 전체 스킨보톡스 관련 문의드립니다.\n\n1. 총 몇 유닛(U)을 사용하며, 희석 후 몇 cc를 주입하나요?\n2. 얼굴 전체 기준 주사 주입 횟수와 시술 범위는 어떻게 되나요?",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요. 무엇을 도와드릴까요?\n- 이전 페이지: https://babitalk.com/",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요, 뷰티블라썸의원입니다 🌸\r\n얼굴 전체 스킨보톡스는 총 25유닛(U)을 사용하며, 희석 후 총 2cc를 나누어 주입합니다.\r\n\r\n두 번째 질문에서 ‘주입 횟수’가 한 번의 시술에서 주사를 놓는 지점 수를 말씀하시는 걸까요? 주사 지점 수는 개인의 피부 상태와 시술 범위에 따라 달라 사전에 정확한 횟수를 안내드리기 어렵습니다.\r\n\r\n시술 범위는 목 위쪽의 얼굴 전체입니다. 궁금하신 부위가 있으시면 말씀해 주세요. 해당 부위가 포함되는지 확인해 드리겠습니다.",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-002",
+                "recordIds": [
+                  "K-20261202-N1203-002"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A46:Q46"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "릴리이드 2.5cc(관자 옆 볼)",
+                "category": "예약 시간·지각 문의",
+                "verdict": "normal-ops",
+                "reason": "고객이 오후 7시 10분 예약에 7시 15분에 도착해도 시술이 되는지 묻자 AI 자동응답이 15분까지 도착하면 가능하다고 답했고, 더 늦어질 때는 미리 연락하면 예약 변경을 도와주겠다고 안내했다. 오후 7시 10분과 7시 15분은 가이드 06의 평일 마지막 예약 시간(오후 7시 30분)과 가이드 07의 평일 진료 시간(오후 8시까지) 안이다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "쌤7시15분에도착하면 시술못하나여?ㅠ",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "제가차타고가고있어서 차가근처서밀리면 더늦을수잇어서 만약더늦으면 담으로 미룰게여 ㅠ",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "네, 고객님! 오후 7시 15분까지 딱 맞춰 내원해 주시면 시술 가능하십니다. 😊\r\n다만, 마감 시간 관계로 7시 15분보다 늦어지실 경우 시술이 어려울 수 있는 점 양해 부탁드립니다.\r\n시간에 맞춰 조심히 내원해 주세요~!",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네, 고객님! 혹시 늦어지실 것 같으시면 미리 연락 부탁드립니다. 안전하게 내원해 주세요. 🤍\r\n오늘 시술이 어려울 경우 다른 날짜로 예약 변경 도와드리겠습니다!",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-003",
+                "recordIds": [
+                  "K-20261202-N1203-003"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A47:Q47"
+              },
+              {
+                "kind": "consult",
+                "country": null,
+                "procedure": "턱 보톡스",
+                "category": "미성년자 시술·예약",
+                "verdict": "normal",
+                "reason": "AI 자동응답은 미성년자가 부모님과 함께 오면 서류 없이 내원할 수 있고 혼자 오면 미성년자 동의서와 가족관계증명서를 지참하라고 답했다. 가이드 06·08·11의 미성년자 안내와 같고, 이어진 턱 보톡스 문의에는 부모님과 함께 6시에 내원하라고 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요 부모님 동반하에 미성년자 시술 가능한지 궁금합니다 2008년생입니다!",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요 부모님 동반하에 미성년자 시술 가능한지 궁금합니다 2008년생입니다!",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "턱 보톡스 시술도 가능한건가요!? 지금 어플로 예약했는데 바로가서 받을수있는지 궁금합니다!!",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "넵 감사합니다!!!",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "부모님 동행이신경우\r\n서류없이 내원가능합니다.\r\n\r\n혼자 내원해주실경우\r\n미성년자 동의서+가족관계증명서 지참 후 내원부탁드립니다. 😊❤️",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "더 궁금하신 문의사항 있으실까요?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네, 부모님과 함께 6시에 내원해주시면 감사드리겠습니다:)",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "감사합니다!",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-004",
+                "recordIds": [
+                  "K-20261202-N1203-004"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A48:Q48"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항·진료 시간·오시는 길 메뉴",
+                "verdict": "normal-ops",
+                "reason": "고객이 시술 후 주의사항·진료 시간·주차 및 오시는 길 메뉴를 차례로 누르자 병원 채널이 각 안내 카드를 보냈다. 오시는 길 카드의 양화로 66 메디원메디컬센터 6층 주소와 합정역 3번 출구, 체류시간 동안 무료 주차와 SUV 기계주차 안내는 가이드 06·08과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🤍시술 후 주의사항",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "🌸진료 시간 안내",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "✨주차 및 오시는 길",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🤍시술 후 주의사항🤍\n아래 버튼을 클릭해주세요 ",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": " 🤍문의사항 02.336.7511🤍",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "🤍뷰티블라썸의원 오시는 길🤍\n\n서울시 마포구 양화로 66 메디원메디컬센터 6층\n\n♡ 지하철 이용시(2호선/6호선)\n 합정역 3번 출구 앞 힘찬약국 건물\n\n♡ 버스 이용시\n간선버스: 271, 602, 604, 760\n지선버스: 5712, 5714, 6712, 6716\n광역버스: M6117, M6724\n\n ♡ 자차 이용시 주차안내\n메디원 메디컬센터 건물 빌딩 내 지하2층 혹은 기계주차 가능\n\n지하 주차장 진입로가 좁고 낮은 관계로 SUV 차량은 기계주차 이용 부탁 드립니다 '◡'✿\n\n(본 원 체류시간동안 무료/나가실때 차량번호 말씀해주세요.)",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-005",
+                "recordIds": [
+                  "K-20261202-N1203-005"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A49:Q49"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "피코슈어토닝",
+                "category": "예약 변경",
+                "verdict": "normal-ops",
+                "reason": "고객이 오늘 오후 7시 예약에 방문하기 어렵다며 토요일로 바꿔 달라고 하자 AI 자동응답이 토요일 오전 10시부터 가능하다고 답하고 12월 5일 오전 10시로 예약 변경을 안내했다. 토요일 오전 10시는 가이드 07의 주말 진료 시간(오전 10시~오후 4시 30분) 시작 시각이다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요 오늘 12.2(수) 19시 예약되어있는 명지호인데요.\n갑자기 야근이 잡혀서 방문이 어려울것같습니다ㅜ 혹시 5일 토요일 제일 이른시간으로 변경가능할까요?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "오전10시로 해주실수있을까요?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네 감사합니다!",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "감사합니다!",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "몇시로 변경 도와드릴까요? 지호님",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "토요일 오전 10시부터 가능하십니다! :)",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네! 12월 5일 오전 10시로 예약 변경 도와드리겠습니다!",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네 궁금하신 점 있으시면 편하게 문의주세요! 토요일에 뵙겠습니다~",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "감사합니다~",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-006",
+                "recordIds": [
+                  "K-20261202-N1203-006"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A50:Q50"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "예약 신청",
+                "verdict": "normal-ops",
+                "reason": "고객이 예약 신청 버튼을 누르자 AI 자동응답이 예약 신청에 필요한 항목을 요청하고 시술 없이 상담만 진행할 때 1만 원이 발생한다고 안내했다. 가이드 08의 예약 접수 양식과 같은 내용이다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🔔예약 신청",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🩷빠른 예약을 위해 아래 질문에 답변 부탁드립니다🩷\n\n-내원 경로(검색/소개/추천인 등):\n-성함/생년월일/연락처:\n-예약 날짜 및 시간:\n-원하시는 시술 및 상담:\n\n확인 후 예약 도와드리겠습니다. \n\n상담만 진행 하실경우 상담비 만원 발생 됩니다.\n미리 고지드리는점 양해 부탁드립니다 감사합니다  :D",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-007",
+                "recordIds": [
+                  "K-20261202-N1203-007"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A51:Q51"
+              },
+              {
+                "kind": "consult",
+                "country": null,
+                "procedure": "필러 제거(히알라제)",
+                "category": "가격 문의",
+                "verdict": "normal",
+                "reason": "AI 자동응답이 안내한 리포라제 1바이알 99,000원, 하이렉스 1바이알 121,000원(부가세 포함)은 수가표 17의 리포라제 1v·하이렉스 1v VAT 후 금액과 같고, 필러 종류·양에 따라 용량이 달라진다는 설명도 가이드 02와 같다. 수가표 10의 리포라제 행은 채널·부가세 조건이 적혀 있지 않아 비교하지 않았다. 함께 보낸 예약 접수 양식의 상담만 받을 때의 10,000원과 지정비 조건은 가이드 08과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "뮹친필러재거",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "가능한가요?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "뮹친필러가격이얼마라는얘기예요?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네네 ㅎ",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "네 안녕하세요 고객님, 무엇을 도와드릴까요?^^",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "❤️빠른 예약을 위해 아래 질문에 답변 부탁드립니다❤️\r\n\r\n▪️내원 경로(검색/소개/추천인 등):\r\n▪️성함/생년월일/연락처:\r\n▪️예약 날짜 및 시간:\r\n▪️원하시는 시술 및 상담:\r\n\r\n확인 후 예약 도와드리겠습니다.\r\n\r\n▪️상담만 진행하실 경우 상담비 10,000원이 발생합니다.\r\n\r\n▪️미성년자의 경우 미성년자 동의서와 가족관계증명서 지참 후 내원부탁드립니다.\r\n*부모님 동반시 서류 지참 안해주셔도 됩니다.\r\n\r\n▪️피부진단(eve) 진행 원하실경우 비용안내 드립니다.\r\n✔️ 비용: 55,000원\r\n\r\n▪️원장님 지정 원하실경우 비용 안내드립니다.\r\n 강남언니, 여신티켓, 바비톡 어플 이벤트 시술은 원장님 지정이 불가합니다.\r\n원내가 결제시 지정 가능합니다.\r\n· 원장님 지정: 시술 금액의 10% (최소 30,000원)\r\n· 대표원장님 지정: 시술 금액의 20% (최소 50,000원)\r\n\r\n미리 안내드리며, 고객님의 너그러운 양해 부탁드립니다. 감사합니다.",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "저희 의원에서는 필러를 녹이는 히알라제 시술도 진행하고 있습니다!\r\n\r\n▪️ 리포라제 1V: 99,000원\r\n▪️ 하이렉스 1V: 121,000원\r\n\r\n안내드린 금액은 모두 부가세 포함 가격입니다.\r\n\r\n필러의 양과 시술 부위에 따라 필요한 용량은 달라질 수 있습니다.",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "저희 리포라제, 하이렉스 둘 다 필러를 녹이는 주사입니다!\r\n제형이나 특징의 차이입니다! \r\n두 제품 모두 필러를 녹이는 효과가 있으며, 기존에 시술받으신 필러의 종류와 양, 시술 부위 및 개인의 피부 상태에 따라 적합한 제품과 필요한 용량이 달라질 수 있습니다.",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "리포라제라는 제품으로 시술하게 되시면, (1바이알 사용 시)99,000원, 하이렉스 사용 시 (1바이알 사용 시) 121,000원입니다!",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "더 궁금하신 문의사항 있으실까요?",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-008",
+                "recordIds": [
+                  "K-20261202-N1203-008"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A52:Q52"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "진료 시간 안내 메뉴",
+                "verdict": "auto",
+                "reason": "고객이 진료 시간 안내 메뉴를 선택하자 병원 채널이 문의 전화번호 카드를 자동으로 보냈다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🌸진료 시간 안내",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": " 🤍문의사항 02.336.7511🤍",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-009",
+                "recordIds": [
+                  "K-20261202-N1203-009"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A53:Q53"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "리쥬란 아이",
+                "category": "예약 신청·변경",
+                "verdict": "normal-ops",
+                "reason": "고객이 오늘 오후 6시 아이 리쥬란 예약 가능 여부를 묻자 AI 자동응답이 가능하다며 예약 확정을 안내했고, 오후 6시는 가이드 06의 평일 마지막 예약 시간(오후 7시 30분) 안이다. 이후 일요일 낮 12시 30분으로 바꿔 달라는 요청에 12월 6일 일요일 12시 30분 변경을 안내했고, 가이드 06의 주말 마지막 예약 시간(오후 3시 30분) 안이다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "오늘 18시 아이리쥬란 예약 가능할까요?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "오늘 18시 예약 이번주 일요일 12시반으로 변경 부탁드립니다.",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "네, 고객님. 가능합니다! 오늘 오후 6시로 예약해 드리겠습니다. 😊",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요, 뷰티블라썸의원입니다🌸\r\n고객님의 예약이 정상적으로 확정되었습니다!\r\n\r\n예약해 주셔서 감사드리며, 예약하신 일정에 맞춰 방문 부탁드립니다. 변경 사항이 있으실 경우 미리 연락 주시면 확인 도와드리겠습니다:)\r\n\r\n그럼 예약일에 뵙겠습니다. 감사합니다!",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네 ,서현님.12월6일 일요일 12시반으로 예약변경도와드렸습니다 \r\n감사합니다 ^^",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-010",
+                "recordIds": [
+                  "K-20261202-N1203-010"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A54:Q54"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "사진 전송·일정 확인",
+                "verdict": "normal-ops",
+                "reason": "고객이 방금 상담을 받은 사람이라며 사진을 보냈다고 알리자 AI 자동응답이 내선으로 안내했다며 일정 확인 후 연락해 달라고 답했다. 사진 전송에 대한 접수 응대로 예약·운영 안내에 해당한다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "방금 상담한 박영석입니다",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "사진보내용",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "내선으로 안내드렸습니다:) 일정확인 후 연락주세요! 감사합니다~",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-011",
+                "recordIds": [
+                  "K-20261202-N1203-011"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A55:Q55"
+              },
+              {
+                "kind": "consult",
+                "country": null,
+                "procedure": "필러(눈밑·볼)",
+                "category": "시술 후 경과·리터치 비용",
+                "verdict": "normal",
+                "reason": "필러 시술 뒤 오른쪽 볼에 선이 그어진 느낌과 눈밑 효과 부족을 말한 고객에게 AI 자동응답이 사진을 요청하고 원장님 확인 전에는 누르거나 마사지하지 말라고 안내했으며, 가이드 09 필러 주의사항의 1~2주 마사지·누르기 금지와 같다. 리터치 비용과 내원 시 진행 내용 문의에는 경과 진료 예약을 묻고 내선으로 안내해 가이드 06의 필러 리터치 응대와 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "왼쪽볼은그래도나은편인데오른쪽볼은 선그어진느낌으로좀그래요;붓기는없는것같구",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "위가왼쪽아래가오른쪽",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "눈밑은효과가별로없네요",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "가면 뭐하는거예요",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "눈밑리터치하면비용발생하나요",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "🔔예약 신청",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🍀안녕하세요, 뷰티블라썸의원입니다🍀\r\n\r\n필러 시술 후 불편한 증상은 없으신지 확인 차 연락드렸으나,\r\n연결이 어려워 카카오톡으로 안내드립니다.\r\n\r\n시술 후 약간의 붓기나 멍은 자연스러운 반응이니 크게 걱정하지 않으셔도 됩니다.\r\n다만 불편하시거나 궁금한 점이 있으시다면 언제든 원내로 편하게 연락 주세요.\r\n자세하게 안내 도와드리겠습니다.\r\n\r\n내원해주셔서 다시 한 번 감사드리며, 오늘도 편안한 하루 되시길 바랍니다 :)",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "고객님, 오른쪽 볼에 선이 그어진 듯 보여 신경 쓰이셨겠어요. 정확한 상태 확인을 위해 정면과 오른쪽 볼이 잘 보이는 사진을 보내주실 수 있을까요?\r\n\r\n언제부터 그렇게 보이셨는지, 통증이나 열감·피부색 변화가 있는지도 함께 알려주세요. 담당 원장님께 전달해 확인 후 안내드리겠습니다. 확인 전에는 해당 부위를 강하게 누르거나 마사지하지 말아주세요.",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "고객님 사진 보내주셔서 감사합니다. 혹시 정면 사진도 같이 보내주실수있을까요?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "내원 희망하시는 일정 언제실까요? 원장님 경과 예약 도와드리겠습니다:) 정아님~",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "🩷빠른 예약을 위해 아래 질문에 답변 부탁드립니다🩷\n\n-내원 경로(검색/소개/추천인 등):\n-성함/생년월일/연락처:\n-예약 날짜 및 시간:\n-원하시는 시술 및 상담:\n\n확인 후 예약 도와드리겠습니다. \n\n상담만 진행 하실경우 상담비 만원 발생 됩니다.\n미리 고지드리는점 양해 부탁드립니다 감사합니다  :D",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "내선으로 안내드렸습니다:)\r\n지켜보시고 편하게 연락주세요~",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-012",
+                "recordIds": [
+                  "K-20261202-N1203-012"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A56:Q56"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "예약 시간 변경",
+                "verdict": "normal-ops",
+                "reason": "토요일 10시 30분 예약을 11시 10분으로 바꿀 수 있는지 묻자 AI 자동응답이 가능하다고 답하며 12월 5일 토요일 일정으로 변경을 알렸다. 토요일 오전 11시 10분은 가이드 07의 주말 진료시간(10:00~16:30) 안이고, 고객의 감사 인사로 대화가 마무리됐다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요! 혹시 토욜 10시30분 예약이었는데 11시10분 가능할까요?~",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "감사합니다앙!",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요, 뷰티블라썸의원입니다🌸\r\n11시 10분으로 예약 변경 가능합니다!\r\n12월 5일 토요일에 뵙겠습니다.\r\n감사합니다:)",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네 좋은하루되세요:)",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-013",
+                "recordIds": [
+                  "K-20261202-N1203-013"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A57:Q57"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "이벤트 문의",
+                "verdict": "auto",
+                "reason": "고객이 이번 달 이벤트 메뉴를 선택하자 병원 채널이 이벤트 확인 버튼을 자동으로 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🩷이번달 이벤트",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": " 이번달 이벤트가 궁금하시다면?\n🩷아래 버튼을 클릭해주세요🩷",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-014",
+                "recordIds": [
+                  "K-20261202-N1203-014"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A58:Q58"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "여신티켓 방문확정 자동 안내",
+                "verdict": "auto",
+                "reason": "병원 채널이 여신티켓에서 방문확정 버튼을 누르는 방법을 자동으로 안내했다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🎀여신티켓 확정 부탁드립니다🎀\r\n\r\n여신티켓 > 마이> 티켓/예약 > 예약 탭 > 예약 카드 선택 > 화면 하단\r\n '방문확정하기' 버튼 눌러주시면 됩니다. 감사합니다.",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-015",
+                "recordIds": [
+                  "K-20261202-N1203-015"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A59:Q59"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "고객이 이름만 남겼고 병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "원정화",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🌸 Beauty Blossom 시술 후 주의사항 🌸\n\n안전한 회복을 위해 아래 링크에서 주의사항을 꼭 확인해주세요 :)\n\n\n\nhttps://beautyblossom.imweb.me/112",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-016",
+                "recordIds": [
+                  "K-20261202-N1203-016"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A60:Q60"
+              },
+              {
+                "kind": "consult",
+                "country": null,
+                "procedure": "눈가 비립종 제거",
+                "category": "시술 가능 여부·가격",
+                "verdict": "fix",
+                "severity": "suspected",
+                "reason": "눈가 비립종 제거 가격을 물은 고객에게 AI 자동응답이 개당 기본 11,000원이라고만 안내했는데, 가이드 06은 눈가 비립종을 피부 특성상 개인차에 따라 33,000~55,000원까지 들 수 있다고 안내한다. 11,000원은 가이드 06의 점제거·목 비립종 가장 작은 크기 기준이고(수가표 10의 점·쥐젖·편평사마귀 1개 VAT 후 11,000원과 같은 금액) 눈가 비립종 금액으로 확인되는 자료는 없어, 눈가 부위 금액 범위가 빠진 채 낮은 금액만 안내된 의심 건으로 본다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요 혹시눈가 비립종 제거 도 하시나요? 한두개 제거하고싶은데 가격도궁금해요",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "네 고객님, 눈쪽에 아주 가까우면 진행이 어려울 수도 있어서 내원하셔서 상담 받아보시는 걸 추천드리고, 가능하시면 사진 보내주시면 저희쪽에서 확인 도와드리겠습니다^^ 그리고 금액은 크기에 따라 다르고 기본 개당 11,000원입니다^^",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-017",
+                "recordIds": [
+                  "K-20261202-N1203-017"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A61:Q61"
+              },
+              {
+                "kind": "consult",
+                "country": null,
+                "procedure": "보톡스",
+                "category": "잔여 용량·사용기한",
+                "verdict": "normal",
+                "reason": "남은 보톡스 용량을 묻는 고객에게 AI 자동응답이 잔여 200u를 알렸고, 기간 제한이 있는지 묻자 따로 제한이 없다고 답했다. 가이드 06은 시술권의 사용기한이 별도로 정해져 있지 않다고 안내해 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "저 보톡스 남은 용량 확인하고 싶어서 연락드려용",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "기간 제한은 없죵??",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "맞으러가야되는데 시간이 나기가 어려울 것 같아서요ㅜ",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "은서님:)\r\n200u 남아계십니다.",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네 따로 기간 제한은 없습니다^^",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-018",
+                "recordIds": [
+                  "K-20261202-N1203-018"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A62:Q62"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "온다리프팅·Q-LDM·EVE 촬영",
+                "category": "예약 신청·주말 진료시간",
+                "verdict": "fix",
+                "severity": "confirmed",
+                "reason": "일요일 예약을 문의한 고객에게 AI 자동응답이 주말 진료시간을 오전 10시부터 오후 4시까지라고 안내했는데, 가이드 07은 주말·대체공휴일 10:00~16:30, 가이드 06은 일요일 4시반까지라고 안내하고 공식 홈페이지 진료시간도 주말 오전 10시~오후 4시 30분으로 같아 4시는 틀린 시간이다. 이어 안내한 12월 6일(일) 오후 2시·3시 예약은 일요일 마지막 예약 시간(가이드 06, 오후 3시 30분) 안이라 예약 자체에는 문제가 없고, 진료시간 안내만 정정 대상이다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🔔예약 신청",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "-성함/생년월일/연락처:\n정재진/[생년월일 가림]/[연락처 가림]\n-예약 날짜 및 시간:\n12월6일 일요일 \n가능시간 알려주세요\n-원하시는 시술 및 상담:\n저 회원권으로 온다리프트 받을려고 합니다 \n그리고 회원권으로 그때 받은 Q-LDM,EVE촬영도 받을려구요",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "2시 가능할까요? \n더 늦게도 시간안에 가능한가요?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "세시도 가능할까요??",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "넵 예약부탁드립니다. \n감사합니다. ",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네 감사합니다.",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🩷빠른 예약을 위해 아래 질문에 답변 부탁드립니다🩷\n\n-내원 경로(검색/소개/추천인 등):\n-성함/생년월일/연락처:\n-예약 날짜 및 시간:\n-원하시는 시술 및 상담:\n\n확인 후 예약 도와드리겠습니다. \n\n상담만 진행 하실경우 상담비 만원 발생 됩니다.\n미리 고지드리는점 양해 부탁드립니다 감사합니다  :D",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "고객님, 주말 진료시간은 오전 10시부터 오후 4시까지입니다. 예약을 원하시는 시간대를 알려주시면 확인 후 안내해 드리겠습니다. 😊",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네, 고객님! 😊 오후 2시 예약 가능하십니다\r\n혹시 오후 2시보다 늦은 시간대를 희망하실까요? 원하시는 시간 말씀해 주시면 예약 가능 여부 확인해 드리겠습니다 🤍",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네! 3시 가능하십니다! 12월 6일 3시로 예약 도와드릴까요? :)",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네! 12월 6일 3시로 예약도와드렸습니다 ~\r\n감사합니다 ^^",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "좋은 하루 보내세요~!",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-019",
+                "recordIds": [
+                  "K-20261202-N1203-019"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A63:Q63"
+              },
+              {
+                "kind": "consult",
+                "country": null,
+                "procedure": "승모근 보톡스",
+                "category": "눈앞 개봉·원장 지정",
+                "verdict": "normal",
+                "reason": "승모근 보톡스의 정품·정량 확인을 위한 눈앞 개봉과 원장 지정 가능 여부를 묻자 AI 자동응답이 요청하면 눈앞 개봉이 가능하다고 답했고, 가이드 06도 별도 요청 시에만 눈앞 개봉을 해 준다고 안내한다. 이벤트 시술은 원장 지정이 불가하고 원내 월 이벤트 금액 결제 시에만 원장님 10%(최소 3만 원)·대표원장님 20%(최소 5만 원)라는 안내도 가이드 07과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요 승모근보톡스 하려고 합니다.\n정품 정량 확인, 눈앞에서 개봉 후 시술 가능할까요\n그리고 원장님으로 지정될까요",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요 고객님. 네, 요청해주시면 눈앞개봉 가능하십니다!\r\n\r\n강남언니/여신티켓/바비톡 이벤트 시술은 원장님 지정이 불가하며,\r\n\r\n원내 월 이벤트 금액으로 결제 하실경우만 원장님 지정 가능하십니다.\r\n　· 원장님 지정: 지정비 10%발생 (최소 지정비3만원)\r\n　· 대표원장님 지정: 시술 금액의 20% 발생 (최소 지정비5만원)\r\n\r\n항상 편안한 진료로 보답하겠습니다.\r\n더 궁금하신 점 있으시면 문의주시면 답변드리겠습니다!",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-020",
+                "recordIds": [
+                  "K-20261202-N1203-020"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A64:Q64"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "외부 업체 제안",
+                "verdict": "normal-ops",
+                "reason": "고객 문의가 아니라 외부 업체의 콘텐츠 협업 제안성 연락이었고 AI 자동응답이 마케팅 관련 내용은 메일로 보내 달라고 안내했다. 업체의 감사 인사로 대화가 마무리됐다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요\n콘텐츠 협업 제안으로 연락드립니다~\n관련한 내용 어디로 전달드릴 수 있을까요???",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "감사합니다~",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "❤️안녕하세요, 아름다움의 시작 뷰티블라썸의원입니다❤️\r\n\r\n마케팅 관련 내용은 아래 메일로 전송 부탁드립니다.\r\n\r\n[이메일 가림]\r\n\r\n마케팅팀에서 확인 후 연락 드리겠습니다.\r\n감사합니다.",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-021",
+                "recordIds": [
+                  "K-20261202-N1203-021"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A65:Q65"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "예약 신청",
+                "verdict": "normal-ops",
+                "reason": "고객이 예약 신청 버튼을 누르자 AI 자동응답이 예약에 필요한 항목을 요청하고 시술 없이 상담만 진행할 때 1만 원이 발생한다고 안내했다. 가이드 08의 예약 접수 양식과 같은 내용이며, 고객이 정보를 보내자 희망 시술을 되물어 예약 접수를 이어 갔다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🔔예약 신청",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "박소애[생년월일 가림]\n[연락처 가림]",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🩷빠른 예약을 위해 아래 질문에 답변 부탁드립니다🩷\n\n-내원 경로(검색/소개/추천인 등):\n-성함/생년월일/연락처:\n-예약 날짜 및 시간:\n-원하시는 시술 및 상담:\n\n확인 후 예약 도와드리겠습니다. \n\n상담만 진행 하실경우 상담비 만원 발생 됩니다.\n미리 고지드리는점 양해 부탁드립니다 감사합니다  :D",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요 소애님!\r\n혹시 어느 시술 예약 희망하실까요? :)",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-022",
+                "recordIds": [
+                  "K-20261202-N1203-022"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A66:Q66"
+              },
+              {
+                "kind": "consult",
+                "country": null,
+                "procedure": "주름 보톡스(이마·미간)",
+                "category": "할인 전 가격·4부위·방문 시간",
+                "verdict": "normal",
+                "reason": "이마·미간 보톡스 할인 전 가격을 묻자 AI 자동응답이 국산 1부위 54,800원, 코어톡스 1부위 71,500원을 안내했고 수가표 17의 수가표 시트와 홈페이지 장바구니 시트의 정가와 같다. 워크인 방문은 늦어도 7시 30분까지 오라고 안내해 가이드 06의 평일 마지막 예약 시간(오후 7시 30분)과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요 이마, 미간 보톡스 맞으려고하는데 할인 전 가격이 어떻게되나요~?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "국산과 코어 둘다요~!",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "감사합니다 \n보통 4부위를 어디를 맞나요~?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "아 네 보통 사람들은 4부위를 하면 어디를 맞는지 여쭤봤습니다! ☺️",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "아 감사합니다^^",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "회사 끝나는 시간이 확실치않아서 워크인으로 방문하겠습니다^^",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네~!",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "혹시 어느 제품으로 시술 희망하시는 걸까요?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네, 고객님! 😊 주름 보톡스 할인 전 정가 가격 안내드립니다.\r\n\r\n▪️ 국산 보톡스\r\n이마,미간: 각각 54,800원\r\n\r\n▪️ 코어톡스\r\n이마,미간: 각각 71,500원\r\n\r\n안내드린 금액은 모두 할인 전 정가 가격입니다! 🤍",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "고객님, 주름의 위치와 상태에 따라 시술 부위가 달라질 수 있어, 내원 상담 시 정확히 확인한 후 안내해 드리겠습니다. 😊",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "고객님, 주름 보톡스 4부위를 선택하시는 경우 이마·미간·눈가·눈썹산으로 진행하시는 분들이 많습니다. 😊",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네, 고객님. 감사합니다! 예약을 원하시는 날짜가 있으실까요? 😊",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "시술 희망하시면 늦으셔도 7:30분까지는 내원해주셔야 시술 가능하신 점 양해부탁드립니다.",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네, 일정보시고 내원해주세요:)\r\n감사드립니다.",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-023",
+                "recordIds": [
+                  "K-20261202-N1203-023"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A67:Q67"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "이벤트 메뉴 안내",
+                "verdict": "auto",
+                "reason": "고객이 이번 달 이벤트 메뉴를 선택하자 병원 채널이 이벤트 안내 버튼 카드를 자동으로 보냈다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🩷이번달 이벤트",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": " 이번달 이벤트가 궁금하시다면?\n🩷아래 버튼을 클릭해주세요🩷",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-024",
+                "recordIds": [
+                  "K-20261202-N1203-024"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A68:Q68"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "제모",
+                "category": "예약 시간 변경",
+                "verdict": "normal-ops",
+                "reason": "고객이 12월 4일 12시 제모 예약을 4시로 바꿔 달라고 요청하자 AI 자동응답이 오후 4시로 예약 변경을 안내했다. 12월 4일은 금요일이고 오후 4시는 가이드 06의 평일 마지막 예약 시간(오후 7시 30분) 안이며, 변경 결과 안내는 가이드 07의 예약 변경 처리 절차와 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요.\n죄송한데 12/4 12시 제모예약건 4시로 변경가능할까요",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요, 뷰티블라썸의원입니다. 요청하신 대로 제모 예약을 12월 4일 오후 4시로 예약 변경 도와드렸습니다. 금요일에 뵙겠습니다. 감사합니다:)",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-025",
+                "recordIds": [
+                  "K-20261202-N1203-025"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A69:Q69"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "필러",
+                "category": "시술 후 경과 안내",
+                "verdict": "normal-ops",
+                "reason": "고객 문의 없이 병원이 필러 시술 후 상태를 묻는 안내를 먼저 보냈다. AI 자동응답이 말한 붓기·멍과 불편하면 원내로 연락하라는 내용은 가이드 11의 필러 해피콜 문구, 가이드 09의 필러 시술 후 주의사항(가벼운 부기·멍은 1~2주 이내 완화)과 같다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🍀안녕하세요, 뷰티블라썸의원입니다🍀\r\n\r\n필러 시술 후 불편한 증상은 없으신지 확인 차 연락드렸으나,\r\n연결이 어려워 카카오톡으로 안내드립니다.\r\n\r\n시술 후 약간의 붓기나 멍은 자연스러운 반응이니 크게 걱정하지 않으셔도 됩니다.\r\n다만 불편하시거나 궁금한 점이 있으시다면 언제든 원내로 편하게 연락 주세요.\r\n자세하게 안내 도와드리겠습니다.\r\n\r\n내원해주셔서 다시 한 번 감사드리며, 오늘도 편안한 하루 되시길 바랍니다 :)",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-026",
+                "recordIds": [
+                  "K-20261202-N1203-026"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A70:Q70"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "필러",
+                "category": "시술 후 경과 안내",
+                "verdict": "normal-ops",
+                "reason": "고객 문의 없이 병원이 필러 시술 후 상태를 묻는 안내를 먼저 보냈다. AI 자동응답이 말한 붓기·멍과 불편하면 원내로 연락하라는 내용은 가이드 11의 필러 해피콜 문구, 가이드 09의 필러 시술 후 주의사항(가벼운 부기·멍은 1~2주 이내 완화)과 같다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🍀안녕하세요, 뷰티블라썸의원입니다🍀\r\n\r\n필러 시술 후 불편한 증상은 없으신지 확인 차 연락드렸으나,\r\n연결이 어려워 카카오톡으로 안내드립니다.\r\n\r\n시술 후 약간의 붓기나 멍은 자연스러운 반응이니 크게 걱정하지 않으셔도 됩니다.\r\n다만 불편하시거나 궁금한 점이 있으시다면 언제든 원내로 편하게 연락 주세요.\r\n자세하게 안내 도와드리겠습니다.\r\n\r\n내원해주셔서 다시 한 번 감사드리며, 오늘도 편안한 하루 되시길 바랍니다 :)",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-027",
+                "recordIds": [
+                  "K-20261202-N1203-027"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A71:Q71"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "레이저 제모·보톡스",
+                "category": "같은 날 시술 가능 여부",
+                "verdict": "normal-ops",
+                "reason": "고객이 같은 날 잡아 둔 레이저 제모와 앱 예약 보톡스를 함께 받을 수 있는지 묻자 AI 자동응답이 가능하다고 답했다. 가이드에는 두 시술의 같은 날 병행을 막는 안내가 없고, 가이드 07은 여러 시술을 함께 받는 날의 준비 순서를 간호팀과 맞추도록 안내한다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요, 12월 15일 오전 11시에 레이저 제모 예약해두었고 같은 날에 보톡스까지 어플을 통해 예약해두었습니다.두 시술이 같은 날 가능할까요?",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "네 감사합니다!",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "네, 가능하십니다:) 준혁님~",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "감사합니다~!",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-028",
+                "recordIds": [
+                  "K-20261202-N1203-028"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A72:Q72"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "고객이 이름만 남겼고 병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "노경민 입니다",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🌸 Beauty Blossom 시술 후 주의사항 🌸\n\n안전한 회복을 위해 아래 링크에서 주의사항을 꼭 확인해주세요 :)\n\n\n\nhttps://beautyblossom.imweb.me/112",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-029",
+                "recordIds": [
+                  "K-20261202-N1203-029"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A73:Q73"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "제모",
+                "category": "예약 변경",
+                "verdict": "normal-ops",
+                "reason": "고객이 오늘 오전 11시 제모 예약을 내일 오전 11시로 바꿔 달라고 요청하자 AI 자동응답이 예약 변경 확정 안내를 보냈다. 변경 결과 안내는 가이드 07의 예약 변경 처리 절차와 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요! 오늘 11시 제모 예약있는 이소율입니다. 다름이 아니라 내일 보톡스 예약 후로 잡는걸 잘못 잡아서 오늘로 잡아놨네요.. 혹시 내일 11시로 변경 가능할까요?",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "안녕하세요, 뷰티블라썸의원입니다🌸\r\n고객님의 예약변경이 정상적으로 확정되었습니다!\r\n\r\n예약해 주셔서 감사드리며, 예약하신 일정에 맞춰 방문 부탁드립니다. 변경 사항이 있으실 경우 미리 연락 주시면 확인 도와드리겠습니다:)\r\n\r\n그럼 예약일에 뵙겠습니다. 감사합니다!",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-030",
+                "recordIds": [
+                  "K-20261202-N1203-030"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A74:Q74"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "고객 문의 없이 병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-02",
+                "customer": [],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "🌸 Beauty Blossom 시술 후 주의사항 🌸\n\n안전한 회복을 위해 아래 링크에서 주의사항을 꼭 확인해주세요 :)\n\n\n\nhttps://beautyblossom.imweb.me/112",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261202-N1203-031",
+                "recordIds": [
+                  "K-20261202-N1203-031"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A75:Q75"
+              }
+            ],
+            "merged": [],
+            "unavailable": {
+              "recordIds": []
+            }
+          }
+        },
+        {
+          "platform": "kakao-clinic",
           "date": "2026-12-01",
           "status": "partial",
           "auditState": "source-availability-partial",
@@ -104334,7 +110875,7 @@ window.SUPERVISION_DATA = {
           "autoMessages": null,
           "systemMessages": null,
           "deletedMessages": null,
-          "reviewedRooms": 62,
+          "reviewedRooms": 63,
           "verdicts": null,
           "countries": [],
           "cases": [],
@@ -104343,7 +110884,7 @@ window.SUPERVISION_DATA = {
           "conversations": [],
           "issues": [],
           "followUps": [],
-          "reviewScope": "전체 상담 목록에서 12월 1일 마지막 활동 방 64곳을 확인했다. 이번에 읽은 방 중 62곳에서 이 날짜의 메시지를 확인했으며 상담 35건과 자동 알림 37건을 기록했고 지적은 5건이다. 읽지 않은 새 채팅 메시지 2곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다.",
+          "reviewScope": "전체 상담 목록에서 12월 1일 마지막 활동 방 64곳을 확인했다. 이번에 읽은 방 중 62곳에서 이 날짜의 메시지를 확인했으며 상담 35건과 자동 알림 37건을 기록했고 지적은 5건이다. 읽지 않은 새 채팅 메시지 2곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다. 12월 2일에 읽을 수 있게 된 12월 1일 문의 3건을 이 날짜에 추가했다.",
           "availabilityCoverage": {
             "targetDate": "2026-12-01",
             "observedAt": "2026-12-01T23:29:04.842Z",
@@ -104353,7 +110894,7 @@ window.SUPERVISION_DATA = {
             "observedCandidateCount": 64,
             "bodyRoomsOpened": 62,
             "actualBodyDateMembership": "confirmed-subset",
-            "reason": "전체 상담 목록에서 12월 1일 마지막 활동 방 64곳을 확인했다. 이번에 읽은 방 중 62곳에서 이 날짜의 메시지를 확인했으며 상담 35건과 자동 알림 37건을 기록했고 지적은 5건이다. 읽지 않은 새 채팅 메시지 2곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다.",
+            "reason": "전체 상담 목록에서 12월 1일 마지막 활동 방 64곳을 확인했다. 이번에 읽은 방 중 62곳에서 이 날짜의 메시지를 확인했으며 상담 35건과 자동 알림 37건을 기록했고 지적은 5건이다. 읽지 않은 새 채팅 메시지 2곳은 열지 않았다. 실행 당일 활동 방은 열지 않았다. 12월 2일에 읽을 수 있게 된 12월 1일 문의 3건을 이 날짜에 추가했다.",
             "safetyNotes": [
               "실행 당일(12월 2일) 활동 방은 열지 않았다."
             ],
@@ -106306,11 +112847,92 @@ window.SUPERVISION_DATA = {
               "targetDate": "2026-12-01",
               "hasOriginal": true,
               "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=4104907&range=A92:Q92"
+            },
+            {
+              "id": "K-20261201-N1203-001",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A9:Q9"
+            },
+            {
+              "id": "K-20261201-N1203-002",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A10:Q10"
+            },
+            {
+              "id": "K-20261201-N1203-003",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A11:Q11"
             }
           ],
           "qaReviewFinalization": {
             "schemaVersion": 2,
-            "finalizedAt": "2026-12-02T00:10:09.352Z",
+            "finalizedAt": "2026-12-03T00:58:57.446Z",
             "finalStatus": "completed",
             "sourceCoverage": "partial",
             "exchanges": [
@@ -108732,6 +115354,107 @@ window.SUPERVISION_DATA = {
                   "K-20261201-N1202-047"
                 ],
                 "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=4104907&range=A92:Q92"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 주의사항 자동 링크 안내",
+                "verdict": "auto",
+                "reason": "고객 문의 없이 병원 채널이 시술 후 주의사항 링크를 자동으로 보냈다.",
+                "questionDate": null,
+                "finalReplyDate": "2026-12-01",
+                "customer": [],
+                "staff": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "🌸 Beauty Blossom 시술 후 주의사항 🌸\n\n안전한 회복을 위해 아래 링크에서 주의사항을 꼭 확인해주세요 :)\n\n\n\nhttps://beautyblossom.imweb.me/112",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261201-N1203-001",
+                "recordIds": [
+                  "K-20261201-N1203-001"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A9:Q9"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "이벤트 메뉴 안내",
+                "verdict": "auto",
+                "reason": "고객이 이번 달 이벤트 메뉴를 선택하자 병원 채널이 이벤트 안내 버튼 카드를 자동으로 보냈다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-01",
+                "customer": [
+                  {
+                    "date": "2026-12-01",
+                    "original": "🩷이번달 이벤트",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-01",
+                    "original": " 이번달 이벤트가 궁금하시다면?\n🩷아래 버튼을 클릭해주세요🩷",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261201-N1203-002",
+                "recordIds": [
+                  "K-20261201-N1203-002"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A10:Q10"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "사진 잘못 전송",
+                "verdict": "normal-ops",
+                "reason": "고객이 사진 4장을 보낸 뒤 잘못 보냈다고 알리자 AI 자동응답이 궁금한 점이 있으면 문의해 달라고 답했다. 고객의 질문 없이 대화가 마무리돼 예약·운영 응대로 문제 없다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-01",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "imageOnly": true,
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "어머 잘못보냇어요",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "네, 희연님 궁금하신 점 있으시면 편하시게 문의주세요. 감사합니다!",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261201-N1203-003",
+                "recordIds": [
+                  "K-20261201-N1203-003"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A11:Q11"
               }
             ],
             "merged": [],
@@ -117395,7 +124118,7 @@ window.SUPERVISION_DATA = {
           "autoMessages": null,
           "systemMessages": null,
           "deletedMessages": null,
-          "reviewedRooms": 32,
+          "reviewedRooms": 33,
           "verdicts": null,
           "countries": [],
           "cases": [],
@@ -117404,7 +124127,7 @@ window.SUPERVISION_DATA = {
           "conversations": [],
           "issues": [],
           "followUps": [],
-          "reviewScope": "전체 상담 목록의 11월 27일 마지막 활동 방 33곳 중 32곳을 읽었다. 열기 직전 마지막 활동이 실행 당일로 바뀐 1곳은 열지 않았다. 환자 상담 18건과 자동 링크 안내 14건을 확인했고 지적은 0건이다. 실행 당일 활동 방은 열지 않았다. 11월 30일 검토에서 새로 확인한 11월 27일 문의 1건을 이 날짜에 추가했다. 11월 29·30일에 읽을 수 있게 된 11월 27일 문의 1건을 이 날짜에 추가했다.",
+          "reviewScope": "전체 상담 목록의 11월 27일 마지막 활동 방 33곳 중 32곳을 읽었다. 열기 직전 마지막 활동이 실행 당일로 바뀐 1곳은 열지 않았다. 환자 상담 18건과 자동 링크 안내 14건을 확인했고 지적은 0건이다. 실행 당일 활동 방은 열지 않았다. 11월 30일 검토에서 새로 확인한 11월 27일 문의 1건을 이 날짜에 추가했다. 11월 29·30일에 읽을 수 있게 된 11월 27일 문의 1건을 이 날짜에 추가했다. 12월 2일에 읽을 수 있게 된 11월 27일 문의 2건을 이 날짜에 추가했다.",
           "availabilityCoverage": {
             "targetDate": "2026-11-27",
             "observedAt": "2026-11-28T00:54:36.594Z",
@@ -117414,7 +124137,7 @@ window.SUPERVISION_DATA = {
             "observedCandidateCount": 33,
             "bodyRoomsOpened": 32,
             "actualBodyDateMembership": "confirmed-subset",
-            "reason": "전체 상담 목록의 11월 27일 마지막 활동 방 33곳 중 32곳을 읽었다. 열기 직전 마지막 활동이 실행 당일로 바뀐 1곳은 열지 않았다. 환자 상담 18건과 자동 링크 안내 14건을 확인했고 지적은 0건이다. 실행 당일 활동 방은 열지 않았다. 11월 30일 검토에서 새로 확인한 11월 27일 문의 1건을 이 날짜에 추가했다. 11월 29·30일에 읽을 수 있게 된 11월 27일 문의 1건을 이 날짜에 추가했다.",
+            "reason": "전체 상담 목록의 11월 27일 마지막 활동 방 33곳 중 32곳을 읽었다. 열기 직전 마지막 활동이 실행 당일로 바뀐 1곳은 열지 않았다. 환자 상담 18건과 자동 링크 안내 14건을 확인했고 지적은 0건이다. 실행 당일 활동 방은 열지 않았다. 11월 30일 검토에서 새로 확인한 11월 27일 문의 1건을 이 날짜에 추가했다. 11월 29·30일에 읽을 수 있게 된 11월 27일 문의 1건을 이 날짜에 추가했다. 12월 2일에 읽을 수 있게 된 11월 27일 문의 2건을 이 날짜에 추가했다.",
             "safetyNotes": [
               "실행 당일(11월 28일) 활동 방은 열지 않았다."
             ],
@@ -118341,11 +125064,65 @@ window.SUPERVISION_DATA = {
               "targetDate": "2026-11-27",
               "hasOriginal": true,
               "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=137925616&range=A2:Q2"
+            },
+            {
+              "id": "K-20261127-N1203-001",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-11-27",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A2:Q2"
+            },
+            {
+              "id": "K-20261127-N1203-002",
+              "country": null,
+              "consultationAt": null,
+              "language": "ko",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-11-27",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A3:Q3"
             }
           ],
           "qaReviewFinalization": {
             "schemaVersion": 2,
-            "finalizedAt": "2026-12-01T01:01:57.117Z",
+            "finalizedAt": "2026-12-03T00:58:57.446Z",
             "finalStatus": "completed",
             "sourceCoverage": "partial",
             "exchanges": [
@@ -119433,6 +126210,64 @@ window.SUPERVISION_DATA = {
                   "K-20261127-N1201-001"
                 ],
                 "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=137925616&range=A2:Q2"
+              },
+              {
+                "kind": "auto",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "이벤트 메뉴 안내",
+                "verdict": "auto",
+                "reason": "고객이 이번 달 이벤트 메뉴를 선택하자 병원 채널이 이벤트 확인 버튼을 자동으로 안내했다.",
+                "questionDate": "2026-11-27",
+                "finalReplyDate": "2026-11-27",
+                "customer": [
+                  {
+                    "date": "2026-11-27",
+                    "original": "🩷이번달 이벤트",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-11-27",
+                    "original": " 이번달 이벤트가 궁금하시다면?\n🩷아래 버튼을 클릭해주세요🩷",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261127-N1203-001",
+                "recordIds": [
+                  "K-20261127-N1203-001"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A2:Q2"
+              },
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "예약 신청",
+                "verdict": "normal-ops",
+                "reason": "고객이 예약 신청 버튼을 누르자 AI 자동응답이 예약 신청에 필요한 항목을 요청하고 시술 없이 상담만 진행할 때 1만 원이 발생한다고 안내했다. 가이드 08의 예약 접수 양식과 같은 내용이다.",
+                "questionDate": "2026-11-27",
+                "finalReplyDate": "2026-11-27",
+                "customer": [
+                  {
+                    "date": "2026-11-27",
+                    "original": "🔔예약 신청",
+                    "lang": "ko"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-11-27",
+                    "original": "🩷빠른 예약을 위해 아래 질문에 답변 부탁드립니다🩷\n\n-내원 경로(검색/소개/추천인 등):\n-성함/생년월일/연락처:\n-예약 날짜 및 시간:\n-원하시는 시술 및 상담:\n\n확인 후 예약 도와드리겠습니다. \n\n상담만 진행 하실경우 상담비 만원 발생 됩니다.\n미리 고지드리는점 양해 부탁드립니다 감사합니다  :D",
+                    "lang": "ko"
+                  }
+                ],
+                "id": "K-20261127-N1203-002",
+                "recordIds": [
+                  "K-20261127-N1203-002"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A3:Q3"
               }
             ],
             "merged": [],
@@ -196027,6 +202862,156 @@ window.SUPERVISION_DATA = {
       "days": [
         {
           "platform": "babitalk",
+          "date": "2026-12-02",
+          "status": "partial",
+          "auditState": "source-availability-partial",
+          "checkedAt": "2026-12-03T00:31:05.306Z",
+          "qaAuditCheckedAt": "2026-12-03T00:31:05.306Z",
+          "cutoffAt": "2026-12-02T23:59:59+09:00",
+          "eligibleRooms": null,
+          "messageCount": null,
+          "customerMessages": null,
+          "staffMessages": null,
+          "autoMessages": null,
+          "systemMessages": null,
+          "deletedMessages": null,
+          "reviewedRooms": 1,
+          "verdicts": null,
+          "countries": [],
+          "cases": [],
+          "casesComplete": false,
+          "reviewEntries": [],
+          "conversations": [],
+          "issues": [],
+          "followUps": [],
+          "reviewScope": "해외 채팅상담 전체 16방과 5개 언어 목록을 끝까지 확인했다. 12월 2일 상담 1건을 기록했고 지적은 1건이다.",
+          "availabilityCoverage": {
+            "targetDate": "2026-12-02",
+            "observedAt": "2026-12-03T00:31:05.306Z",
+            "evidenceScope": "native-safe-body-subset",
+            "providerDenominator": null,
+            "actualBodyReviewComplete": false,
+            "observedCandidateCount": 1,
+            "bodyRoomsOpened": 1,
+            "actualBodyDateMembership": "confirmed-subset",
+            "reason": "해외 채팅상담 전체 16방과 5개 언어 목록을 끝까지 확인했다. 12월 2일 상담 1건을 기록했고 지적은 1건이다.",
+            "safetyNotes": [
+              "실행 당일(12월 3일) 활동 방은 열지 않았다."
+            ],
+            "exclusionNotes": [
+              "이미지 안의 내용은 판정하지 않았다."
+            ]
+          },
+          "qaAuditPrivacy": "restricted-originals",
+          "qaAuditRecords": [
+            {
+              "id": "B-20261202-N1203-001",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "scopeNote": "상담 카드에서 해당 기록을 확인했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true,
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A109:Q109"
+            }
+          ],
+          "qaReviewFinalization": {
+            "schemaVersion": 2,
+            "finalizedAt": "2026-12-03T00:58:57.446Z",
+            "finalStatus": "completed",
+            "sourceCoverage": "partial",
+            "exchanges": [
+              {
+                "kind": "ops",
+                "country": null,
+                "procedure": "사각턱 보톡스(한국산) 2회차",
+                "category": "진료시간·예약 일정",
+                "verdict": "fix",
+                "severity": "confirmed",
+                "reason": "담당자가 주말 진료시간을 오전 10시부터 오후 4시까지라고 안내했는데 가이드 07은 주말·대체공휴일 진료시간을 10:00–16:30으로 적고 있어 30분 짧게 알렸다. 12월 5일 오후 3시 예약은 가이드 06의 주말 마지막 예약 15:30 안이라 맞다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "[相談申し込み内容]\n\n① オプション\n∙ 韓国産)エラボトックス \n\n② 来院希望日\n∙ まだ来院日程は決まっていません。",
+                    "ko": "[상담 신청 내용]\n\n① 옵션\n∙ 한국산) 사각턱 보톡스 \n\n② 방문 희망일\n∙ 아직 방문 일정이 정해지지 않았습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "3ヶ月前に他のクリニックでエラボトックスを打ったのですが、そろそろ2度目を打つ頃だと思い、予約させてもらいたいです。\n12月5日,6日の空いている時間に伺いたいと思っています。",
+                    "ko": "3개월 전에 다른 클리닉에서 사각턱 보톡스를 맞았는데, 슬슬 2번째를 맞을 때가 된 것 같아서 예약하고 싶습니다.\n12월 5일, 6일 중 비어 있는 시간에 방문하고 싶습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "5日の15時または16時からお願いしたいです！",
+                    "ko": "5일 15시 또는 16시부터 부탁드리고 싶습니다!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "お願いいたします🙇‍♀️",
+                    "ko": "부탁드립니다🙇‍♀️"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "エラボトックスです。",
+                    "ko": "사각턱 보톡스입니다."
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "こんにちは。お問い合わせいただき、ありがとうございます！😊\n\n12月5日・6日は、いずれもご予約が可能です。週末の診療時間は、午前10時から午後4時までとなっております。\n\nご希望のお日にちと時間帯をお知らせください。空き状況を確認のうえ、ご予約をお取りいたします。",
+                    "ko": "안녕하세요. 문의해 주셔서 감사합니다! 😊\n\n12월 5일·6일은 모두 예약이 가능합니다. 주말 진료 시간은 오전 10시부터 오후 4시까지입니다.\n\n희망하시는 날짜와 시간대를 알려 주세요. 예약 현황을 확인한 뒤 예약을 잡아 드리겠습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "かしこまりました。12月5日午後3時でご予約をお取りいたします。😊",
+                    "ko": "알겠습니다. 12월 5일 오후 3시로 예약을 잡아 드리겠습니다. 😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "ご希望の施術は、しわ改善のボトックスでよろしいでしょうか？😊",
+                    "ko": "희망하시는 시술은 주름 개선 보톡스로 괜찮으실까요? 😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "かしこまりました。それでは、12月5日午後3時にお待ちしております。ありがとうございます！😊",
+                    "ko": "알겠습니다. 그럼 12월 5일 오후 3시에 기다리겠습니다. 감사합니다! 😊"
+                  }
+                ],
+                "id": "B-20261202-N1203-001",
+                "recordIds": [
+                  "B-20261202-N1203-001"
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1315122027&range=A109:Q109"
+              }
+            ],
+            "merged": [],
+            "unavailable": {
+              "recordIds": []
+            }
+          }
+        },
+        {
+          "platform": "babitalk",
           "date": "2026-12-01",
           "status": "completed",
           "auditState": "completed-no-activity",
@@ -199027,6 +206012,3356 @@ window.SUPERVISION_DATA = {
       "days": [
         {
           "platform": "whatsapp",
+          "date": "2026-12-02",
+          "status": "partial",
+          "auditState": "source-availability-partial",
+          "checkedAt": "2026-12-03T00:00:15.900Z",
+          "qaAuditCheckedAt": "2026-12-03T00:00:15.900Z",
+          "cutoffAt": "2026-12-02T23:59:59+09:00",
+          "eligibleRooms": null,
+          "messageCount": null,
+          "customerMessages": null,
+          "staffMessages": null,
+          "autoMessages": null,
+          "systemMessages": null,
+          "deletedMessages": null,
+          "reviewedRooms": 0,
+          "verdicts": null,
+          "countries": [],
+          "cases": [],
+          "casesComplete": false,
+          "reviewEntries": [],
+          "conversations": [],
+          "issues": [],
+          "followUps": [],
+          "reviewScope": "와츠앱 12월 2일 활동한 31방 중 30방의 질문과 답변을 확인해 상담 카드 48건을 만들었다. 답변 전 새 채팅 메시지 2건은 판정하지 않았다. 수신기에 남은 메시지만 읽었고 이 날짜의 전체 상담 수는 미확인이다. 이 중 4건은 문의한 날짜의 상담 카드에 합쳤다.",
+          "availabilityCoverage": {
+            "targetDate": "2026-12-02",
+            "observedAt": "2026-12-03T00:00:15.900Z",
+            "evidenceScope": "native-safe-body-subset",
+            "providerDenominator": null,
+            "actualBodyReviewComplete": false,
+            "observedCandidateCount": 31,
+            "bodyRoomsOpened": 30,
+            "actualBodyDateMembership": "confirmed-subset",
+            "reason": "수신기가 최근 24시간 안에 받은 메시지만 보관해 3시간마다 저장한 스냅샷(이 날짜와 겹치는 저장 13회, 마지막 저장 2026-12-03 09:00 KST)에 남은 메시지를 읽었다. 저장본이 이어지지 않은 구간은 없었다.",
+            "safetyNotes": [
+              "저장된 대화에서 원문·화자·날짜를 대조한 메시지만 상담 카드에 연결했다.",
+              "방 안에서 입력·전송·읽음 처리 없이 받은 메시지만 읽었다.",
+              "원문과 한국어 번역은 제한 원장 행에 보관하고 공개 카드에는 연락처·생년월일·이메일만 가린 원문을 둔다."
+            ],
+            "exclusionNotes": [
+              "답변 전 새 채팅 메시지는 판정하지 않았다.",
+              "이미지·음성 첨부의 내용은 판정하지 않았다.",
+              "마지막 저장 이후의 문의는 다음 실행에서 확인한다."
+            ]
+          },
+          "qaAuditPrivacy": "restricted-originals",
+          "qaAuditRecords": [
+            {
+              "id": "W-20261202-T001",
+              "country": null,
+              "consultationAt": "2026-12-01T15:22:58+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-01T15:22:58+09:00",
+                "lastAt": "2026-12-01T15:22:58+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T10:02:57+09:00",
+                "lastAt": "2026-12-02T10:02:59+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A2:Q2",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T002",
+              "country": null,
+              "consultationAt": "2026-12-02T14:33:50+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T14:33:50+09:00",
+                "lastAt": "2026-12-02T14:34:53+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T14:56:06+09:00",
+                "lastAt": "2026-12-02T15:28:38+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A3:Q3",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T003",
+              "country": null,
+              "consultationAt": "2026-12-02T19:12:24+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T19:12:24+09:00",
+                "lastAt": "2026-12-02T19:12:24+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T19:40:16+09:00",
+                "lastAt": "2026-12-02T19:40:28+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A4:Q4",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T004",
+              "country": null,
+              "consultationAt": "2026-12-02T12:17:53+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": "2026-12-02T12:17:53+09:00",
+                "lastAt": "2026-12-02T12:57:23+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T12:52:42+09:00",
+                "lastAt": "2026-12-02T13:03:23+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A5:Q5",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T005",
+              "country": null,
+              "consultationAt": "2026-12-02T15:05:34+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": "2026-12-02T15:05:34+09:00",
+                "lastAt": "2026-12-02T15:17:32+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": "2026-12-02T15:07:46+09:00",
+                "lastAt": "2026-12-02T15:18:19+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A6:Q6",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T006",
+              "country": null,
+              "consultationAt": "2026-12-02T08:08:10+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": "2026-12-02T08:08:10+09:00",
+                "lastAt": "2026-12-02T10:04:11+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T10:01:46+09:00",
+                "lastAt": "2026-12-02T10:06:42+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A7:Q7",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T006-2",
+              "country": null,
+              "consultationAt": "2026-12-02T13:01:36+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": "2026-12-02T13:01:36+09:00",
+                "lastAt": "2026-12-02T13:36:56+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": "2026-12-02T13:15:21+09:00",
+                "lastAt": "2026-12-02T13:26:28+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A8:Q8",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T007",
+              "country": null,
+              "consultationAt": "2026-12-02T09:54:37+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": "2026-12-02T09:54:37+09:00",
+                "lastAt": "2026-12-02T10:13:17+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": "2026-12-02T10:02:15+09:00",
+                "lastAt": "2026-12-02T10:13:32+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A9:Q9",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T007-2",
+              "country": null,
+              "consultationAt": "2026-12-02T13:54:36+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T13:54:36+09:00",
+                "lastAt": "2026-12-02T13:54:36+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A10:Q10",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T007-3",
+              "country": null,
+              "consultationAt": "2026-12-02T14:10:17+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T14:10:17+09:00",
+                "lastAt": "2026-12-02T14:10:17+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T14:14:55+09:00",
+                "lastAt": "2026-12-02T14:14:55+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A11:Q11",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T008",
+              "country": null,
+              "consultationAt": "2026-12-01T20:12:31+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-01T20:12:31+09:00",
+                "lastAt": "2026-12-01T20:12:31+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T09:57:10+09:00",
+                "lastAt": "2026-12-02T09:57:10+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A12:Q12",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T009",
+              "country": null,
+              "consultationAt": "2026-12-02T10:40:38+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 6,
+                "firstAt": "2026-12-02T10:40:38+09:00",
+                "lastAt": "2026-12-02T14:00:27+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": "2026-12-02T11:47:30+09:00",
+                "lastAt": "2026-12-02T14:05:25+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A13:Q13",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T010",
+              "country": null,
+              "consultationAt": "2026-12-01T22:23:56+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-01T22:23:56+09:00",
+                "lastAt": "2026-12-01T22:25:42+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T09:59:31+09:00",
+                "lastAt": "2026-12-02T09:59:31+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A14:Q14",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T011",
+              "country": null,
+              "consultationAt": "2026-12-01T22:31:34+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-01T22:31:34+09:00",
+                "lastAt": "2026-12-01T22:31:34+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": "2026-12-02T10:00:18+09:00",
+                "lastAt": "2026-12-02T10:00:36+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A15:Q15",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T012",
+              "country": null,
+              "consultationAt": "2026-12-02T12:13:11+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T12:13:11+09:00",
+                "lastAt": "2026-12-02T12:18:38+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T12:28:09+09:00",
+                "lastAt": "2026-12-02T12:28:09+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A16:Q16",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T012-2",
+              "country": null,
+              "consultationAt": "2026-12-02T12:29:43+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": "2026-12-02T12:29:43+09:00",
+                "lastAt": "2026-12-02T12:35:38+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T12:41:38+09:00",
+                "lastAt": "2026-12-02T12:41:38+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A17:Q17",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T012-3",
+              "country": null,
+              "consultationAt": "2026-12-02T13:16:57+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T13:16:57+09:00",
+                "lastAt": "2026-12-02T13:16:57+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T13:30:55+09:00",
+                "lastAt": "2026-12-02T13:32:08+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A18:Q18",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T012-4",
+              "country": null,
+              "consultationAt": "2026-12-02T13:32:23+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 7,
+                "firstAt": "2026-12-02T13:32:23+09:00",
+                "lastAt": "2026-12-02T13:39:23+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 10,
+                "firstAt": "2026-12-02T13:33:07+09:00",
+                "lastAt": "2026-12-02T13:40:23+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A19:Q19",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T012-5",
+              "country": null,
+              "consultationAt": "2026-12-02T13:40:57+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T13:40:57+09:00",
+                "lastAt": "2026-12-02T13:41:48+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T13:43:24+09:00",
+                "lastAt": "2026-12-02T13:43:49+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A20:Q20",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T012-6",
+              "country": null,
+              "consultationAt": "2026-12-02T13:44:14+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": "2026-12-02T13:44:14+09:00",
+                "lastAt": "2026-12-02T13:49:49+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": "2026-12-02T13:46:21+09:00",
+                "lastAt": "2026-12-02T13:48:02+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A21:Q21",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T012-7",
+              "country": null,
+              "consultationAt": "2026-12-02T13:49:10+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": "2026-12-02T13:49:10+09:00",
+                "lastAt": "2026-12-02T13:53:55+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": "2026-12-02T13:51:40+09:00",
+                "lastAt": "2026-12-02T13:59:06+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A22:Q22",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T012-8",
+              "country": null,
+              "consultationAt": "2026-12-02T14:00:09+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T14:00:09+09:00",
+                "lastAt": "2026-12-02T14:00:36+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T14:05:14+09:00",
+                "lastAt": "2026-12-02T14:05:14+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A23:Q23",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T012-9",
+              "country": null,
+              "consultationAt": "2026-12-02T13:50:55+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 8,
+                "firstAt": "2026-12-02T13:50:55+09:00",
+                "lastAt": "2026-12-02T14:13:03+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": "2026-12-02T14:09:23+09:00",
+                "lastAt": "2026-12-02T14:13:53+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A24:Q24",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T013",
+              "country": null,
+              "consultationAt": "2026-12-02T17:40:18+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T17:40:18+09:00",
+                "lastAt": "2026-12-02T17:40:18+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A25:Q25",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T014",
+              "country": null,
+              "consultationAt": "2026-12-02T13:51:29+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T13:51:29+09:00",
+                "lastAt": "2026-12-02T13:52:49+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": "2026-12-02T13:53:21+09:00",
+                "lastAt": "2026-12-02T14:04:26+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A26:Q26",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T014-2",
+              "country": null,
+              "consultationAt": "2026-12-02T14:11:00+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T14:11:00+09:00",
+                "lastAt": "2026-12-02T14:11:00+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 4,
+                "firstAt": "2026-12-02T14:16:45+09:00",
+                "lastAt": "2026-12-02T14:19:04+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A27:Q27",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T014-3",
+              "country": null,
+              "consultationAt": "2026-12-02T16:01:36+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:01:36+09:00",
+                "lastAt": "2026-12-02T16:01:36+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T16:26:46+09:00",
+                "lastAt": "2026-12-02T16:27:26+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A28:Q28",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T014-4",
+              "country": null,
+              "consultationAt": "2026-12-02T16:28:33+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T16:28:33+09:00",
+                "lastAt": "2026-12-02T16:29:30+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T16:34:51+09:00",
+                "lastAt": "2026-12-02T16:47:08+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A29:Q29",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T015",
+              "country": null,
+              "consultationAt": "2026-12-02T17:53:07+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T17:53:07+09:00",
+                "lastAt": "2026-12-02T17:53:07+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A30:Q30",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T016",
+              "country": null,
+              "consultationAt": "2026-12-02T14:40:00+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T14:40:00+09:00",
+                "lastAt": "2026-12-02T14:40:00+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T14:44:18+09:00",
+                "lastAt": "2026-12-02T14:44:18+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A31:Q31",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T017",
+              "country": null,
+              "consultationAt": "2026-12-02T15:23:13+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T15:23:13+09:00",
+                "lastAt": "2026-12-02T15:23:13+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:19:25+09:00",
+                "lastAt": "2026-12-02T16:19:25+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A32:Q32",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T018",
+              "country": null,
+              "consultationAt": "2026-12-02T16:07:42+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:07:42+09:00",
+                "lastAt": "2026-12-02T16:07:42+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A33:Q33",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T019",
+              "country": null,
+              "consultationAt": "2026-12-02T16:08:47+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:08:47+09:00",
+                "lastAt": "2026-12-02T16:08:47+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A34:Q34",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T020",
+              "country": null,
+              "consultationAt": "2026-12-02T16:09:22+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:09:22+09:00",
+                "lastAt": "2026-12-02T16:09:22+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A35:Q35",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T021",
+              "country": null,
+              "consultationAt": "2026-12-02T16:10:27+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:10:27+09:00",
+                "lastAt": "2026-12-02T16:10:27+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A36:Q36",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T022",
+              "country": null,
+              "consultationAt": "2026-12-02T16:10:57+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:10:57+09:00",
+                "lastAt": "2026-12-02T16:10:57+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A37:Q37",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T023",
+              "country": null,
+              "consultationAt": "2026-12-02T16:11:24+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:11:24+09:00",
+                "lastAt": "2026-12-02T16:11:24+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A38:Q38",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T024",
+              "country": null,
+              "consultationAt": "2026-12-02T16:16:37+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:16:37+09:00",
+                "lastAt": "2026-12-02T16:16:37+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A39:Q39",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T025",
+              "country": null,
+              "consultationAt": "2026-12-02T16:17:24+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:17:24+09:00",
+                "lastAt": "2026-12-02T16:17:24+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A40:Q40",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T026",
+              "country": null,
+              "consultationAt": "2026-12-02T16:18:02+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:18:02+09:00",
+                "lastAt": "2026-12-02T16:18:02+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A41:Q41",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T027",
+              "country": null,
+              "consultationAt": "2026-12-02T16:18:46+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:18:46+09:00",
+                "lastAt": "2026-12-02T16:18:46+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A42:Q42",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T028",
+              "country": null,
+              "consultationAt": "2026-12-02T16:20:33+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:20:33+09:00",
+                "lastAt": "2026-12-02T16:20:33+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A43:Q43",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T029",
+              "country": null,
+              "consultationAt": "2026-12-02T16:52:06+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T16:52:06+09:00",
+                "lastAt": "2026-12-02T16:54:39+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T16:56:22+09:00",
+                "lastAt": "2026-12-02T16:56:22+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A44:Q44",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T029-2",
+              "country": null,
+              "consultationAt": "2026-12-02T17:01:53+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": "2026-12-02T17:01:53+09:00",
+                "lastAt": "2026-12-02T17:28:37+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T17:07:04+09:00",
+                "lastAt": "2026-12-02T17:22:20+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A45:Q45",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T029-3",
+              "country": null,
+              "consultationAt": "2026-12-02T17:35:09+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T17:35:09+09:00",
+                "lastAt": "2026-12-02T17:35:09+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T17:34:58+09:00",
+                "lastAt": "2026-12-02T17:36:33+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A46:Q46",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T030",
+              "country": null,
+              "consultationAt": "2026-12-02T17:41:15+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T17:41:15+09:00",
+                "lastAt": "2026-12-02T17:41:15+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T17:47:04+09:00",
+                "lastAt": "2026-12-02T17:47:04+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A47:Q47",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T031",
+              "country": null,
+              "consultationAt": "2026-12-02T18:48:19+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 0,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T18:48:19+09:00",
+                "lastAt": "2026-12-02T18:48:19+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A48:Q48",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T032",
+              "country": null,
+              "consultationAt": "2026-12-02T19:02:36+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 5,
+                "firstAt": "2026-12-02T19:02:36+09:00",
+                "lastAt": "2026-12-02T19:13:42+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": "2026-12-02T19:07:43+09:00",
+                "lastAt": "2026-12-02T19:20:39+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A49:Q49",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-02",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-U001",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "unread",
+              "question": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "답변 전 새 채팅 메시지",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A50:Q50",
+              "scopeNote": "답변 전 새 채팅 메시지",
+              "recordKind": "unread-candidate",
+              "targetDayState": "unknown",
+              "targetDate": "2026-12-02",
+              "hasOriginal": false
+            },
+            {
+              "id": "W-20261202-U002",
+              "country": null,
+              "consultationAt": null,
+              "language": "unknown",
+              "sourceState": "unread",
+              "question": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "answer": {
+                "state": "unread",
+                "messageCount": null,
+                "firstAt": null,
+                "lastAt": null
+              },
+              "verdict": "unreviewed",
+              "reason": "답변 전 새 채팅 메시지",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A51:Q51",
+              "scopeNote": "답변 전 새 채팅 메시지",
+              "recordKind": "unread-candidate",
+              "targetDayState": "unknown",
+              "targetDate": "2026-12-02",
+              "hasOriginal": false
+            }
+          ],
+          "qaReviewFinalization": {
+            "schemaVersion": 2,
+            "finalizedAt": "2026-12-03T00:17:31.269Z",
+            "finalStatus": "completed",
+            "sourceCoverage": "partial",
+            "exchanges": [
+              {
+                "id": "W-20261202-T002",
+                "recordIds": [
+                  "W-20261202-T002"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "엑소좀·LDM 리프팅",
+                "category": "가격·개봉 문의",
+                "verdict": "normal",
+                "reason": "직원이 안내한 LDM리프팅 20분 143,000원과 엑소좀 121,000원, 합계 264,000원(VAT 포함)은 수가표 17의 VAT 후 금액(LDM리프팅 20분 1회 143,000원, 앰플 엑소좀 121,000원)과 같다. 제품을 눈앞에서 개봉해 달라는 요청에는 가이드 06이 요청 시 눈앞 개봉을 해 준다고 안내한 것과 같게 답했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Priscilla Liang · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": ":) can you confirm the exosome krw121k is for 5ml and will be open and mix in front of me ?",
+                    "ko": ":) 엑소좀 121k원이 5ml 기준이고 제 앞에서 개봉해서 섞어 주시는 것이 맞는지 확인해 주실 수 있나요 ?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "I am splitting two visits. \n\n12 Dec 10am for volnewmer \n\n20 Dec 10am for Pico Dual lasers maybe with exosome",
+                    "ko": "저는 방문을 두 번으로 나눠서 하려고 해요. \n\n12월 12일 오전 10시 볼뉴머 \n\n12월 20일 오전 10시 피코 듀얼 레이저, 엑소좀을 함께 할 수도 있어요"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Yes, the price is KRW 121,000 for 5 mL, and you can watch us open and mix the product before your treatment. We’ll schedule your appointments over two days, as requested. 😊",
+                    "ko": "네, 가격은 5 mL에 121,000원이며, 시술 전에 저희가 제품을 개봉해 섞는 모습을 보실 수 있습니다. 요청하신 대로 이틀에 나누어 예약을 잡아 드리겠습니다. 😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "We apologize for the confusion about the price we quoted earlier. We’ve confirmed the correct prices below.\n- One 20-minute LDM lifting session — KRW 143,000\n- Exosome treatment (5 mL) — KRW 121,000, as originally quoted\nThe total for both treatments is KRW 264,000, including VAT.\n\nWe can open the exosome product in front of you before your treatment. We can also schedule your visits for December 12 and December 20, as requested.\n\nThank you for your understanding. 🙏",
+                    "ko": "앞서 안내드린 가격에 혼선이 있었던 점 사과드립니다. 아래와 같이 정확한 가격을 확인했습니다.\n- LDM 리프팅 20분 1회 — 143,000원\n- 엑소좀 시술(5 mL) — 121,000원, 처음 안내드린 금액 그대로입니다\n두 시술의 합계는 VAT 포함 264,000원입니다.\n\n시술 전에 고객님 앞에서 엑소좀 제품을 개봉해 드릴 수 있습니다. 요청하신 대로 12월 12일과 12월 20일로 방문 일정도 잡아 드릴 수 있습니다.\n\n이해해 주셔서 감사합니다. 🙏"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A3:Q3"
+              },
+              {
+                "id": "W-20261202-T003",
+                "recordIds": [
+                  "W-20261202-T003"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "당일 병행 시술·소요 시간·광둥어 통역 예약 문의",
+                "verdict": "normal-ops",
+                "reason": "같은 날 두 시술을 받을 수 있는지와 광둥어 통역 직원 가능 여부에 답하고, 1월 30일과 31일 중 희망 날짜와 시간을 되물어 예약 안내로 이어졌다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: ~ h E l eNa · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Thank you.\nAm I able to do both treatment on the same day?? If yes, how long does it take?\n\nIs there availability for appointment on 30 or 31 Jan with Cantonese speaking translator?",
+                    "ko": "감사합니다.\n같은 날 두 가지 시술을 모두 받을 수 있나요?? 가능하다면 시간은 얼마나 걸리나요?\n\n1월 30일 또는 31일에 광둥어 통역 가능한 직원과 예약할 수 있는 자리가 있나요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Yes, you can receive both treatments on the same day! Depending on the number of shots, the treatments may take approximately 1.5 hours in total.",
+                    "ko": "네, 같은 날 두 시술을 모두 받으실 수 있습니다! 샷 수에 따라 시술은 총 약 1.5시간이 걸릴 수 있습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "We also have Cantonese-speaking staff available. Would you prefer January 30th or 31st, and what time would be most convenient for you? We'll check the availability for you.",
+                    "ko": "광둥어를 하는 직원도 있습니다. 1월 30일과 31일 중 어느 날을 원하시고, 몇 시가 가장 편하신가요? 가능 여부를 확인해 드리겠습니다."
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A4:Q4"
+              },
+              {
+                "id": "W-20261202-T004",
+                "recordIds": [
+                  "W-20261202-T004"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "EVE+ 피부 분석",
+                "category": "피부 분석 리포트 문의",
+                "verdict": "normal-ops",
+                "reason": "피부 분석 리포트를 내려받지 못한다는 문의에 담당자가 먼저 다른 방법을 알아보겠다고 답한 뒤, 모바일용 링크라는 점과 스마트폰에서 전체 페이지 캡처로 저장하는 방법을 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Alyson · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hi there, I tried to download the skin analysis report but couldn’t find the download button. When I went to print and save as a PDF on my laptop, the report is not in full view so I cannot see much of the write up.",
+                    "ko": "안녕하세요, 피부 분석 리포트를 내려받으려고 했는데 다운로드 버튼을 찾지 못했어요. 노트북에서 인쇄해서 PDF로 저장하려고 하니 리포트가 전체 화면으로 나오지 않아서 내용을 거의 볼 수 없습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Would there be another option I could try? Or is there a way for you to send it to me?",
+                    "ko": "제가 시도해 볼 수 있는 다른 방법이 있을까요? 아니면 직접 보내 주실 수 있는 방법이 있을까요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Okay thank you!",
+                    "ko": "네, 감사합니다!"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "We’ll check if there are any other options and get back to you!",
+                    "ko": "다른 방법이 있는지 알아보고 다시 연락드리겠습니다!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Thank you for reaching out. The online report link is primarily designed for mobile viewing, which is why standard desktop printing can cut off parts of the text. If you open the link on your smartphone, you can save the entire report cleanly by taking a screenshot and selecting the \"Full Page\" (on iPhone) or \"Scroll Capture\" (on Android) option.\nPlease let us know if you have any trouble opening the file or if you have any questions about your results!",
+                    "ko": "문의해 주셔서 감사합니다. 온라인 리포트 링크는 주로 모바일에서 보도록 만들어져 있어서, 일반적인 데스크톱 인쇄로는 일부 내용이 잘릴 수 있습니다. 스마트폰에서 링크를 열어 스크린샷을 찍을 때 \"전체 페이지\"(아이폰) 또는 \"스크롤 캡처\"(안드로이드) 옵션을 선택하시면 리포트 전체를 깔끔하게 저장하실 수 있습니다.\n파일을 여는 데 문제가 있거나 결과에 대해 궁금한 점이 있으시면 알려 주세요!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A5:Q5"
+              },
+              {
+                "id": "W-20261202-T005",
+                "recordIds": [
+                  "W-20261202-T005"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "시술 후 경과·교정 문의",
+                "verdict": "fix",
+                "severity": "suspected",
+                "reason": "직원이 고객과 내일 오전 10시(12월 3일)로 합의했는데 예약 확정 양식의 날짜는 2nd / Dec / 2026으로 적혀 있어 합의한 날짜와 다르다. 양식 메시지는 직후 수정된 기록이 있고 수정본의 내용은 대화에 나타나지 않는다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Em villanueva · 방문 구분: 재진 (근거: \"Also, since this is a correction of the same treatment, I hope there won't be an additional charge.\")"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! Now that a couple of days have passed, my chin looks asymmetrical. One side looks longer/fuller than the other. My friends and my makeup artist both noticed it too. I've attached photos.\n\nI fly back to the Philippines tomorrow, December 3 (my flight is at 8:30 PM). Could I come in for a check and correction before I leave? I'm available today in the evening or tomorrow morning.\n\nAlso, since this is a correction of the same treatment, I hope there won't be an additional charge. Could you please confirm?\n\nThank you so much!",
+                    "ko": "안녕하세요! 며칠이 지나니 제 턱이 비대칭으로 보여요. 한쪽이 다른 쪽보다 더 길거나 더 도톰해 보입니다. 친구들과 메이크업 아티스트도 알아챘어요. 사진을 첨부했습니다.\n\n저는 내일 12월 3일에 필리핀으로 돌아갑니다(비행기는 오후 8시 30분입니다). 떠나기 전에 내원해서 확인과 교정을 받을 수 있을까요? 오늘 저녁이나 내일 아침에 가능합니다.\n\n그리고 같은 시술의 교정이니 추가 비용이 없기를 바랍니다. 확인해 주시겠어요?\n\n정말 감사합니다!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "[video] 첨부 미리보기 미지원",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Thanks!",
+                    "ko": "감사합니다!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Sorry, I can do it tomorrow morning.",
+                    "ko": "죄송해요, 내일 아침에 가능합니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Yes",
+                    "ko": "네"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "we will ask the doctor and contact you back as soon as possible~",
+                    "ko": "의사 선생님께 여쭤보고 최대한 빨리 다시 연락드리겠습니다~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Your follow-up consultation will be provided at no additional cost 😊\n\nRegarding your first concern, the doctor will assess your condition in person during the visit and recommend the most appropriate next step based on the examination.\n\nWould you be able to visit us today at 5:00 PM?",
+                    "ko": "후속 상담은 추가 비용 없이 제공됩니다 😊\n\n말씀하신 첫 번째 고민에 대해서는, 내원하시면 의사 선생님이 직접 상태를 살펴보시고 진찰 결과에 따라 가장 적절한 다음 단계를 권해 드릴 것입니다.\n\n오늘 오후 5시에 내원하실 수 있으신가요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "would tomorrow 10am suit you well?",
+                    "ko": "내일 오전 10시가 괜찮으실까요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "we will book an appointment for you tomorrow 10am~",
+                    "ko": "내일 오전 10시로 예약을 잡아 드리겠습니다~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Your reservation has been scheduled for the following date and time:\n\n📅 Day : 2nd / Dec / 2026\n⏰ Time : 10am\n\n📍Location : 66 Yanghwa-ro, Mapo, Seoul, 6F  \n\nLink for location \n* Naver Map : https://naver.me/5ap1E0ph\n* Google : https://maps.app.goo.gl/WPtmsPPFVFxyXG2J8\n\n💳 Please bring your Alien Registration Card or Passport with you.\n💗 If you only have a consultation on the day of your appointment and do not proceed with any treatment, a consultation fee of ₩10,000 will apply.💗\n\nWe look forward to meeting you soon.🥰\n\nThank you 🙂\n\nBeauty Blossom Global Clinic Team🌸",
+                    "ko": "예약이 아래 날짜와 시간으로 잡혔습니다:\n\n📅 날짜 : 2026년 12월 2일\n⏰ 시간 : 오전 10시\n\n📍위치 : 서울 마포구 양화로 66, 6층  \n\n위치 링크 \n* 네이버 지도 : https://naver.me/5ap1E0ph\n* 구글 : https://maps.app.goo.gl/WPtmsPPFVFxyXG2J8\n\n💳 외국인등록증 또는 여권을 지참해 주세요.\n💗 예약 당일 상담만 받으시고 시술을 진행하지 않으시는 경우 상담료 10,000원이 부과됩니다.💗\n\n곧 뵙기를 기대하겠습니다.🥰\n\n감사합니다 🙂\n\n뷰티블라썸 글로벌 클리닉 팀🌸"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A6:Q6"
+              },
+              {
+                "id": "W-20261202-T006",
+                "recordIds": [
+                  "W-20261202-T006"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 조건·VAT 문의",
+                "verdict": "normal",
+                "reason": "직원이 VAT는 시술 가격의 10%라고 답한 것은 수가표 17에서 VAT 후 금액이 VAT 전 금액의 1.1배로 계산되는 것과 같다. 1 session을 특정 시술 1회분으로 설명한 것도 수가표 17의 '1회 한정가' 표기와 같은 뜻이다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Fiona · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "What does 1 session only mean? One appointment or one treatment?",
+                    "ko": "1 session only는 무슨 뜻인가요? 예약 한 번인가요, 시술 한 번인가요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Oh i see",
+                    "ko": "아, 알겠어요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "How much is vat tax?",
+                    "ko": "부가세(VAT)는 얼마인가요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "“1 session” refers to one round of a specific treatment. You can receive multiple different treatments during the same appointment.",
+                    "ko": "“1 session”은 특정 시술 1회분을 뜻합니다. 같은 예약 중에 서로 다른 여러 시술을 받으실 수 있습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "VAT is 10% of the treatment price.",
+                    "ko": "VAT는 시술 가격의 10%입니다."
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A7:Q7"
+              },
+              {
+                "id": "W-20261202-T006-2",
+                "recordIds": [
+                  "W-20261202-T006-2"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "보톡스·필러·울쎄라·아그네스·스킨부스터",
+                "category": "해피아워 가격·예약 문의",
+                "verdict": "followup",
+                "reason": "고객이 12월 29일에 예약하면 해피아워 가격을 받을 수 있는지 묻자 직원은 \"Sure\"라고 답하고 예약 시간만 물었다. 수가표 17의 해피아워 시트는 화·수·목 10:00~17:00에 지정 시술 1회 한정가로 구성돼 있고, 고객이 적은 보톡스·필러·울쎄라·아그네스·스킨부스터는 이 시트의 시술 항목에 없는데도 대상 시술과 조건을 알리지 않았다. 12월 29일 오전 10시는 화요일이라 해피아워 요일·시간에는 들어간다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Fiona · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "I booked my flight. If I book 12/29 for an appointment, I can get the happy hour pricing?",
+                    "ko": "항공권을 예약했어요. 12/29로 예약하면 해피아워 가격을 받을 수 있나요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "What time is the earliest appointment?",
+                    "ko": "가장 이른 예약은 몇 시인가요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Yes, it does",
+                    "ko": "네, 괜찮아요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Pinlu Tao\n[생년월일 가림]\nChinese, either English or Mandarin\n12/29\nBotox, fillers, ultherapy, agnes, skin boosters\nGoogle",
+                    "ko": "Pinlu Tao\n[생년월일 가림]\n중국인, 영어 또는 중국어(만다린) 모두 가능\n12/29\n보톡스, 필러, 울쎄라, 아그네스, 스킨부스터\n구글"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Thank you so much",
+                    "ko": "정말 감사합니다"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Sure, What time would you be able to come in? 😊",
+                    "ko": "물론이죠, 몇 시에 오실 수 있으세요? 😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "We open at 10:00 AM. Would 10:00 AM work well for you?",
+                    "ko": "저희는 오전 10시에 문을 엽니다. 오전 10시가 괜찮으세요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "For a quick consultation and reservation confirmation, please fill out the form below:\n\n1. Full name:\n2. Date of birth:\n3. Nationality & Preferred language:\n4. Preferred date & time:\n5. Desired treatment: \n6. How you found us:\n(Ex: Instagram, referral, etc)",
+                    "ko": "빠른 상담과 예약 확정을 위해 아래 양식을 작성해 주세요:\n\n1. 성함:\n2. 생년월일:\n3. 국적 및 선호 언어:\n4. 희망 날짜 및 시간:\n5. 원하는 시술: \n6. 알게 된 경로:\n(예: 인스타그램, 지인 소개 등)"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Your reservation has been scheduled for the following date and time:\n\n📅 Day : 29th / Dec / 2026\n⏰ Time : 10:00\n\n📍Location : 66 Yanghwa-ro, Mapo, Seoul, 6F  \n\nLink for location \n* Naver Map : https://naver.me/5ap1E0ph\n* Google : https://maps.app.goo.gl/WPtmsPPFVFxyXG2J8\n\n💳 Please bring your Alien Registration Card or Passport with you.\n💗 If you only have a consultation on the day of your appointment and do not proceed with any treatment, a consultation fee of ₩10,000 will apply.💗\n\nWe look forward to meeting you soon.🥰\n\nThank you 🙂\n\nBeauty Blossom Global Clinic Team🌸",
+                    "ko": "예약이 아래 날짜와 시간으로 잡혔습니다:\n\n📅 날짜 : 2026년 12월 29일\n⏰ 시간 : 10:00\n\n📍위치 : 서울 마포구 양화로 66, 6층  \n\n위치 링크 \n* 네이버 지도 : https://naver.me/5ap1E0ph\n* 구글 : https://maps.app.goo.gl/WPtmsPPFVFxyXG2J8\n\n💳 외국인등록증 또는 여권을 지참해 주세요.\n💗 예약 당일 상담만 받으시고 시술을 진행하지 않으시는 경우 상담료 10,000원이 부과됩니다.💗\n\n곧 뵙기를 기대하겠습니다.🥰\n\n감사합니다 🙂\n\n뷰티블라썸 글로벌 클리닉 팀🌸"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A8:Q8"
+              },
+              {
+                "id": "W-20261202-T007",
+                "recordIds": [
+                  "W-20261202-T007"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "예약 변경",
+                "verdict": "normal-ops",
+                "reason": "방문 시간을 앞당겨 달라는 요청에 담당자가 오전 10시 30분으로 예약을 변경해 주고 방문 직전 도착 여부까지 물었다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Kaitlyn · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! I was wondering if it would be possible to come in for my appointment earlier, like around the time you open at 10/10:30 AM if possible?",
+                    "ko": "안녕하세요! 제 예약을 더 일찍, 가능하다면 병원이 문을 여는 오전 10시/10시 30분쯤으로 앞당길 수 있는지 궁금합니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "10:30 would be great, thank you so so much! 😊",
+                    "ko": "10시 30분이 좋아요, 정말 정말 감사합니다! 😊"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Yes, I’m almost there :)",
+                    "ko": "네, 거의 다 왔어요 :)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello!  Would you prefer 10:30 AM? We'd be happy to reschedule your appointment for you.",
+                    "ko": "안녕하세요!  오전 10시 30분은 어떠신가요? 예약을 변경해 드리겠습니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "We've rescheduled your appointment to 10:30 AM. See you later! 💗",
+                    "ko": "예약을 오전 10시 30분으로 변경해 드렸습니다. 이따 뵙겠습니다! 💗"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello 😊 You have an appointment with us today at 10:30AM. May we kindly ask if you’re on your way to the clinic?",
+                    "ko": "안녕하세요 😊 오늘 오전 10시 30분에 저희 병원 예약이 있으십니다. 혹시 병원으로 오시는 중인지 여쭤봐도 될까요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "I see. See you!😆",
+                    "ko": "알겠습니다. 곧 뵙겠습니다!😆"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A9:Q9"
+              },
+              {
+                "id": "W-20261202-T007-2",
+                "recordIds": [
+                  "W-20261202-T007-2"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "쥬베룩 스킨, 쥬베룩 볼륨",
+                "category": "시술 후 안내문",
+                "verdict": "normal",
+                "reason": "시술 목록의 쥬베룩 스킨과 쥬베룩 볼륨 모두 가이드 09의 시술 후 안내 섹션이 들어 있고, 재생 테이프 1주일·효과 시기 등 문구도 가이드와 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Kaitlyn · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Thank you for visiting Beauty Blossom Clinic today! 😊\n\n📅 Visit Date: 2026/12/2\n👤 Name: Kaitlyn Marie Usher\n\nBelow are the treatments you received today:\n\n1.Juvelook skin 4cc\n2.Juvelook volume 2cc\n\nPlease follow the aftercare instructions for each treatment listed below.\n\n💙 Juvelook Skin – Aftercare Instructions 💙\n\n• Redness, swelling, bruising, itching, injection marks, or localized bumps may occur after treatment. Small bumps on the skin surface usually subside naturally within approximately 2–3 days.\n• You may gently wash your face and shower 4 hours after treatment. You may apply makeup as usual from the following day.\n• For 1 week after treatment, avoid alcohol, smoking, saunas, steam rooms, and strenuous exercise. 🍷\n• Keep your skin well moisturized, support skin recovery, and apply sunscreen regularly. For the time being, avoid acidic skincare products, retinol, exfoliation, massage, and gua sha. ☀️\n• In rare cases, there may be a temporary increase in acne or folliculitis. These symptoms usually gradually improve over time.\n• If redness, swelling, warmth, pain, itching, or any other noticeable discomfort persists or continues to worsen, please contact the clinic. 📞\n\n⏳ When Will I See the Results?\n\n• Improvements in skin texture, smoothness, and firmness generally become more noticeable approximately 2–4 weeks after treatment.\n\n🖤 Juvelook Volume – Aftercare Instructions 🖤\n\n• Swelling, redness, tenderness, bruising, localized firmness, or mild unevenness may occur at the injection sites. These symptoms usually gradually improve over time.\n• You may gently wash your face and shower 4 hours after treatment. You may apply makeup as usual from the following day.\n• Apply regenerative tape to any small wound sites for approximately 1 week. Replace the tape daily and keep the areas clean. 🩹\n• For 1 week after treatment, avoid alcohol, smoking, saunas, steam rooms, and strenuous exercise. 🍷\n• For 2 weeks after treatment, avoid strongly rubbing or kneading the treated areas. Please also avoid massage, gua sha, repeated pressure, or prolonged pressure on the treated areas.\n• If you have been prescribed medication, please take it at the scheduled times as directed. 💊\n• If localized firm lumps or unevenness persist without improvement, or if redness, swelling, warmth, pain, or itching continues to worsen, please contact the clinic. 📞\n\n⏳ When Will I See the Results?\n\n• Improvements in volume and facial contour generally become more noticeable approximately 4–6 weeks after treatment.\n\nIf you experience any discomfort or have any questions, please feel free to contact us anytime. Thank you! 💗",
+                    "ko": "오늘 뷰티블라썸의원을 방문해 주셔서 감사합니다! 😊\n\n📅 방문일: 2026/12/2\n👤 이름: Kaitlyn Marie Usher\n\n오늘 받으신 시술은 아래와 같습니다:\n\n1.쥬베룩 스킨 4cc\n2.쥬베룩 볼륨 2cc\n\n아래에 나열된 시술별 시술 후 주의사항을 지켜 주세요.\n\n💙 쥬베룩 스킨 – 시술 후 주의사항 💙\n\n• 시술 후 붉어짐, 부기, 멍, 가려움, 주사 자국 또는 국소적인 융기가 나타날 수 있습니다. 피부 표면의 작은 융기는 보통 약 2~3일 안에 저절로 가라앉습니다.\n• 시술 4시간 후부터 부드럽게 세안하고 샤워하실 수 있습니다. 화장은 다음 날부터 평소처럼 하실 수 있습니다.\n• 시술 후 1주일 동안은 음주, 흡연, 사우나, 찜질방, 격한 운동을 피하세요. 🍷\n• 피부를 충분히 보습하고, 피부 회복을 돕고, 자외선 차단제를 꾸준히 바르세요. 당분간은 산성 스킨케어 제품, 레티놀, 각질 제거, 마사지, 괄사를 피하세요. ☀️\n• 드물게 일시적으로 여드름이나 모낭염이 늘어날 수 있습니다. 이런 증상은 보통 시간이 지나면서 서서히 좋아집니다.\n• 붉어짐, 부기, 열감, 통증, 가려움 또는 그 밖의 눈에 띄는 불편감이 지속되거나 계속 심해지면 병원으로 연락해 주세요. 📞\n\n⏳ 효과는 언제부터 보이나요?\n\n• 피부결, 매끄러움, 탄력의 개선은 보통 시술 후 약 2~4주부터 더 뚜렷해집니다.\n\n🖤 쥬베룩 볼륨 – 시술 후 주의사항 🖤\n\n• 주사 부위에 부기, 붉어짐, 압통, 멍, 국소적인 단단함 또는 약간의 울퉁불퉁함이 생길 수 있습니다. 이런 증상은 보통 시간이 지나면서 서서히 좋아집니다.\n• 시술 4시간 후부터 부드럽게 세안하고 샤워하실 수 있습니다. 화장은 다음 날부터 평소처럼 하실 수 있습니다.\n• 작은 상처 부위에는 약 1주일 동안 재생 테이프를 붙이세요. 테이프는 매일 교체하고 해당 부위를 깨끗하게 유지하세요. 🩹\n• 시술 후 1주일 동안은 음주, 흡연, 사우나, 찜질방, 격한 운동을 피하세요. 🍷\n• 시술 후 2주 동안은 시술 부위를 세게 문지르거나 주무르지 마세요. 마사지, 괄사, 반복적인 압박 또는 장시간 압박도 피하세요.\n• 처방받은 약이 있다면 안내받은 시간에 맞춰 복용하세요. 💊\n• 국소적인 단단한 덩어리나 울퉁불퉁함이 좋아지지 않고 지속되거나, 붉어짐, 부기, 열감, 통증 또는 가려움이 계속 심해지면 병원으로 연락해 주세요. 📞\n\n⏳ 효과는 언제부터 보이나요?\n\n• 볼륨과 얼굴 윤곽의 개선은 보통 시술 후 약 4~6주부터 더 뚜렷해집니다.\n\n불편한 점이 있거나 궁금한 점이 있으시면 언제든지 편하게 연락해 주세요. 감사합니다! 💗"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A10:Q10"
+              },
+              {
+                "id": "W-20261202-T007-3",
+                "recordIds": [
+                  "W-20261202-T007-3"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "쥬베룩 스킨, 쥬베룩 볼륨",
+                "category": "감사 인사",
+                "verdict": "normal-ops",
+                "reason": "고객의 감사 인사로 대화가 마무리됐다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Kaitlyn · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Yay, thank you so much for everything 😊",
+                    "ko": "와, 모든 게 정말 감사해요 😊"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Thank \"you\"! We hope you make lots of wonderful memories in Korea, and we’d love to see you again! 🌸",
+                    "ko": "\"고객님께\" 감사드립니다! 한국에서 멋진 추억 많이 만드시길 바라며, 또 뵙고 싶습니다! 🌸"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A11:Q11"
+              },
+              {
+                "id": "W-20261202-T009",
+                "recordIds": [
+                  "W-20261202-T009"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "써마지·울쎄라 프라임",
+                "category": "시술 구성 불일치 불만·경위 확인",
+                "verdict": "normal-ops",
+                "reason": "가이드 05의 통역 설명 불일치 응대 예시는 사과하고 통역 담당자와 내용을 맞춰 다시 설명하라고 안내하며, 담당자는 사과하고 경위를 물은 뒤 당시 통역 직원이 금요일 출근 후 직접 연락해 설명하겠다고 답했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Coyee · 방문 구분: 재진 (근거: \"我哋向當日嘅諮詢師確認過，佢表示當日安排嘅療程係鳳凰電波（Thermage）600發＋Ultherapy Prime 超聲刀300發\")"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Ok唔該",
+                    "ko": "알겠어요, 감사합니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "係 我係指住超聲刀600+鳳凰電波300",
+                    "ko": "네, 제가 말한 건 울쎄라(초음파) 600샷 + 써마지(봉황전파) 300샷이에요."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "佢都冇同我確認一次 直接就講幾錢 有幾折 稅幾多 咁樣",
+                    "ko": "그분도 저에게 한 번도 확인하지 않고 바로 얼마인지, 몇 퍼센트 할인인지, 세금이 얼마인지 이런 식으로 말했어요."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "事前有人開左盒600發嘅頭比我睇 但我唔知係超聲刀定係鳳凰電波\n做機前普通話翻譯問我想針對改善邊個位多啲 冇講係做咩",
+                    "ko": "사전에 누군가 600샷 카트리지 상자를 열어서 보여 주었는데, 울쎄라인지 써마지인지 저는 몰랐어요.\n시술 기계를 쓰기 전에 표준 중국어 통역 직원이 어느 부위를 더 개선하고 싶은지 물었고, 어떤 시술인지는 말하지 않았어요."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "對",
+                    "ko": "맞아요."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "好的 唔該",
+                    "ko": "네, 감사합니다."
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "您好～我哋向當日嘅諮詢師確認過，佢表示當日安排嘅療程係鳳凰電波（Thermage）600發＋Ultherapy Prime 超聲刀300發\n由於當日負責幫您翻譯嘅香港同事今日休息，所以暫時未能進一步確認當時嘅溝通內容\n想同您確認一下，您當時喺諮詢期間最終決定嘅療程係鳳凰電波（Thermage）300發＋超聲刀（Ultherapy Prime）600發嗎？\n我哋會再跟進當日嘅情況，確認清楚後再回覆您，唔好意思🙏🏻",
+                    "ko": "안녕하세요~ 당일 상담 담당자에게 확인해 보니, 그날 예정된 시술은 써마지(Thermage) 600샷 + 울쎄라 프라임(Ultherapy Prime) 300샷이었다고 합니다.\n당일 통역을 맡았던 홍콩 직원이 오늘 쉬는 날이라 당시 소통 내용을 아직 더 확인하지 못했습니다.\n상담 중 최종적으로 결정하신 시술이 써마지(Thermage) 300샷 + 울쎄라(Ultherapy Prime) 600샷이 맞는지 확인드리고 싶습니다.\n당일 상황을 다시 살펴보고, 확인되는 대로 다시 답변드리겠습니다. 죄송합니다🙏🏻"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "想了解返多少少！請問係療程進行前亦院長同翻譯亦無同你確認一次係會做咩療程嗎？",
+                    "ko": "조금 더 알고 싶습니다! 시술 진행 전에 원장님도 통역 직원도 어떤 시술을 하게 되는지 한 번도 확인해 드리지 않았나요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "明白！想再同您確認一下，所以您當時喺諮詢期間有向翻譯同事表明想做超聲刀600發＋鳳凰電波300發，但喺付款前並冇再次確認具體療程項目及發數，只係確認咗付款金額，對嗎？\n我哋想了解清楚當日嘅溝通過程，以便進一步跟進您嘅情況🙏🏻",
+                    "ko": "알겠습니다! 다시 확인드리면, 상담 중 통역 직원에게 울쎄라 600샷 + 써마지 300샷을 하고 싶다고 말씀하셨지만, 결제 전에 구체적인 시술 항목과 샷 수를 다시 확인받지 못하고 결제 금액만 확인하셨다는 말씀이 맞나요?\n당일 소통 과정을 정확히 파악해서 상황을 더 살펴보려고 합니다🙏🏻"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "明白！首先對於今次嘅情況同為您帶嚟嘅困擾，我哋深感抱歉🙏🏻\n由於當日負責翻譯嘅同事今日同聽日都休息，我哋會安排該同事於星期五返工後，確認當日嘅諮詢及溝通內容，並主動聯絡您，詳細解釋及跟進今次嘅情況\n麻煩您稍等一下，再次為今次造成嘅不便向您致歉🙇‍♀️",
+                    "ko": "알겠습니다! 먼저 이번 일과 불편을 드린 점 깊이 사과드립니다🙏🏻\n당일 통역을 맡았던 직원이 오늘과 내일 쉬는 날이라, 해당 직원이 금요일에 출근한 뒤 당일 상담과 소통 내용을 확인하고 먼저 연락드려 이번 상황을 자세히 설명하고 후속 조치를 하겠습니다.\n잠시만 기다려 주세요. 불편을 드린 점 다시 한번 사과드립니다🙇‍♀️"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "感謝你！",
+                    "ko": "감사합니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A13:Q13"
+              },
+              {
+                "id": "W-20261202-T012",
+                "recordIds": [
+                  "W-20261202-T012"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "울쎄라 프라임·미간 보톡스",
+                "category": "시술 문의·예약 가능 시간",
+                "verdict": "normal",
+                "reason": "공식 홈페이지는 평일 운영 시간을 오전 10시~오후 8시로 안내해 12월 16일(수) 오전 10시부터 예약 가능하다는 직원의 답과 같고, 소개한 보톡스 브랜드(국산·코어톡스·제오민·앨러간)는 수가표 17의 주름 보톡스 브랜드와 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Sonya 🍄🍄❄️ · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello, I want to book on 16 Dec at 9:30am for:\n 1.  Ultherapy PRIME full face - how many shots?\n 2.  Botox for glabella (frown lines) - which brand? Xeomin / Nabota / Botox?\nIs it doctor-performed? Is there Chinese / English translator?",
+                    "ko": "안녕하세요, 12월 16일 오전 9시 30분에 아래 시술로 예약하고 싶습니다:\n1.  울쎄라 프라임 얼굴 전체 - 몇 샷인가요?\n2.  미간(찡그린 주름) 보톡스 - 어떤 브랜드인가요? 제오민 / 나보타 / 보톡스?\n의사가 직접 시술하나요? 중국어 / 영어 통역이 있나요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hung Mei Yee\n[생년월일 가림]\nHong  Kong\nCantonese\n16.12.2026\nUltherapy PRIME\nBotox\nIG",
+                    "ko": "Hung Mei Yee\n[생년월일 가림]\n홍콩\n광둥어\n16.12.2026\n울쎄라 프라임\n보톡스\nIG"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello 😊 Thank you for your inquiry!\n\nFor December 16, our clinic opens at 10:00 AM, so the earliest available appointment would be 10:00 AM rather than 9:30 AM.\n\nUltherapy PRIME – Full Face\nFor full-face Ultherapy PRIME, we generally recommend around 600–900 shots depending on your facial structure, skin laxity, and treatment areas 😊\n\nThe doctor will assess your face first and decide how many shots would be most suitable and how to distribute them across areas such as the cheeks, jawline, and under the chin.\n\nBotox – Glabella / Frown Lines\nWe offer several Botox options, including Korean Botox, Coretox, Xeomin, and Allergan Botox. The doctor can recommend the most suitable brand and number of units after checking your muscle strength.\n\nAll medical treatments, including Ultherapy PRIME and Botox injections, are performed by doctors.\n\nWe also have Cantonese,Chinese and English-speaking support available, so you don’t need to worry about communication 😊\n\nIf 10:00 AM on December 16 works for you, we can help arrange the appointment.",
+                    "ko": "안녕하세요 😊 문의해 주셔서 감사합니다!\n\n12월 16일은 저희 병원이 오전 10시에 문을 열기 때문에, 가장 빠른 예약 가능 시간은 오전 9시 30분이 아니라 오전 10시입니다.\n\n울쎄라 프라임 – 얼굴 전체\n울쎄라 프라임 얼굴 전체는 얼굴 구조, 피부 처짐 정도, 시술 부위에 따라 보통 약 600–900샷을 권해 드립니다 😊\n\n의사가 먼저 얼굴을 살펴보고 몇 샷이 가장 적합한지, 볼·턱선·턱 아래 같은 부위에 어떻게 나눠 시술할지 정합니다.\n\n보톡스 – 미간 / 찡그린 주름\n국산 보톡스, 코어톡스, 제오민, 앨러간 보톡스 등 여러 보톡스 옵션이 있습니다. 의사가 근육 세기를 확인한 뒤 가장 적합한 브랜드와 단위 수를 추천해 드립니다.\n\n울쎄라 프라임과 보톡스 주사를 포함한 모든 의료 시술은 의사가 직접 시행합니다.\n\n광둥어, 중국어, 영어 지원도 가능해서 소통은 걱정하지 않으셔도 됩니다 😊\n\n12월 16일 오전 10시가 괜찮으시면 예약을 도와드리겠습니다."
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A16:Q16"
+              },
+              {
+                "id": "W-20261202-T012-2",
+                "recordIds": [
+                  "W-20261202-T012-2"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "스킨부스터",
+                "category": "해피아워 할인·총액",
+                "verdict": "normal",
+                "reason": "수가표 17의 해피아워 시트는 화·수·목 10~17시 1회 한정가로 따로 구성돼 있어, 해피아워 가격은 이미 특별가라 5% 추가 할인과 합치지 않는다는 직원의 안내와 같은 취지다. 스킨부스터 종류를 알려 주면 VAT 포함 총액을 계산해 주겠다고 답했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Sonya 🍄🍄❄️ · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Skin Booster\nThe other one\n[생년월일 가림]\nJoanne Ko",
+                    "ko": "스킨부스터\n다른 한 분\n[생년월일 가림]\nJoanne Ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "I saw you have Happy Hour Tuesday to Thursday, 10am - 5pm. Is the Happy Hour price cheaper for .Can I get the Happy Hour price + extra 5% off?",
+                    "ko": "화요일부터 목요일 오전 10시~오후 5시에 해피아워가 있다고 봤어요. 해피아워 가격이 더 저렴한가요 .해피아워 가격에 추가 5% 할인도 받을 수 있나요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Please let me know the final total price with VAT included. Thank you!",
+                    "ko": "VAT 포함 최종 총액을 알려 주세요. 감사합니다!"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "The Happy Hour price is already a special promotional price, so it cannot be combined with the additional 5% discount.😊\n\nIf you let us know which skin booster you’re interested in, we can calculate the final total including VAT for you.",
+                    "ko": "해피아워 가격은 이미 특별 프로모션 가격이라 추가 5% 할인과 함께 적용할 수 없습니다.😊\n\n관심 있으신 스킨부스터를 알려 주시면 VAT를 포함한 최종 총액을 계산해 드리겠습니다."
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A17:Q17"
+              },
+              {
+                "id": "W-20261202-T012-3",
+                "recordIds": [
+                  "W-20261202-T012-3"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "주름 보톡스(미간)",
+                "category": "가격 문의(보톡스 브랜드별)",
+                "verdict": "normal",
+                "reason": "직원이 안내한 1부위 가격(국산 32,900원, 코어톡스 42,900원, 제오민 77,000원, 앨러간 99,000원)이 수가표 17의 주름 보톡스 1부위 VAT 후 금액과 같고, 세금 포함이라는 안내도 수가표의 VAT 후 기준과 맞는다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Sonya 🍄🍄❄️ · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Botox for glabella (frown lines) - which brand? Xeomin / Nabota / Botox?",
+                    "ko": "미간(찡그린 주름) 보톡스 - 어떤 브랜드인가요? 제오민 / 나보타 / 보톡스?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "以下係除皺肉毒（Wrinkle Botox）每個部位嘅優惠價錢～\n• 韓國製：₩32,900\n• 韓國 Coretox：₩42,900\n• 德國 Xeomin：₩77,000\n• 美國 Allergan：₩99,000\n以上為單一部位嘅價錢，例如額頭紋、眉心紋、魚尾紋等",
+                    "ko": "주름 보톡스(Wrinkle Botox) 부위별 이벤트 가격입니다~\n• 한국산: ₩32,900\n• 한국 Coretox: ₩42,900\n• 독일 Xeomin: ₩77,000\n• 미국 Allergan: ₩99,000\n위 금액은 한 부위 기준 가격이며, 예를 들어 이마 주름, 미간 주름, 눈꼬리 주름 등입니다"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "以上價錢包左稅～",
+                    "ko": "위 가격은 세금 포함입니다~"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A18:Q18"
+              },
+              {
+                "id": "W-20261202-T012-4",
+                "recordIds": [
+                  "W-20261202-T012-4"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "스킨부스터",
+                "category": "가격 문의(스킨부스터 가격표)",
+                "verdict": "image",
+                "reason": "스킨부스터 가격을 가격표 이미지로 안내했고, 최종 금액은 내원 상담 뒤 정해진다고 설명했다. 해피아워에 보톡스가 없다는 답은 수가표 17 해피아워 시트에 보톡스 항목이 없는 것과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Sonya 🍄🍄❄️ · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "😂👌👌🙏🏻用中文易溝通好多👍",
+                    "ko": "😂👌👌🙏🏻중국어로 하니 소통이 훨씬 쉽네요👍"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "個朋友想知道水光針嘅價錢",
+                    "ko": "제 친구가 물광주사 가격을 알고 싶어 해요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "到時係咪到咗現場，都係再有醫生決定，所以價錢可能會有啲唔同",
+                    "ko": "그때 현장에 가면 의사가 다시 결정하는 거라서 가격이 조금 다를 수 있다는 거죠?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "於新羅舒泰麻浦弘大退房 https://www.agoda.com/sh-app/0Z8Z9BHURS8",
+                    "ko": "신라스테이 마포 홍대에서 체크아웃합니다 https://www.agoda.com/sh-app/0Z8Z9BHURS8"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我哋住呢度，去你嗰度應該都好方便",
+                    "ko": "저희는 여기에 묵고 있어서 그쪽으로 가기 편할 것 같아요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "👆🏻呢個價錢discount咗未啊？ （ happy hour嗰個discount。）",
+                    "ko": "👆🏻이 가격은 할인이 이미 적용된 건가요? (해피아워 할인이요.)"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "呢個明！想知道大概價錢係幾多先啫，到時會有出入係明嘅",
+                    "ko": "그건 이해해요! 일단 대략적인 가격이 얼마인지 알고 싶은 거예요. 그때 차이가 나는 건 이해해요"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "可以啊",
+                    "ko": "가능해요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我send比你睇下先",
+                    "ko": "먼저 보내 드려서 보실 수 있게 할게요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "[image] 첨부 미리보기 미지원",
+                    "lang": "ko",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "[image] 첨부 미리보기 미지원",
+                    "lang": "ko",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "[image] 첨부 미리보기 미지원",
+                    "lang": "ko",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "撘地鐵4個站大約15分鐘～",
+                    "ko": "지하철로 4정거장, 약 15분 걸려요~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "到診後會先安排諮詢師一對一諮詢，如有需要會再由醫生根據您嘅實際情況確認合適嘅療程、劑量及施打部位，所以最終價錢可能會有所調整! 療程開始前同您確認清楚所有項目及費用，您同意後先會正式進行療程～",
+                    "ko": "내원하시면 먼저 상담 담당자와 일대일 상담을 하고, 필요하면 의사가 고객님의 실제 상태에 맞춰 적합한 시술, 용량, 주사 부위를 확인하기 때문에 최종 가격은 조정될 수 있어요! 시술을 시작하기 전에 모든 항목과 비용을 분명히 확인해 드리고, 동의하신 뒤에 정식으로 시술을 진행합니다~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "但醫生面診唔會有額外收費",
+                    "ko": "다만 의사 대면 진료에는 추가 비용이 없어요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "[image] 첨부 미리보기 미지원",
+                    "lang": "ko",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Happy hour 暫時無肉毒：（",
+                    "ko": "해피아워에는 당분간 보톡스가 없어요 :("
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A19:Q19"
+              },
+              {
+                "id": "W-20261202-T012-5",
+                "recordIds": [
+                  "W-20261202-T012-5"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "울쎄라 프라임·미간 보톡스(앨러간)",
+                "category": "가격 문의(시술 조합 합계)",
+                "verdict": "fix",
+                "severity": "suspected",
+                "reason": "직원이 울쎄라 프라임 600샷을 해피아워 가격 2,079,000원으로 안내했는데, 수가표 17의 해피아워 시트(화·수·목 10:00~17:00 1회 한정가)에는 울쎄라 프라임 600샷 항목이 없고 울쎄라 프라임 600샷은 VAT 후 2,189,000원이다. 2,079,000원은 수가표 17의 세르프 XERF 600샷(시트마스크·LED 재생레이저 포함) VAT 후 금액과 같다. 함께 안내한 앨러간 미간 보톡스 99,000원은 수가표 17의 VAT 후 금액과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Sonya 🍄🍄❄️ · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "咁唔好令我朋友個水光針先，我做嗰個超聲刀同埋Botox大概係幾錢",
+                    "ko": "그럼 친구의 물광주사는 일단 두고요, 제가 받을 울쎄라와 보톡스는 대략 얼마인가요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Botox做美國嗰隻",
+                    "ko": "보톡스는 미국 제품으로 할게요"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "如果係以下療程組合，價錢如下～😊\n\n• Ultherapy Prime 超聲刀600發：₩2,079,000 (Happy hour) \n• 美國 Allergan 肉毒（眉心紋）：₩99,000\n\n合計：₩2,178,000",
+                    "ko": "아래 시술 조합이라면 가격은 다음과 같습니다~😊\n\n• Ultherapy Prime 울쎄라 600샷: ₩2,079,000 (해피아워)\n• 미국 Allergan 보톡스(미간 주름): ₩99,000\n\n합계: ₩2,178,000"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "萬三港幣左右～",
+                    "ko": "홍콩달러로 약 1만 3천 정도예요~"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A20:Q20"
+              },
+              {
+                "id": "W-20261202-T012-6",
+                "recordIds": [
+                  "W-20261202-T012-6"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "소프웨이브·레디어스(손등)",
+                "category": "시술 추천(목·손등)",
+                "verdict": "normal",
+                "reason": "레디어스가 손등의 줄어든 볼륨을 채우고 콜라겐 생성을 돕지만 혈관 자체를 없애는 시술은 아니라 의사 평가가 필요하다는 안내는 가이드 02의 레디어스 설명(콜라겐·엘라스틴 형성 유도, 볼륨 개선, 진료 때 적합 여부 설명)과 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Sonya 🍄🍄❄️ · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "[image] 첨부 미리보기 미지원",
+                    "lang": "ko"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "超聲刀我應該係300發加頸100發",
+                    "ko": "울쎄라는 300샷에 목 100샷으로 하면 될 것 같아요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "可以啊！",
+                    "ko": "좋아요!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "你意思係話淨係頸就改做呢一樣",
+                    "ko": "그러니까 목만 이걸로 바꿔서 하라는 뜻이죠"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "如果係頸部，會比較推薦sofwave~",
+                    "ko": "목 부위라면 소프웨이브(Sofwave)를 더 추천드려요~"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "[image] 첨부 미리보기 미지원",
+                    "lang": "ko",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "有的！",
+                    "ko": "있어요!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "如果手背因為皮下脂肪流失、皮膚變薄而令青筋同肌腱特別明顯，Radiesse 可以補充流失嘅容積，同時刺激膠原蛋白增生，令手背睇落更加飽滿，減低青筋嘅明顯程度\n不過，呢個療程並唔係直接消除血管。如果本身血管比較粗或者突出，就需要由醫生評估實際情況，再確認是否適合進行療程",
+                    "ko": "손등의 피하지방이 줄고 피부가 얇아져 혈관과 힘줄이 유난히 두드러지는 경우, 래디어스(Radiesse)는 줄어든 볼륨을 채우고 동시에 콜라겐 생성을 자극해 손등이 더 통통해 보이게 하고 혈관이 도드라져 보이는 정도를 줄여 줄 수 있어요\n다만 이 시술이 혈관을 직접 없애는 것은 아닙니다. 원래 혈관이 굵거나 튀어나와 있다면 의사가 실제 상태를 평가한 뒤 시술이 적합한지 확인해야 합니다"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A21:Q21"
+              },
+              {
+                "id": "W-20261202-T012-7",
+                "recordIds": [
+                  "W-20261202-T012-7"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "레디어스(손등) 추가",
+                "category": "시술 추가·소요 시간",
+                "verdict": "normal-ops",
+                "reason": "상담 뒤 시술을 추가할 수 있고 소요 시간은 시술 구성에 따라 달라지며, 우선 2시간을 잡고 손 시술을 더하면 30분을 추가하라고 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Sonya 🍄🍄❄️ · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "👆🏻👌👌咁呢個可以到時隨時加都得係咪，係咪好快搞掂？",
+                    "ko": "👆🏻👌👌그럼 이건 그때 언제든 추가해도 되는 거죠? 금방 끝나나요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我如果做之前嗰兩樣應該係兩個鐘頭就得，想問埋如果做埋隻手係要幾耐時間啫？",
+                    "ko": "제가 앞의 두 가지만 받으면 두 시간이면 될 것 같은데, 손까지 같이 받으면 시간이 얼마나 걸리는지도 여쭤보고 싶어요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "👌👌咁帶定錢過去搵你哋啦😂😂",
+                    "ko": "👌👌그럼 돈을 미리 챙겨서 갈게요😂😂"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "到時諮詢後加項目都得",
+                    "ko": "그때 상담 후에 시술을 추가해도 돼요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "療程需要幾時間要睇返最後做咩！",
+                    "ko": "시술에 시간이 얼마나 걸리는지는 마지막에 무엇을 하느냐에 따라 달라요!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "但可以先預2小時",
+                    "ko": "다만 우선 2시간으로 잡아 두시면 돼요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "大約預多30分鐘就夠",
+                    "ko": "대략 30분 정도 더 잡으면 충분해요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "需要先幫你預約嗎？",
+                    "ko": "먼저 예약해 드릴까요?"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A22:Q22"
+              },
+              {
+                "id": "W-20261202-T012-8",
+                "recordIds": [
+                  "W-20261202-T012-8"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "레디어스(손등)",
+                "category": "효과 유지 기간",
+                "verdict": "normal",
+                "reason": "직원은 레디어스 손등 시술의 효과가 보통 약 12개월 유지된다고 답했고, 공식 홈페이지 레디어스 페이지의 효과 지속 12~18개월 안내 범위 안에 있다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Sonya 🍄🍄❄️ · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "做手嗰part個價錢好似有啲貴，對返港紙五千幾蚊就呢個療程可以維持幾耐",
+                    "ko": "손 부분 가격이 좀 비싼 것 같아요. 홍콩달러로 환산하면 5천 몇 백 달러인데 이 시술은 얼마나 유지되나요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "呢個如果係呢個價錢，就考慮吓",
+                    "ko": "이건 이 가격이라면 고려해 볼게요"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Radiesse 手背年輕化療程嘅效果一般可以維持約 12個月，實際維持時間會因應個人代謝速度、皮膚狀況及注射份量而有所不同～",
+                    "ko": "Radiesse 손등 회춘 시술의 효과는 보통 약 12개월 유지되며, 실제 유지 기간은 개인의 대사 속도, 피부 상태 및 주입량에 따라 다릅니다~"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A23:Q23"
+              },
+              {
+                "id": "W-20261202-T012-9",
+                "recordIds": [
+                  "W-20261202-T012-9"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "동행 예약",
+                "verdict": "normal-ops",
+                "reason": "동행 일행의 예약 문의에 일행의 확정을 기다렸다가 2명을 예약해 주겠다고 안내했고, 다른 일행의 답이 토요일이어도 문제없다고 답했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Sonya 🍄🍄❄️ · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我share咗個WhatsApp俾Joanne，我費事轉接咁樣幫佢問",
+                    "ko": "제가 이 왓츠앱을 Joanne에게 공유했어요. 제가 중간에서 전달하는 번거로움을 줄이려고 이렇게 대신 물어보는 거예요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "👌👌咁呢個現場再確定🙏🏻🙏🏻",
+                    "ko": "👌👌그럼 이건 현장에서 다시 확정할게요🙏🏻🙏🏻"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我無問題，等埋Joanne一次過",
+                    "ko": "저는 괜찮아요. Joanne까지 같이 한 번에 하려고 기다릴게요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "佢比較腌尖🤣",
+                    "ko": "그분이 좀 까다로워요🤣"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "所以辛苦你慢慢解答佢問題🤣",
+                    "ko": "그러니 수고스러우시겠지만 천천히 그분 질문에 답해 주세요🤣"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "應該仲有一個女仔都會去，但係佢未確定到跟唔跟到我哋去，如果得佢都會做埋醫美",
+                    "ko": "여자분이 한 명 더 갈 것 같은데, 우리와 같이 갈 수 있을지 아직 확정이 안 됐어요. 가능하면 그분도 미용 시술을 받을 거예요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "個女仔要呢個星期六先覆到得唔得？",
+                    "ko": "그 여자분은 이번 주 토요일에야 답을 줄 수 있는데 괜찮을까요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "仲有兩個男仔都想做，不過佢叫我哋今次先過去試吓🤣",
+                    "ko": "남자분도 두 명 더 받고 싶어 하는데, 이번에는 우리가 먼저 가서 해 보라고 했어요🤣"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "好的！",
+                    "ko": "알겠습니다!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "需要幫你預約嗎～？",
+                    "ko": "예약해 드릴까요~?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "好的！",
+                    "ko": "알겠습니다!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "已經回復左佢問題！如果佢ok就幫2位預約！",
+                    "ko": "그분 질문에는 이미 답했어요! 괜찮다고 하시면 2분 예약해 드릴게요!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "無問題的！",
+                    "ko": "문제없어요!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A24:Q24"
+              },
+              {
+                "id": "W-20261202-T013",
+                "recordIds": [
+                  "W-20261202-T013"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "EVE+ 피부 분석, 비타민 IV, 아쿠아필, 덴서티, 포텐자·쥬베룩 스킨, 리쥬란 HB·I, 제오민 보톡스, 네페르티티 리프트",
+                "category": "시술 후 안내문",
+                "verdict": "followup",
+                "reason": "시술 목록에 쥬베룩 스킨 4cc가 있는데 안내문에는 가이드 09의 쥬베룩 스킨 시술 후 안내 섹션이 빠졌다. 나머지 시술 섹션은 가이드 09 문구와 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Yasmeen · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Thank you for visiting Beauty Blossom Clinic today! 😊\n\n📅 Visit Date: 2026/12/02\n👤 Name: YASMEEN BORDEOS EJANDA\n\nBelow are the treatments you received today:\n\n1.EVE+ skin analysis\n2.Vitamin IV infusion\n3.Aqua Peel\n4.Density Alpha — 600 shots + 100 Boost shots, \n5.Potenza pumping + 4 cc of Juvelook Skin\n6.Rejuran HB — 3 cc, focusing on areas of post-inflammatory hyperpigmentation (PIH), plus 1 cc of Rejuran Eye \n7.Xeomin — 50 units for the jaw muscles (masseters), plus treatment for forehead lines, frown lines between the eyebrows, and crow’s feet\n8.Nefertiti lift with Xeomin\n\nPlease follow the aftercare instructions for each treatment listed below.\n\nIf you experience any discomfort or have any questions, please feel free to contact us anytime. Thank you! 💗\n\n💧 IV Therapy (Nutrient Injection) – Aftercare Instructions 💧\n\n• Mild bruising, swelling, or pain may occur at the injection site. These symptoms usually gradually improve within a few days.\n• After the injection, avoid rubbing, massaging, or repeatedly applying pressure to the needle insertion site.\n• For 1 week after treatment, avoid alcohol, smoking, saunas, steam rooms, hot springs, and strenuous exercise. 🍷\n• If bruising occurs, it will usually fade naturally over time. Avoid strongly rubbing or pressing the area.\n• If pain continues to worsen, or if you experience redness, swelling, warmth, significant swelling, or any other unusual symptoms, please contact the clinic. 📞\n\n🍃 Peeling – Aftercare Instructions 🍃\n\n• Mild redness, warmth, stinging, itching, or dryness may occur after treatment. These symptoms usually gradually improve within a few hours to 1 day.\n• You may gently wash your face, shower, and apply makeup from the day of treatment. For the time being, avoid alcohol-based products, acidic skincare products, retinol, brightening products, and other irritating skincare products.\n• Mild flaking, small scabs, or acne may occur after treatment. Do not pick, peel, or touch the affected areas unnecessarily. Allow them to improve naturally.\n• For the time being, avoid saunas, steam rooms, strenuous exercise, alcohol, and smoking. 🍷\n• Keep your skin well moisturized and apply sunscreen regularly. Minimize sun exposure and avoid excessive rubbing of the skin. ☀️\n• If redness, swelling, warmth, pain, itching, or other noticeable discomfort persists or continues to worsen, please contact the clinic. 📞\n\n⏳ When Will I See the Results?\n\n• Improvements in skin texture, sebum production, and overall skin condition may gradually become noticeable over several days to several weeks after treatment.\n\n🔥 Radiofrequency (RF) Lifting (Density) – Aftercare Instructions 🔥\n\n• You may gently wash your face, shower, and apply makeup from the day of treatment.\n• Mild redness, swelling, warmth, or a tight sensation may occur after treatment. These symptoms usually gradually improve within a few days.\n• For 1 week after treatment, avoid alcohol, smoking, saunas, steam rooms, and strenuous exercise. 🍷\n• Keep your skin well moisturized and apply sunscreen regularly. For the time being, avoid acidic skincare products, retinol, exfoliation, and strong massage. ☀️\n• If you develop blisters, or if a burning sensation or significant pain persists, please contact the clinic immediately. 📞\n\n⏳ When Will I See the Results?\n\n• The effects of RF lifting develop gradually. Improvements in firmness and facial contour can generally be noticed over several weeks to several months after treatment.\n• Results may continue to become more noticeable over approximately 3–6 months.\n\n⚡ POTENZA – Aftercare Instructions ⚡\n\n• You may gently wash your face and shower 4 hours after treatment. You may apply makeup from the following day. For the time being, avoid scrubs, exfoliation, and irritating skincare products.\n• Stinging, redness, swelling, tightness, bruising, mild flaking, or small scabs may occur after treatment. These symptoms usually gradually improve over time. Do not pick or remove any scabs.\n• For 1 week after treatment, avoid alcohol, smoking, saunas, steam rooms, hot baths, and strenuous exercise. 🍷\n• Keep your skin well moisturized, support skin recovery, and apply sunscreen regularly. For the time being, avoid irritating skincare products such as acidic products, retinol, and brightening products. ☀️\n• In rare cases, temporary acne or small rashes may occur after treatment. If you develop blisters, or if a burning sensation or significant pain persists, please contact the clinic immediately. 📞\n\n⏳ When Will I See the Results?\n\n• Improvements in skin texture, pores, and acne scars develop gradually and generally become more noticeable after several weeks.\n• Overall improvement may become more noticeable with multiple treatment sessions.\n\n💧 Rejuran Healer / HB / I – Aftercare Instructions 💧\n\n• Mild redness, swelling, bruising, itching, or localized bumps may occur after treatment. Small bumps on the skin surface usually subside naturally within approximately 2–3 days.\n• You may gently wash your face and shower 4 hours after treatment. You may apply makeup as usual from the following day.\n• For 1 week after treatment, avoid alcohol, smoking, saunas, steam rooms, and strenuous exercise. 🍷\n• Keep your skin well moisturized, support skin recovery, and apply sunscreen regularly. For the time being, avoid acidic skincare products, retinol, exfoliation, massage, and gua sha. ☀️\n• If redness, swelling, warmth, pain, itching, or other noticeable discomfort persists or continues to worsen, please contact the clinic. 📞\n\n👁️ Additional Precautions for Rejuran I Around the Eyes\n\n• Swelling, bruising, or localized bumps may be more noticeable around the eyes than in other areas. These symptoms usually gradually improve over time.\n• Avoid rubbing your eyes, applying pressure around the eye area, or massaging the treated area. Please also be gentle when washing your face or removing makeup.\n\n⏳ When Will I See the Results?\n\n• Improvements in skin texture, smoothness, and firmness generally become more noticeable approximately 2–4 weeks after treatment.\n\n💉 Botox (Jawline) – Aftercare Instructions 💉\n\n• Mild redness, swelling, tenderness, or bruising may occur at the injection sites. These symptoms usually gradually improve within a few days to 1–2 weeks.\n• You may gently wash your face and shower 4 hours after the treatment. You may apply makeup as usual from the following day.\n• For 2 weeks after treatment, avoid alcohol, smoking, hot springs, saunas, steam rooms, strenuous exercise, and at-home beauty devices. 🍷\n• For 2 weeks after treatment, avoid rubbing or applying strong pressure to the treated areas. Please also avoid massage and gua sha.\n• After jaw Botox, try to avoid prolonged chewing and tough or hard foods for approximately 1 month. If you experience dry mouth after salivary gland Botox, please drink plenty of water. 💧\n• If redness, swelling, warmth, pain, itching, or other noticeable discomfort persists or worsens, please contact the clinic. 📞\n\n⏳ When Will I See the Results?\n\n• Changes in facial contour generally become more noticeable after approximately 3–4 weeks.\n• Results generally last for approximately 3 months.\n\n😊 Wrinkle Botox (Crow’s Feet / Under-Eyes / Forehead / Glabella / Nose / Chin, etc.) – Aftercare Instructions 😊\n\n• Mild redness, swelling, tenderness, or bruising may occur at the injection sites. These symptoms usually gradually improve within a few days to 1–2 weeks.\n• You may gently wash your face and shower 4 hours after the treatment. You may apply makeup as usual from the following day.\n• For 2 weeks after treatment, avoid alcohol, smoking, saunas, steam rooms, strenuous exercise, and at-home beauty devices. 🍷\n• For 2 weeks after treatment, avoid rubbing or applying strong pressure to the treated areas. Please also avoid facial massage and gua sha.\n• In rare cases, temporary heaviness around the eyebrows, asymmetry of the eyebrows or eyes, or drooping of the eyelids or eyebrows may occur. If these symptoms are severe or continue to worsen, please contact the clinic. 📞\n\n⏳ When Will I See the Results?\n• The effects generally become more noticeable and stabilize within approximately 1–2 weeks after treatment.\n• Results generally last for approximately 3 months.\n\n💪 Body Botox (Trapezius / Calves, etc.) – Aftercare Instructions 💪\n\n• Mild swelling, tenderness, or bruising may occur at the injection sites. These symptoms usually gradually improve within a few days to 1–2 weeks.\n• You may gently shower or wash the treated area 4 hours after treatment. Avoid rubbing or applying strong pressure to the area.\n• For 2 weeks after treatment, avoid alcohol, smoking, saunas, steam rooms, strenuous exercise, and at-home beauty devices. 🍷\n• For 2 weeks after treatment, avoid strong massage, gua sha, impact to the treated area, or repetitive stimulation.\n• During the initial period after treatment, some patients may experience temporary weakness, heaviness, or soreness in the treated area. This usually improves gradually as the body adjusts.\n• If redness, swelling, warmth, pain, itching, or any other noticeable abnormal symptoms persist or worsen, please contact the clinic. 📞\n\n📌 Area-Specific Precautions\n\nTrapezius Botox\n• For approximately 1 month after treatment, avoid frequently lifting heavy objects or performing high-intensity shoulder and neck exercises. Try to avoid carrying a heavy bag on one shoulder for extended periods.\n\nCalf Botox\n• For approximately 1 month after treatment, try to minimize wearing high heels, frequently climbing stairs, running, or performing high-intensity lower-body exercises.\n\n⏳ When Will I See the Results?\n• Changes in body contour generally become more noticeable after approximately 3–4 weeks.\n• Results generally last for approximately 3 months.",
+                    "ko": "오늘 뷰티블라썸의원을 방문해 주셔서 감사합니다! 😊\n\n📅 방문일: 2026/12/02\n👤 이름: YASMEEN BORDEOS EJANDA\n\n오늘 받으신 시술은 아래와 같습니다:\n\n1.EVE+ 피부 분석\n2.비타민 IV 수액\n3.아쿠아필\n4.덴서티 알파 — 600샷 + 100 부스트샷,\n5.포텐자 펌핑 + 쥬베룩 스킨 4cc\n6.리쥬란 HB — 3cc, 염증 후 색소침착(PIH) 부위 중심, 리쥬란 아이 1cc 추가\n7.제오민 — 턱 근육(교근) 50유닛, 이마 주름·미간 주름·눈가 주름 시술 추가\n8.제오민 네페르티티 리프트\n\n아래에 나열된 시술별 시술 후 주의사항을 지켜 주세요.\n\n불편한 점이 있거나 궁금한 점이 있으시면 언제든지 편하게 연락해 주세요. 감사합니다! 💗\n\n💧 IV 요법(영양 주사) – 시술 후 주의사항 💧\n\n• 주사 부위에 가벼운 멍, 부기 또는 통증이 생길 수 있습니다. 이런 증상은 보통 며칠 안에 서서히 좋아집니다.\n• 주사 후에는 바늘이 들어간 부위를 문지르거나 마사지하거나 반복해서 누르지 마세요.\n• 시술 후 1주일 동안은 음주, 흡연, 사우나, 찜질방, 온천, 격한 운동을 피하세요. 🍷\n• 멍이 생기면 보통 시간이 지나면서 자연스럽게 옅어집니다. 해당 부위를 세게 문지르거나 누르지 마세요.\n• 통증이 계속 심해지거나 붉어짐, 부기, 열감, 심한 부기 또는 그 밖의 이상 증상이 나타나면 병원으로 연락해 주세요. 📞\n\n🍃 필링 – 시술 후 주의사항 🍃\n\n• 시술 후 가벼운 붉어짐, 열감, 따끔거림, 가려움 또는 건조함이 나타날 수 있습니다. 이런 증상은 보통 몇 시간에서 하루 안에 서서히 좋아집니다.\n• 시술 당일부터 부드럽게 세안하고 샤워하며 화장하실 수 있습니다. 당분간은 알코올 성분 제품, 산성 스킨케어 제품, 레티놀, 미백 제품 및 그 밖의 자극적인 스킨케어 제품을 피하세요.\n• 시술 후 가벼운 각질, 작은 딱지 또는 여드름이 생길 수 있습니다. 해당 부위를 불필요하게 뜯거나 벗기거나 만지지 말고 자연스럽게 좋아지도록 두세요.\n• 당분간은 사우나, 찜질방, 격한 운동, 음주, 흡연을 피하세요. 🍷\n• 피부를 충분히 보습하고 자외선 차단제를 꾸준히 바르세요. 햇빛 노출을 최소화하고 피부를 지나치게 문지르지 마세요. ☀️\n• 붉어짐, 부기, 열감, 통증, 가려움 또는 그 밖의 눈에 띄는 불편감이 지속되거나 계속 심해지면 병원으로 연락해 주세요. 📞\n\n⏳ 효과는 언제부터 보이나요?\n\n• 피부결, 피지 분비, 전반적인 피부 상태의 개선은 시술 후 며칠에서 몇 주에 걸쳐 서서히 느껴질 수 있습니다.\n\n🔥 고주파(RF) 리프팅(덴서티) – 시술 후 주의사항 🔥\n\n• 시술 당일부터 부드럽게 세안하고 샤워하며 화장하실 수 있습니다.\n• 시술 후 가벼운 붉어짐, 부기, 열감 또는 당기는 느낌이 나타날 수 있습니다. 이런 증상은 보통 며칠 안에 서서히 좋아집니다.\n• 시술 후 1주일 동안은 음주, 흡연, 사우나, 찜질방, 격한 운동을 피하세요. 🍷\n• 피부를 충분히 보습하고 자외선 차단제를 꾸준히 바르세요. 당분간은 산성 스킨케어 제품, 레티놀, 각질 제거, 강한 마사지를 피하세요. ☀️\n• 물집이 생기거나 화끈거리는 느낌 또는 심한 통증이 계속되면 즉시 병원으로 연락해 주세요. 📞\n\n⏳ 효과는 언제부터 보이나요?\n\n• 고주파 리프팅의 효과는 서서히 나타납니다. 탄력과 얼굴 윤곽의 개선은 시술 후 보통 몇 주에서 몇 달에 걸쳐 느낄 수 있습니다.\n• 결과는 약 3~6개월에 걸쳐 계속 더 뚜렷해질 수 있습니다.\n\n⚡ 포텐자 – 시술 후 주의사항 ⚡\n\n• 시술 4시간 후부터 부드럽게 세안하고 샤워하실 수 있습니다. 화장은 다음 날부터 하실 수 있습니다. 당분간은 스크럽, 각질 제거, 자극적인 스킨케어 제품을 피하세요.\n• 시술 후 따끔거림, 붉어짐, 부기, 당김, 멍, 가벼운 각질 또는 작은 딱지가 나타날 수 있습니다. 이런 증상은 보통 시간이 지나면서 서서히 좋아집니다. 딱지를 뜯거나 떼어내지 마세요.\n• 시술 후 1주일 동안은 음주, 흡연, 사우나, 찜질방, 뜨거운 물 목욕, 격한 운동을 피하세요. 🍷\n• 피부를 충분히 보습하고, 피부 회복을 돕고, 자외선 차단제를 꾸준히 바르세요. 당분간은 산성 제품, 레티놀, 미백 제품 같은 자극적인 스킨케어 제품을 피하세요. ☀️\n• 드물게 시술 후 일시적인 여드름이나 작은 발진이 생길 수 있습니다. 물집이 생기거나 화끈거리는 느낌 또는 심한 통증이 계속되면 즉시 병원으로 연락해 주세요. 📞\n\n⏳ 효과는 언제부터 보이나요?\n\n• 피부결, 모공, 여드름 흉터의 개선은 서서히 나타나며 보통 몇 주 후에 더 뚜렷해집니다.\n• 전반적인 개선은 여러 회 시술을 받을수록 더 뚜렷해질 수 있습니다.\n\n💧 리쥬란 힐러 / HB / I – 시술 후 주의사항 💧\n\n• 시술 후 가벼운 붉어짐, 부기, 멍, 가려움 또는 국소적인 융기가 나타날 수 있습니다. 피부 표면의 작은 융기는 보통 약 2~3일 안에 저절로 가라앉습니다.\n• 시술 4시간 후부터 부드럽게 세안하고 샤워하실 수 있습니다. 화장은 다음 날부터 평소처럼 하실 수 있습니다.\n• 시술 후 1주일 동안은 음주, 흡연, 사우나, 찜질방, 격한 운동을 피하세요. 🍷\n• 피부를 충분히 보습하고, 피부 회복을 돕고, 자외선 차단제를 꾸준히 바르세요. 당분간은 산성 스킨케어 제품, 레티놀, 각질 제거, 마사지, 괄사를 피하세요. ☀️\n• 붉어짐, 부기, 열감, 통증, 가려움 또는 그 밖의 눈에 띄는 불편감이 지속되거나 계속 심해지면 병원으로 연락해 주세요. 📞\n\n👁️ 눈가에 리쥬란 I 시술 시 추가 주의사항\n\n• 눈가는 다른 부위보다 부기, 멍, 국소적인 융기가 더 눈에 띌 수 있습니다. 이런 증상은 보통 시간이 지나면서 서서히 좋아집니다.\n• 눈을 비비거나 눈가를 누르거나 시술 부위를 마사지하지 마세요. 세안이나 화장을 지울 때도 부드럽게 해 주세요.\n\n⏳ 효과는 언제부터 보이나요?\n\n• 피부결, 매끄러움, 탄력의 개선은 보통 시술 후 약 2~4주부터 더 뚜렷해집니다.\n\n💉 보톡스(턱선) – 시술 후 주의사항 💉\n\n• 주사 부위에 가벼운 붉어짐, 부기, 압통 또는 멍이 생길 수 있습니다. 이런 증상은 보통 며칠에서 1~2주 안에 서서히 좋아집니다.\n• 시술 4시간 후부터 부드럽게 세안하고 샤워하실 수 있습니다. 화장은 다음 날부터 평소처럼 하실 수 있습니다.\n• 시술 후 2주 동안은 음주, 흡연, 온천, 사우나, 찜질방, 격한 운동, 가정용 미용기기 사용을 피하세요. 🍷\n• 시술 후 2주 동안은 시술 부위를 문지르거나 강하게 누르지 마세요. 마사지와 괄사도 피하세요.\n• 턱 보톡스 후에는 약 1개월 동안 오래 씹거나 질기고 딱딱한 음식을 먹는 것을 피하세요. 침샘 보톡스 후 입이 마르면 물을 충분히 마시세요. 💧\n• 붉어짐, 부기, 열감, 통증, 가려움 또는 그 밖의 눈에 띄는 불편감이 지속되거나 심해지면 병원으로 연락해 주세요. 📞\n\n⏳ 효과는 언제부터 보이나요?\n\n• 얼굴 윤곽의 변화는 보통 시술 후 약 3~4주부터 더 뚜렷해집니다.\n• 효과는 보통 약 3개월 유지됩니다.\n\n😊 주름 보톡스(눈가 / 눈 밑 / 이마 / 미간 / 코 / 턱 등) – 시술 후 주의사항 😊\n\n• 주사 부위에 가벼운 붉어짐, 부기, 압통 또는 멍이 생길 수 있습니다. 이런 증상은 보통 며칠에서 1~2주 안에 서서히 좋아집니다.\n• 시술 4시간 후부터 부드럽게 세안하고 샤워하실 수 있습니다. 화장은 다음 날부터 평소처럼 하실 수 있습니다.\n• 시술 후 2주 동안은 음주, 흡연, 사우나, 찜질방, 격한 운동, 가정용 미용기기 사용을 피하세요. 🍷\n• 시술 후 2주 동안은 시술 부위를 문지르거나 강하게 누르지 마세요. 얼굴 마사지와 괄사도 피하세요.\n• 드물게 눈썹 주변이 일시적으로 무겁게 느껴지거나, 눈썹이나 눈이 비대칭이 되거나, 눈꺼풀이나 눈썹이 처질 수 있습니다. 이런 증상이 심하거나 계속 심해지면 병원으로 연락해 주세요. 📞\n\n⏳ 효과는 언제부터 보이나요?\n• 효과는 보통 시술 후 약 1~2주 안에 더 뚜렷해지고 안정됩니다.\n• 효과는 보통 약 3개월 유지됩니다.\n\n💪 바디 보톡스(승모근 / 종아리 등) – 시술 후 주의사항 💪\n\n• 주사 부위에 가벼운 부기, 압통 또는 멍이 생길 수 있습니다. 이런 증상은 보통 며칠에서 1~2주 안에 서서히 좋아집니다.\n• 시술 4시간 후부터 해당 부위를 부드럽게 샤워하거나 씻으실 수 있습니다. 해당 부위를 문지르거나 강하게 누르지 마세요.\n• 시술 후 2주 동안은 음주, 흡연, 사우나, 찜질방, 격한 운동, 가정용 미용기기 사용을 피하세요. 🍷\n• 시술 후 2주 동안은 강한 마사지, 괄사, 시술 부위에 대한 충격이나 반복적인 자극을 피하세요.\n• 시술 직후 한동안 일부 환자분들은 시술 부위에 일시적인 힘 빠짐, 무거운 느낌 또는 뻐근함을 느낄 수 있습니다. 이는 몸이 적응하면서 보통 서서히 좋아집니다.\n• 붉어짐, 부기, 열감, 통증, 가려움 또는 그 밖의 눈에 띄는 이상 증상이 지속되거나 심해지면 병원으로 연락해 주세요. 📞\n\n📌 부위별 주의사항\n\n승모근 보톡스\n• 시술 후 약 1개월 동안은 무거운 물건을 자주 들거나 어깨와 목에 강도 높은 운동을 하는 것을 피하세요. 한쪽 어깨에 무거운 가방을 오래 메는 것도 피하세요.\n\n종아리 보톡스\n• 시술 후 약 1개월 동안은 하이힐 착용, 잦은 계단 오르기, 달리기 또는 강도 높은 하체 운동을 최소화하세요.\n\n⏳ 효과는 언제부터 보이나요?\n• 신체 윤곽의 변화는 보통 시술 후 약 3~4주부터 더 뚜렷해집니다.\n• 효과는 보통 약 3개월 유지됩니다."
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A25:Q25"
+              },
+              {
+                "id": "W-20261202-T014",
+                "recordIds": [
+                  "W-20261202-T014"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "포텐자 펌핑 + 쥬베룩 스킨 4cc / 리쥬란 2cc",
+                "category": "가격·시술 방식 문의",
+                "verdict": "fix",
+                "severity": "confirmed",
+                "reason": "수가표 17의 5) 통합이벤트 시트는 포텐자 펌핑+쥬베룩 스킨 4cc를 VAT 전 380,000원·VAT 후 최종 418,000원, 포텐자 펌핑+리쥬란 2cc를 VAT 전 410,000원·VAT 후 최종 451,000원으로 적는데, 담당자는 380,000원과 410,000원을 부가세 포함 가격이라고 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Jo · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "你好,1. 查詢療程組合\n• 項目：Potenza 黃金微針（全臉＋CP-25 泵浦探頭）＋ Juvelook 藍瓶或麗珠蘭黑盒（請分別報價 2cc 及 3cc）\n• 操作方式：請問 Juvelook 是使用 CP-25 探頭負壓導入，還是由院長局部手打？（可否部分導入、毛孔明顯處局部加強手打？）\n2. 最終總金額與退稅\n• 請問以上組合已包含全新一次性探頭費（Tip）、敷麻費及 10% 附加稅（VAT）後的最終總金額是多少？共包含多少發數（Shots）？\n• 現場結帳是否支援護照即時退稅（Tax Refund）？\n3. 個人膚況與特別要求（煩請轉達院長評估）\n• 敏感肌調校：本人為敏感性肌膚，希望施作時能調校適合敏感肌的能量，並預留充足時間敷麻膏（約 25–30 分鐘）。\n• 近期注射紀錄：本人曾於 10月30日 施打過 Botox、Voluma（大分子玻尿酸）及 HArmonyCa（美神針）。希望當日院長面診時能評估先前的注射位置，並將 Potenza 進針深度控制在淺層真皮（約 1.0–1.5mm），以避開深層填充物。",
+                    "ko": "안녕하세요, 1. 시술 조합 문의\n• 항목: 포텐자 골드 마이크로니들(얼굴 전체＋CP-25 펌핑 탐침)＋쥬베룩 블루병 또는 리쥬란 블랙박스(2cc와 3cc를 각각 견적 부탁드립니다)\n• 시술 방식: 쥬베룩은 CP-25 탐침의 음압으로 도입하나요, 아니면 원장님이 부분적으로 직접 주사(손주입)하나요? (일부만 도입하거나, 모공이 눈에 띄는 부위에 국소적으로 손주입을 추가할 수 있나요?)\n2. 최종 총금액과 세금 환급\n• 위 조합에 새 일회용 탐침(팁) 비용, 마취 크림 도포 비용, 10% 부가세(VAT)가 모두 포함된 최종 총금액은 얼마인가요? 총 몇 발(샷)이 포함되나요?\n• 현장 결제 시 여권으로 즉시 세금 환급(Tax Refund)이 가능한가요?\n3. 개인 피부 상태와 특별 요청(원장님께 전달해 평가해 주시기 바랍니다)\n• 민감성 피부 에너지 조절: 저는 민감성 피부라서 시술 시 민감성 피부에 맞는 에너지로 조절해 주시고, 마취 크림을 바를 시간을 충분히(약 25–30분) 확보해 주셨으면 합니다.\n• 최근 주사 이력: 저는 10월 30일에 보톡스, 볼루마(고분자 히알루론산), HArmonyCa(미신침)를 맞았습니다. 당일 원장님 진료 시 이전 주사 부위를 평가해 주시고, 깊은 층의 필러를 피할 수 있도록 포텐자 바늘 삽입 깊이를 얕은 진피층(약 1.0–1.5mm)으로 조절해 주셨으면 합니다."
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "My friend asked me to contact u directly using Chinese language 😊",
+                    "ko": "친구가 중국어로 직접 연락해 보라고 해서 연락드려요 😊"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello,可以的",
+                    "ko": "안녕하세요, 가능합니다"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "請稍等一下",
+                    "ko": "잠시만 기다려 주세요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello～您好！😊🌸 感謝您提供詳細嘅資料，以下係相關療程嘅回覆：\n\n 療程組合及操作方式\n• Potenza 黃金微針（全臉＋CP-25 泵浦探頭）＋ Juvelook 藍瓶 4cc：₩380,000（已包稅）\n• Potenza 黃金微針（全臉＋CP-25 泵浦探頭）＋麗珠蘭黑盒 2cc：₩410,000（已包稅）\n如果希望針對毛孔比較明顯嘅位置加強手打，可以喺諮詢期間提出相關要求後評估及安排。\n\n 療程費用及退稅\n以上價錢已包含10% VAT。關於一次性探頭費、敷麻費已包含\n另外，韓國政府已由2026年1月1日起取消外國旅客醫美療程嘅退稅優惠，因此目前未能提供 Tax Refund 服務。\n\n個人膚況及特別要求\n• 敏感肌及敷麻時間： 可以的！您可以喺諮詢期間提出敏感肌嘅情況及敷麻時間要求，院長會根據您嘅皮膚狀況調整適合嘅能量。\n• 近期注射紀錄及進針深度： 我哋會將您10月30日進行過 Botox、Voluma 及 HArmonyCa 嘅紀錄，以及希望將進針深度控制於1.0–1.5mm嘅要求轉達俾院長\n\n院長會先評估您之前嘅注射位置、皮膚厚度及填充物分佈，再確認合適嘅施打位置、能量及進針深度，以盡量減低對先前注射療程嘅影響～",
+                    "ko": "Hello～안녕하세요! 😊🌸 자세한 정보를 알려 주셔서 감사합니다. 문의하신 시술에 대한 답변은 아래와 같습니다:\n\n 시술 조합 및 시술 방식\n• 포텐자 골드 마이크로니들(얼굴 전체＋CP-25 펌핑 탐침)＋쥬베룩 블루병 4cc: ₩380,000(세금 포함)\n• 포텐자 골드 마이크로니들(얼굴 전체＋CP-25 펌핑 탐침)＋리쥬란 블랙박스 2cc: ₩410,000(세금 포함)\n모공이 비교적 눈에 띄는 부위에 손주입을 추가해 집중 개선하고 싶으시면, 상담 중에 해당 요청을 말씀해 주시면 평가한 뒤 진행을 준비해 드릴 수 있습니다.\n\n 시술 비용 및 세금 환급\n위 가격에는 10% VAT가 포함되어 있습니다. 일회용 탐침 비용과 마취 크림 도포 비용은 포함되어 있습니다\n또한 한국 정부가 2026년 1월 1일부터 외국인 관광객의 미용 시술에 대한 세금 환급 혜택을 폐지하여, 현재는 Tax Refund 서비스를 제공해 드리기 어렵습니다.\n\n개인 피부 상태 및 특별 요청\n• 민감성 피부 및 마취 크림 시간: 가능합니다! 상담 중에 민감성 피부 상태와 마취 크림 시간에 대한 요청을 말씀해 주시면, 원장님이 피부 상태에 맞는 에너지로 조절해 드립니다.\n• 최근 주사 이력 및 바늘 삽입 깊이: 10월 30일에 보톡스, 볼루마, HArmonyCa를 맞으신 이력과, 바늘 삽입 깊이를 1.0–1.5mm로 조절해 달라는 요청을 원장님께 전달해 드리겠습니다\n\n원장님이 먼저 이전 주사 부위, 피부 두께, 필러 분포를 평가한 뒤 적합한 시술 위치, 에너지, 바늘 삽입 깊이를 정하여 이전 주사 시술에 미치는 영향을 최대한 줄이겠습니다~"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A26:Q26"
+              },
+              {
+                "id": "W-20261202-T014-2",
+                "recordIds": [
+                  "W-20261202-T014-2"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "포텐자 펌핑 + 쥬베룩 스킨",
+                "category": "샷 수·시술 후 관리 문의",
+                "verdict": "normal",
+                "reason": "담당자가 안내한 약 500발은 수가표 17의 포텐자 펌핑·쥬베룩 스킨 4cc 행(펌핑팁 포함, 500샷 기준)과 같고, 이 행에는 시트팩·진정관리 구성이 없어 진정 마스크 미포함 안내도 맞다. 가이드 06도 쥬베룩 스킨을 펌핑팁으로 주입한다고 안내해 눈 밑·콧방울 부위 손주입은 진료 후 따로 안내한다는 답과 같은 방향이다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Jo · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "唔該晒咁詳細嘅回覆！🙏 價錢同安排好清晰，\n預約前想順便確認埋最後 3 個小問題：\n1. 請問呢個組合嘅 Potenza 大約包含幾多發數（Shots）？\n2. 如果當日院長評估後，將 4cc 入面嘅部分劑量改為眼下／鼻翼毛孔位置局部手打，請問係咪已經包喺 ₩380,000 裡面，定係需要另外收費？\n3. 療程結束後，套餐有冇包含基礎鎮定面膜或冷敷管理？（因為我係敏感肌，想確保術後有足夠鎮定）",
+                    "ko": "자세히 답변해 주셔서 정말 감사합니다! 🙏 가격과 일정이 아주 명확하네요,\n예약 전에 마지막으로 작은 질문 3가지만 더 확인하고 싶습니다:\n1. 이 조합의 포텐자는 대략 몇 발(샷)이 포함되나요?\n2. 당일 원장님 진료 후 4cc 중 일부 용량을 눈 밑/콧방울 모공 부위에 국소 손주입으로 바꾸게 되면, 그것도 ₩380,000에 이미 포함인가요, 아니면 별도 비용이 드나요?\n3. 시술이 끝난 뒤 이 패키지에 기본 진정 마스크팩이나 냉찜질 관리가 포함되어 있나요? (제가 민감성 피부라서 시술 후 충분히 진정되도록 하고 싶습니다)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "鼻翼毛孔位置係無法安排局部手打注射，而 Juvelook 一般亦唔會直接手打眼下位置！如果您想針對眼下或者鼻翼毛孔位置加強改善，建議當日面診評估，再確認適合嘅療程及操作方式。如需額外療程，相關費用亦會喺施術前向您確認",
+                    "ko": "콧방울 모공 부위에는 국소 손주입을 진행할 수 없으며, 쥬베룩도 일반적으로 눈 밑에 직접 손주입하지 않습니다! 눈 밑이나 콧방울 모공 부위를 집중적으로 개선하고 싶으시면, 당일 진료 시 평가를 받은 뒤 적합한 시술과 방법을 확인하시길 권해 드립니다. 추가 시술이 필요한 경우 관련 비용도 시술 전에 안내해 드립니다"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "呢個套餐並未包含基礎鎮靜面膜或冷敷管理，如有需要，可以另外加購相關護理項目",
+                    "ko": "이 패키지에는 기본 진정 마스크팩이나 냉찜질 관리가 포함되어 있지 않으며, 필요하시면 해당 관리 항목을 따로 추가 구매하실 수 있습니다"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "呢個 Potenza 全臉療程大約包含 500 發（Shots）",
+                    "ko": "이 포텐자 얼굴 전체 시술에는 약 500발(샷)이 포함됩니다"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "呢個套餐並未包含基礎鎮靜面膜或冷敷管理，如有需要，可以另外加購相關護理項目，費用為 ₩77,000／次",
+                    "ko": "이 패키지에는 기본 진정 마스크팩이나 냉찜질 관리가 포함되어 있지 않으며, 필요하시면 해당 관리 항목을 따로 추가 구매하실 수 있습니다. 비용은 회당 ₩77,000입니다"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A27:Q27"
+              },
+              {
+                "id": "W-20261202-T014-3",
+                "recordIds": [
+                  "W-20261202-T014-3"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "목주름 시술(소프웨이브·스킨 보톡스)",
+                "category": "시술 추천·가격 문의",
+                "verdict": "image",
+                "reason": "목주름 개선 문의에 담당자가 소프웨이브와 스킨 보톡스를 추천하고 이벤트 가격표 이미지로 가격을 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Jo · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "唔該晒！另外想順便幫自己問埋頸紋療程～😊\n我今年 40+ 歲，因為成日低頭有幾條明顯嘅橫向頸紋，加埋頸部皮膚有少少鬆弛。想問下如果當日想順便改善頸紋，診所會有邊種加購方案最划算？\n1. 用返臉部同一粒 Potenza 探頭加購發數打埋頸部（調校敏感肌淺層能量），大約幾錢？\n2. 順便加購 Juvelook 藍瓶（或者麗珠蘭黑盒） 針對橫向頸紋做局部注射，加購價係幾多？\n3. 其他happy hr 套餐\n麻煩幫我問下相關加購價錢，等我可以一齊安排預算，謝謝！",
+                    "ko": "감사합니다! 그리고 제 목주름 시술도 함께 문의드리고 싶어요~ 😊\n저는 올해 40+ 세인데, 평소 고개를 자주 숙여서 가로 목주름이 몇 줄 뚜렷하고 목 피부도 조금 처졌습니다. 당일에 목주름도 함께 개선하고 싶은데, 병원에서 어떤 추가 구매 옵션이 가장 합리적인지 여쭙습니다.\n1. 얼굴에 쓰는 것과 같은 포텐자 탐침으로 샷을 추가 구매해 목에도 시술(민감성 피부용 얕은 에너지로 조절)하면 대략 얼마인가요?\n2. 쥬베룩 블루병(또는 리쥬란 블랙박스)을 추가 구매해 가로 목주름에 국소 주사하면 추가 구매 가격은 얼마인가요?\n3. 그 밖의 해피아워 패키지\n관련 추가 구매 가격을 알아봐 주시면 예산을 한꺼번에 계획할 수 있을 것 같습니다, 감사합니다!"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "如果主要想改善橫向頸紋及頸部皮膚鬆弛，我哋就唔太建議加購 Potenza 黃金微針打頸部，反而會比較推薦以下兩款療程～😊\n\n• Sofwave ：刺激膠原蛋白增生，改善頸部皮膚鬆弛、橫向頸紋及提升緊緻度\n• Skin Botox 皮膚肉毒：透過淺層注射，幫助改善頸部細紋，令皮膚更加平滑\n\n如果想同時改善頸紋及鬆弛問題，亦可以考慮將兩款療程搭配進行\n\n至於 Juvelook 或麗珠蘭局部注射，就建議先由院長評估頸紋嘅深度及皮膚狀況，再決定是否適合\n\n以下係相關療程嘅優惠價目表，您可以先參考一下，再安排預算～🤍",
+                    "ko": "가로 목주름과 목 피부 처짐 개선이 주목적이라면, 목에 포텐자 골드 마이크로니들을 추가해서 시술하는 것은 크게 권해 드리지 않고, 오히려 아래 두 가지 시술을 더 추천드립니다~ 😊\n\n• 소프웨이브: 콜라겐 생성을 자극해 목 피부 처짐과 가로 목주름을 개선하고 탄력을 높여 줍니다\n• 스킨 보톡스(피부 보톡스): 얕은 층에 주사해 목의 잔주름을 개선하고 피부를 더 매끈하게 해 줍니다\n\n목주름과 처짐을 함께 개선하고 싶으시면 두 시술을 함께 받으시는 것도 고려해 보실 수 있습니다\n\n쥬베룩이나 리쥬란 국소 주사는 먼저 원장님이 목주름의 깊이와 피부 상태를 평가한 뒤 적합한지 결정하시길 권해 드립니다\n\n아래는 관련 시술의 이벤트 가격표이니 먼저 참고하신 뒤 예산을 계획해 보세요~ 🤍"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "[image] 첨부 미리보기 미지원",
+                    "lang": "ko",
+                    "image": true
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A28:Q28"
+              },
+              {
+                "id": "W-20261202-T014-4",
+                "recordIds": [
+                  "W-20261202-T014-4"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "스킨 보톡스(목)",
+                "category": "가격 문의",
+                "verdict": "image",
+                "reason": "스킨 보톡스 개수와 가격 문의에 담당자가 가격표 이미지로 답하고 목은 별도 부위로 계산된다고 설명했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Jo · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "我比較對skin botox 有興趣",
+                    "ko": "저는 스킨 보톡스에 더 관심이 있어요"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "大約要幾支同幾錢，謝謝你",
+                    "ko": "대략 몇 병이 필요하고 얼마인지 알려 주세요, 감사합니다"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "[image] 첨부 미리보기 미지원",
+                    "lang": "ko",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Skin Botox係按部位收費，頸部會以獨立部位計算～",
+                    "ko": "스킨 보톡스는 부위별로 비용이 책정되며, 목은 별도의 부위로 계산됩니다~"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A29:Q29"
+              },
+              {
+                "id": "W-20261202-T015",
+                "recordIds": [
+                  "W-20261202-T015"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "인모드 FX",
+                "category": "시술 후 주의사항 안내",
+                "verdict": "normal",
+                "reason": "직원이 보낸 InMode FX 시술 후 안내문은 가이드 09의 영어 안내문과 같다. 가이드의 InMode FX 항목처럼 주의사항 5개와 효과 시기(약 2~4주)가 모두 들어 있다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Emerald · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Thank you for visiting Beauty Blossom Clinic today! 😊\n\n📅 Visit Date: 2026/12/02\n👤 Name: Emerald Rae Watts\n\nBelow are the treatments you received today:\n\n1.InMode FX\t\t\t\t\t\n\nPlease follow the aftercare instructions for each treatment listed below.\n\nIf you experience any discomfort or have any questions, please feel free to contact us anytime. Thank you! 💗\t\t\t\t\n\n🔥 InMode FX – Aftercare Instructions 🔥\n\n• You may gently wash your face, shower, and apply makeup from the day of treatment.\n• Redness, swelling, warmth, or tenderness may occur after treatment. Purple marks or bruising may also occur due to the suction used during the procedure. These symptoms usually gradually fade over time.\n• For 1 week after treatment, avoid alcohol, smoking, saunas, steam rooms, and strenuous exercise. 🍷\n• Keep your skin well moisturized and apply sunscreen regularly. For the time being, avoid acidic skincare products, retinol, exfoliation, massage, and gua sha. ☀️\n• If you develop blisters, or if a burning sensation or significant pain persists, please contact the clinic immediately. 📞\n\n⏳ When Will I See the Results?\n\n• Improvements in facial contour and firmness develop gradually after InMode treatment.\n• Changes generally become more noticeable approximately 2–4 weeks after treatment.",
+                    "ko": "오늘 뷰티블라썸의원에 방문해 주셔서 감사합니다! 😊\n\n📅 방문일: 2026/12/02\n👤 이름: Emerald Rae Watts\n\n오늘 받으신 시술은 아래와 같습니다:\n\n1.인모드 FX\n\n아래에 안내된 시술별 주의사항에 따라 관리해 주세요.\n\n불편한 증상이 있거나 궁금한 점이 있으시면 언제든지 편하게 문의해 주세요. 감사합니다! 💗\n\n🔥 인모드 FX – 시술 후 주의사항 🔥\n\n• 시술 당일부터 가볍게 세안, 샤워 및 화장이 가능합니다.\n• 시술 후 붉어짐, 부기, 열감, 압통이 나타날 수 있으며, 흡입으로 인해 자줏빛 자국이나 멍이 생길 수 있습니다. 이러한 증상은 대부분 시간이 지나면서 점차 옅어집니다.\n• 시술 후 1주 동안은 음주, 흡연, 사우나, 찜질방 및 격한 운동을 피해 주세요. 🍷\n• 보습과 자외선 차단에 신경 써주시고, 당분간 산 성분 제품, 레티놀, 각질 제거, 마사지 및 괄사 사용은 피해 주세요. ☀️\n• 물집이 생기거나 화끈거림 또는 뚜렷한 통증이 지속되는 경우 즉시 병원으로 연락해 주세요. 📞\n\n⏳ 효과는 언제부터 나타나나요?\n\n• 인모드 시술 후 윤곽 및 탄력 개선 효과는 서서히 나타납니다.\n• 일반적으로 약 2~4주 후부터 변화를 비교적 뚜렷하게 느낄 수 있습니다."
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A30:Q30"
+              },
+              {
+                "id": "W-20261202-T016",
+                "recordIds": [
+                  "W-20261202-T016"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "코어톡스(이마·미간·눈가·립플립)",
+                "category": "시술 후 안내문",
+                "verdict": "normal",
+                "reason": "직원이 보낸 시술 후 안내문의 주름 보톡스 섹션이 가이드 09의 같은 섹션과 불릿 5개, 효과 시기 1~2주, 지속 기간 약 3개월까지 같다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Виктория · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hi!",
+                    "ko": "안녕하세요!"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Thank you for visiting Beauty Blossom Clinic today! 😊\n\n📅 Visit Date: 2026/12/2\n👤 Name: EFIMOVA VIKTORIIA\n\nBelow are the treatments you received today:\n\n1. Coretox) forehead, frownlines, around eyes, lip flip\n\nPlease follow the aftercare instructions for each treatment listed below.\n\n😊 Wrinkle Botox (Crow’s Feet / Under-Eyes / Forehead / Glabella / Nose / Chin, etc.) – Aftercare Instructions 😊\n\n• Mild redness, swelling, tenderness, or bruising may occur at the injection sites. These symptoms usually gradually improve within a few days to 1–2 weeks.\n• You may gently wash your face and shower 4 hours after the treatment. You may apply makeup as usual from the following day.\n• For 2 weeks after treatment, avoid alcohol, smoking, saunas, steam rooms, strenuous exercise, and at-home beauty devices. 🍷\n• For 2 weeks after treatment, avoid rubbing or applying strong pressure to the treated areas. Please also avoid facial massage and gua sha.\n• In rare cases, temporary heaviness around the eyebrows, asymmetry of the eyebrows or eyes, or drooping of the eyelids or eyebrows may occur. If these symptoms are severe or continue to worsen, please contact the clinic. 📞\n\n⏳ When Will I See the Results?\n• The effects generally become more noticeable and stabilize within approximately 1–2 weeks after treatment.\n• Results generally last for approximately 3 months.\n\nIf you experience any discomfort or have any questions, please feel free to contact us anytime. Thank you! 💗",
+                    "ko": "오늘 뷰티블라썸의원을 방문해 주셔서 감사합니다! 😊\n\n📅 방문일: 2026/12/2\n👤 이름: EFIMOVA VIKTORIIA\n\n오늘 받으신 시술은 아래와 같습니다:\n\n1. 코어톡스) 이마, 미간 주름, 눈가, 립플립\n\n아래에 적힌 각 시술의 시술 후 주의사항을 지켜 주세요.\n\n😊 주름 보톡스(눈가 주름 / 눈밑 / 이마 / 미간 / 코 / 턱 등) – 시술 후 주의사항 😊\n\n• 주사 부위에 가벼운 붉어짐, 붓기, 압통 또는 멍이 생길 수 있습니다. 이런 증상은 보통 며칠에서 1~2주 안에 서서히 좋아집니다.\n• 시술 4시간 후부터 가볍게 세안과 샤워를 할 수 있습니다. 다음 날부터는 평소처럼 화장하셔도 됩니다.\n• 시술 후 2주 동안은 음주, 흡연, 사우나, 찜질방(스팀룸), 격렬한 운동, 집에서 쓰는 미용 기기 사용을 피해 주세요. 🍷\n• 시술 후 2주 동안은 시술 부위를 문지르거나 세게 누르지 마세요. 얼굴 마사지와 괄사도 피해 주세요.\n• 드물게 일시적으로 눈썹 주위가 무거운 느낌, 눈썹이나 눈의 비대칭, 눈꺼풀 또는 눈썹 처짐이 나타날 수 있습니다. 이런 증상이 심하거나 계속 악화되면 병원으로 연락해 주세요. 📞\n\n⏳ 효과는 언제부터 나타나나요?\n• 효과는 보통 시술 후 약 1~2주 안에 더 뚜렷해지고 안정됩니다.\n• 효과는 보통 약 3개월 정도 지속됩니다.\n\n불편한 점이나 궁금한 점이 있으시면 언제든지 편하게 연락해 주세요. 감사합니다! 💗"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A31:Q31"
+              },
+              {
+                "id": "W-20261202-T017",
+                "recordIds": [
+                  "W-20261202-T017"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Tin · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Yes",
+                    "ko": "네"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A32:Q32"
+              },
+              {
+                "id": "W-20261202-T018",
+                "recordIds": [
+                  "W-20261202-T018"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A33:Q33"
+              },
+              {
+                "id": "W-20261202-T019",
+                "recordIds": [
+                  "W-20261202-T019"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A34:Q34"
+              },
+              {
+                "id": "W-20261202-T020",
+                "recordIds": [
+                  "W-20261202-T020"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A35:Q35"
+              },
+              {
+                "id": "W-20261202-T021",
+                "recordIds": [
+                  "W-20261202-T021"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A36:Q36"
+              },
+              {
+                "id": "W-20261202-T022",
+                "recordIds": [
+                  "W-20261202-T022"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A37:Q37"
+              },
+              {
+                "id": "W-20261202-T023",
+                "recordIds": [
+                  "W-20261202-T023"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A38:Q38"
+              },
+              {
+                "id": "W-20261202-T024",
+                "recordIds": [
+                  "W-20261202-T024"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A39:Q39"
+              },
+              {
+                "id": "W-20261202-T025",
+                "recordIds": [
+                  "W-20261202-T025"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A40:Q40"
+              },
+              {
+                "id": "W-20261202-T026",
+                "recordIds": [
+                  "W-20261202-T026"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A41:Q41"
+              },
+              {
+                "id": "W-20261202-T027",
+                "recordIds": [
+                  "W-20261202-T027"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A42:Q42"
+              },
+              {
+                "id": "W-20261202-T028",
+                "recordIds": [
+                  "W-20261202-T028"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "프로모션 가격표 안내",
+                "verdict": "normal-ops",
+                "reason": "연락처를 남긴 고객에게 직원이 공식 영문 홈페이지 이벤트 게시판(en.beautyblossom.kr/22)의 전체 프로모션 가격표 링크를 보내고, 원하는 시술이나 피부 고민을 알려 주면 맞는 시술을 안내하겠다고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: 확인되지 않음 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello! 🌸 This is Beauty Blossom Clinic. Thank you for your interest in our clinic and for leaving your contact details with us!\n\nHere is the link to our full promotional price list for your reference:\n\nBeauty Blossom Full Promotional Price List:\nhttps://en.beautyblossom.kr/22\n\nIf you have difficulty finding a specific treatment, please feel free to let us know which treatments you're interested in or what your main skin concerns are.\nWe'll be happy to assist you and recommend suitable treatment options based on your needs. \n\nWe look forward to hearing from you!",
+                    "ko": "안녕하세요! 🌸 뷰티블라썸의원입니다. 저희 병원에 관심을 가져 주시고 연락처를 남겨 주셔서 감사합니다!\n\n참고하실 수 있도록 전체 프로모션 가격표 링크를 보내드립니다:\n\n뷰티블라썸 전체 프로모션 가격표:\nhttps://en.beautyblossom.kr/22\n\n특정 시술을 찾기 어려우시면 관심 있는 시술이나 주요 피부 고민을 편하게 알려 주세요.\n고객님의 필요에 맞는 시술을 기꺼이 안내하고 추천해 드리겠습니다. \n\n연락 기다리겠습니다!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A43:Q43"
+              },
+              {
+                "id": "W-20261202-T029",
+                "recordIds": [
+                  "W-20261202-T029"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "브이레이저",
+                "category": "가격·예약 가능 여부 문의",
+                "verdict": "fix",
+                "severity": "suspected",
+                "reason": "수가표 17은 브이레이저 1모드 1회를 VAT 후 140,250원(VAT 전 127,500원)으로 기재하고 수가표 10도 같은 금액인데, 담당자는 얼굴 전체 1모드 1회 가격을 154,000원이라고 안내했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Hanna Knorr 🥂 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hey, do you have any appointments on Friday? Also do you do v-beam and how much does it cost for full face?",
+                    "ko": "안녕하세요, 금요일에 예약 가능한 시간이 있나요? 그리고 V빔 시술도 하시나요? 얼굴 전체는 비용이 얼마인가요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "1. Hanna Kiara Knorr \n2. ⁠[생년월일 가림]\n3. ⁠Germany, English \n4. ⁠04.12 afternoon\n5. ⁠v beam \n6. ⁠research  \n7.",
+                    "ko": "1. 한나 키아라 크노어\n2. [생년월일 가림]\n3. 독일, 영어\n4. 04.12 오후\n5. V빔\n6. 리서치\n7."
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello!  May I know what time you would prefer this Friday? We offer V-Laser, which can help improve facial redness and visible blood vessels.\nThe price for a full-face V-Laser treatment (one mode) is ₩154,000 per session.",
+                    "ko": "안녕하세요! 이번 주 금요일 몇 시를 원하시는지 알려 주시겠어요? 저희는 안면 홍조와 눈에 띄는 혈관 개선에 도움이 되는 V-레이저를 시술합니다.\n얼굴 전체 V-레이저 시술(1모드)의 가격은 1회당 ₩154,000입니다."
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A44:Q44"
+              },
+              {
+                "id": "W-20261202-T029-2",
+                "recordIds": [
+                  "W-20261202-T029-2"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "EVE-V Muse 피부 분석",
+                "category": "피부 분석 가격·필요 여부 문의",
+                "verdict": "normal",
+                "reason": "직원이 안내한 EVE-V Muse 피부 분석 정가 55,000원과 시술 합계 30만 원·50만 원·100만 원 이상 구간별 금액(27,500원·11,000원·무료)이 가이드 08 예약 확정 문자와 같다. 피부 분석이 선택 사항이며 상담에서 고민에 맞춰 시술을 안내한다는 설명도 가이드 08 접수 양식의 선택 문항과 맞는다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Hanna Knorr 🥂 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "If it’s possible in the afternoon, around 5pm maybe? Also do you do skin analysis before? :)",
+                    "ko": "오후에 가능하다면 5시쯤이 좋을 것 같아요. 그리고 시술 전에 피부 분석도 하시나요? :)"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "I am not sure yet, is it needed for the consultation or will the doctor also recommend me tretenent based on my concerns?",
+                    "ko": "아직 잘 모르겠어요. 상담에 꼭 필요한가요, 아니면 의사 선생님이 제 고민에 맞춰 시술도 추천해 주시나요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Okey !",
+                    "ko": "알겠어요!"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Yes, around 5 pm works for us! 😊 We can also do an EVE-V Muse skin analysis before your treatment.\n\nThe standard price for the analysis is KRW 55,000. The fee depends on your treatment total that day:\n- KRW 300,000 or more — KRW 27,500\n- KRW 500,000 or more — KRW 11,000\n- KRW 1,000,000 or more — complimentary\nWould you like us to include the skin analysis in your 5pm appointment? 🌸",
+                    "ko": "네, 오후 5시쯤 가능합니다! 😊 시술 전에 EVE-V Muse 피부 분석도 해 드릴 수 있습니다.\n\n피부 분석의 정가는 55,000원입니다. 요금은 당일 시술 합계에 따라 달라집니다:\n- 300,000원 이상 — 27,500원\n- 500,000원 이상 — 11,000원\n- 1,000,000원 이상 — 무료\n오후 5시 예약에 피부 분석을 포함해 드릴까요? 🌸"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "The skin analysis is optional. During your consultation, our consultant can discuss your skin concerns with you and recommend treatments based on your goals. If you’re unsure about the skin analysis, you can decide when you come in. 😊",
+                    "ko": "피부 분석은 선택 사항입니다. 상담 중에 상담 담당자가 고객님의 피부 고민을 함께 이야기하고 목표에 맞는 시술을 추천해 드릴 수 있습니다. 피부 분석이 고민되시면 내원하셔서 결정하셔도 됩니다. 😊"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A45:Q45"
+              },
+              {
+                "id": "W-20261202-T029-3",
+                "recordIds": [
+                  "W-20261202-T029-3"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "예약 확정",
+                "verdict": "normal-ops",
+                "reason": "예약 확정 양식의 12월 4일 17:00이 대화에서 합의한 시간과 같고, 가이드 08 예약 확정 문자와 같은 네이버 지도 링크와 상담료 10,000원 문구가 들어 있다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Hanna Knorr 🥂 · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Yes that works !",
+                    "ko": "네, 괜찮아요!"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "We’ll book your appointment for December 4th at 5:00 PM 😊\n\nWould that time work well for you?",
+                    "ko": "12월 4일 오후 5시로 예약해 드리겠습니다. 😊\n\n그 시간 괜찮으신가요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Your reservation has been scheduled for the following date and time:\n\n📅 Day : 4th / Dec / 2026\n⏰ Time : 17:00\n\n📍Location : 66 Yanghwa-ro, Mapo, Seoul, 6F  \n\nLink for location \n* Naver Map : https://naver.me/5ap1E0ph\n* Google : https://maps.app.goo.gl/WPtmsPPFVFxyXG2J8\n\n💳 Please bring your Alien Registration Card or Passport with you.\n💗 If you only have a consultation on the day of your appointment and do not proceed with any treatment, a consultation fee of ₩10,000 will apply.💗\n\nWe look forward to meeting you soon.🥰\n\nThank you 🙂\n\nBeauty Blossom Global Clinic Team🌸",
+                    "ko": "다음 날짜와 시간으로 예약이 잡혔습니다:\n\n📅 날짜 : 2026년 12월 4일\n⏰ 시간 : 17:00\n\n📍위치 : 서울 마포구 양화로 66, 6층  \n\n위치 링크 \n* 네이버 지도 : https://naver.me/5ap1E0ph\n* 구글 : https://maps.app.goo.gl/WPtmsPPFVFxyXG2J8\n\n💳 외국인등록증 또는 여권을 지참해 주세요.\n💗 예약 당일 상담만 받으시고 시술을 진행하지 않으시면 상담료 ₩10,000이 부과됩니다.💗\n\n곧 뵙기를 기다리겠습니다.🥰\n\n감사합니다 🙂\n\n뷰티블라썸 글로벌 클리닉 팀🌸"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A46:Q46"
+              },
+              {
+                "id": "W-20261202-T030",
+                "recordIds": [
+                  "W-20261202-T030"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "인사·접수 안내",
+                "verdict": "normal-ops",
+                "reason": "고객의 인사에 직원이 무엇을 도와드릴지 물었다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Diana Lojardo Llanes · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello",
+                    "ko": "안녕하세요"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello how can I help you?",
+                    "ko": "안녕하세요, 무엇을 도와드릴까요?"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A47:Q47"
+              },
+              {
+                "id": "W-20261202-T031",
+                "recordIds": [
+                  "W-20261202-T031"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "울쎄라·XERF·원데이 시그니처 레이저·제오민·Re2O",
+                "category": "시술 후 주의사항",
+                "verdict": "fix",
+                "severity": "confirmed",
+                "reason": "가이드 09의 주름 보톡스 안내문은 시술 후 2주 동안 시술 부위를 문지르거나 누르지 말고 음주·흡연·사우나·격한 운동도 피하라고 하는데, 직원의 제오민 안내는 24시간 안에만 문지르기·누르기를 피하라고 했고 음주·흡연·사우나·운동 제한이 없다. Re2O 항목에는 가이드의 1주일 재생 테이프 부착 안내가 빠졌고, 울쎄라·세르프 항목은 가이드의 1주일 음주·흡연 금지 대신 과도한 음주만 피하라고 했다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Fan Ching Han · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "note": "직접 작성한 질문 없음 (병원이 먼저 보낸 안내)"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Fan Ching Han 您好！🌸\n\n感謝您今日嚟到 Beauty Blossom Clinic！😊💗\n\n📅 到診日期：2026/12/02\n👤 顧客姓名：Fan Ching Han\n\n以下係您今日接受嘅療程及相關術後護理指引：\n\n✨ 今日療程 ✨\n1. XERF 600發 + Ultherapy 超聲刀300發（個人化設計療程）\n2. One-Day Signature 四模式激光 + Cryo 冰敷鎮靜護理\n3. Xeomin 德國肉毒（額頭、眉心、眉峰及鼻樑）\n4. Re2O – 1 Vial\n\n📌 術後注意事項\n\n🔥 1. XERF + Ultherapy 緊膚提升療程\n\n• 療程後可能會出現輕微泛紅、溫熱感、腫脹、繃緊、觸痛或深層痠痛，通常會喺幾日內逐漸改善。\n• 部分位置可能會出現輕微麻痺、刺痛或按壓時比較敏感，呢啲感覺有機會持續幾日至幾星期，通常會逐漸減退。\n• 建議使用溫和、補水及保濕嘅護膚產品，保持皮膚充足水分。💧\n• 5–7日內避免使用 Retinol（維他命A醇）、高濃度維他命C、AHA/BHA、磨砂及去角質產品。\n• 每日做好防曬（SPF 30+），避免長時間直接曝曬。☀️\n• 1星期內避免桑拿、蒸氣浴、熱水浴及劇烈運動。\n• 暫時避免大力按摩、刮痧、用力按壓療程位置，或使用其他高熱能量美容儀器。\n• 避免過量飲酒，以免加重暫時性泛紅或腫脹。\n\n✨ 2. One-Day Signature 四模式激光 + Cryo\n\n• 療程後可能會出現輕微泛紅、溫熱感、乾燥、繃緊或皮膚敏感，通常會喺幾日內逐漸改善。\n• 部分色斑位置可能會暫時變深，甚至形成細小結痂。\n• 如果出現結痂，一般會喺約5–10日內逐漸自然脫落，部分位置可能需要更長時間。\n• 請勿自行摳走結痂、磨擦或去角質，以免增加反黑或留疤風險。\n• 建議使用溫和、補水及修復類護膚產品，避免過度清潔皮膚。\n• 5–7日內避免使用 Retinol、高濃度維他命C、AHA/BHA、美白酸類及去角質產品。如皮膚仍然敏感或未完全癒合，應繼續避免使用。\n• 每日做好防曬（建議 SPF 50+），避免長時間直接曝曬。\n• 1星期內避免桑拿、蒸氣浴、熱水浴、劇烈運動及過量飲酒。\n• Cryo 冰敷鎮靜護理主要幫助舒緩激光療程後嘅皮膚，減輕暫時性泛紅及不適感，一般唔需要額外恢復期。\n\n💉 3. Xeomin 德國肉毒桿菌（額頭、眉心、眉峰及鼻樑）\n\n• 注射後可能會出現輕微泛紅、腫脹、觸痛、瘀青或細小針孔，通常會喺幾日內逐漸改善。\n• 注射後首4小時建議保持頭部直立，避免長時間平躺。\n• 24小時內避免大力揉搓、按摩或按壓注射位置。\n• 暫時避免面部按摩、刮痧或使用家用美容儀器。\n• 由於今次有注射額頭及眉峰位置，初期可能會感覺額頭繃緊，或者眉毛活動幅度有所改變。\n• 肉毒桿菌效果需要時間逐漸穩定，建議約2星期後再評估整體效果。\n• 如果出現明顯眉毛或眼瞼下垂、持續表情不對稱等情況，請聯絡我哋安排醫生評估。\n\n💧 4. Re2O 麗透氧皮膚修復療程 – 1 Vial\n\n• 療程後可能會出現輕微泛紅、腫脹、觸痛、瘀青、細小針孔或暫時性細小凸起。\n• 細小凸起及腫脹通常會喺幾日內逐漸消退，瘀青則可能需要約1–2星期先完全消退。\n• 24–48小時內盡量避免化妝，尤其係仍然有細小針口嘅位置。\n• 請保持雙手清潔，避免不必要地觸摸注射位置。\n• 請勿自行按摩、擠壓或揉搓細小凸起。\n• 建議按照醫護人員指示進行溫和清潔，並使用補水、保濕及修復類護膚產品。\n• 5–7日內避免使用 Retinol、高濃度維他命C、AHA/BHA、磨砂及去角質產品。\n• 1星期內避免桑拿、蒸氣浴、熱水浴、劇烈運動及過量飲酒。\n• 每日做好防曬，避免長時間直接曝曬。\n\n⏳ 幾時會見到效果？\n\n🔥 XERF + Ultherapy\n• 部分人療程後可能會感受到初步提升及緊緻效果，但呢個並唔係最終效果。\n• XERF 透過射頻能量刺激膠原蛋白重塑，幫助改善皮膚緊緻度及彈性；Ultherapy 則透過聚焦超聲波能量作用於深層組織，幫助改善皮膚鬆弛及面部輪廓。\n• 部分人可能會喺4–8星期開始感受到改善，較明顯嘅提升及緊緻效果通常會喺2–3個月逐漸呈現。\n\n✨ One-Day Signature 四模式激光\n\n• 部分色斑可能會先暫時變深，之後隨住皮膚恢復而逐漸淡化。\n• 膚色均勻度、色素沉澱及整體膚質嘅改善通常會喺2–4星期或之後逐漸呈現。\n• 部分色素問題可能需要多次療程，實際效果因色斑種類及深度而異。\n\n💉 Xeomin 德國肉毒桿菌\n\n• 效果通常會喺3–7日開始逐漸呈現，約2星期後可以評估較完整效果。\n• 有助改善額頭紋、眉心紋及相關肌肉活動造成嘅動態紋。\n• 效果一般可維持約3–4個月，實際時間因個人體質及肌肉活動而異。\n\n💧 Re2O \n\n• 主要針對皮膚修復、彈性及整體膚質改善。\n• 部分人可能會喺2–4星期後逐漸感受到皮膚質感有所改善。\n• 皮膚重塑及修復需要時間，實際效果會因個人皮膚狀態及療程次數而有所不同。\n\n💗 特別提醒\n\n由於您今日同時接受咗射頻、超聲刀、激光及注射療程，皮膚初期可能會比平時更加敏感，亦可能出現較明顯嘅泛紅、乾燥、腫脹、繃緊、深層痠痛或暫時性細小凸起。\n建議首星期以溫和清潔、補水、保濕、修復及防曬為主，暫時避免刺激性護膚產品、高溫環境及大力按摩面部。\n\n⚠️ 如果出現以下情況，請盡快聯絡我哋並接受醫療評估：\n\n• 持續加劇嘅紅腫或疼痛\n• 水泡、異常分泌物或發燒\n• 持續加重嘅麻痺感或面部肌肉無力\n• 明顯眉毛或眼瞼下垂\n• 注射位置出現持續變大嘅硬塊\n\n如果出現突然視力異常、皮膚異常變白或呈紫灰色、劇烈疼痛、呼吸或吞嚥困難，請立即尋求緊急醫療協助。\n如有任何不適或疑問，歡迎隨時聯絡我哋。謝謝您！💗",
+                    "ko": "Fan Ching Han님 안녕하세요!🌸\n\n오늘 Beauty Blossom Clinic에 와 주셔서 감사합니다!😊💗\n\n📅 내원일: 2026/12/02\n👤 고객명: Fan Ching Han\n\n다음은 오늘 받으신 시술과 관련 시술 후 관리 안내입니다:\n\n✨ 오늘 시술 ✨\n1. XERF 600샷 + Ultherapy(울쎄라) 초음파 리프팅 300샷 (맞춤 설계 시술)\n2. One-Day Signature 4모드 레이저 + Cryo 냉각 진정관리\n3. Xeomin 독일산 보톡스 (이마, 미간, 눈썹 산 및 콧대)\n4. Re2O – 1바이알\n\n📌 시술 후 주의사항\n\n🔥 1. XERF + Ultherapy 탄력 리프팅 시술\n\n• 시술 후 가벼운 붉어짐, 열감, 부기, 당기는 느낌, 압통 또는 깊은 곳의 뻐근한 통증이 나타날 수 있으며, 보통 며칠 안에 점차 나아집니다.\n• 일부 부위에는 가벼운 저림, 따끔거림이 나타나거나 누를 때 더 민감할 수 있으며, 이런 느낌이 며칠에서 몇 주 동안 이어질 수 있고 보통 점차 줄어듭니다.\n• 순하고 수분 공급·보습이 되는 스킨케어 제품을 사용해 피부에 수분을 충분히 유지하시길 권합니다.💧\n• 5–7일 동안은 레티놀(비타민 A 알코올), 고농도 비타민 C, AHA/BHA, 스크럽 및 각질 제거 제품 사용을 피하세요.\n• 매일 자외선 차단(SPF 30 이상)을 잘 하고 장시간 직사광선 노출을 피하세요.☀️\n• 1주일 동안은 사우나, 증기욕, 뜨거운 물 목욕 및 격한 운동을 피하세요.\n• 당분간 강한 마사지, 괄사, 시술 부위를 세게 누르는 것, 또는 다른 고열 에너지 미용기기 사용을 피하세요.\n• 일시적인 붉어짐이나 부기가 심해지지 않도록 과도한 음주를 피하세요.\n\n✨ 2. One-Day Signature 4모드 레이저 + Cryo\n\n• 시술 후 가벼운 붉어짐, 열감, 건조함, 당기는 느낌 또는 피부 민감함이 나타날 수 있으며, 보통 며칠 안에 점차 나아집니다.\n• 일부 색소(잡티) 부위가 일시적으로 더 진해지거나 작은 딱지가 생길 수도 있습니다.\n• 딱지가 생기면 보통 약 5–10일 안에 서서히 저절로 떨어지며, 일부 부위는 더 오래 걸릴 수 있습니다.\n• 딱지를 직접 뜯거나 문지르거나 각질 제거를 하지 마세요. 색이 다시 검어지거나 흉터가 남을 위험이 커질 수 있습니다.\n• 순하고 수분 공급·회복 계열의 스킨케어 제품을 사용하고 피부를 과도하게 세정하지 마세요.\n• 5–7일 동안은 레티놀, 고농도 비타민 C, AHA/BHA, 미백 산 성분 및 각질 제거 제품 사용을 피하세요. 피부가 아직 민감하거나 완전히 아물지 않았다면 계속 피해야 합니다.\n• 매일 자외선 차단(SPF 50 이상 권장)을 잘 하고 장시간 직사광선 노출을 피하세요.\n• 1주일 동안은 사우나, 증기욕, 뜨거운 물 목욕, 격한 운동 및 과도한 음주를 피하세요.\n• Cryo 냉각 진정관리는 레이저 시술 후 피부를 진정시키고 일시적인 붉어짐과 불편감을 줄여 주며, 보통 별도의 회복 기간이 필요하지 않습니다.\n\n💉 3. Xeomin 독일산 보툴리눔 톡신 (이마, 미간, 눈썹 산 및 콧대)\n\n• 주사 후 가벼운 붉어짐, 부기, 압통, 멍 또는 작은 주사 자국이 나타날 수 있으며, 보통 며칠 안에 점차 나아집니다.\n• 주사 후 처음 4시간은 머리를 세운 자세를 유지하고 오래 누워 있지 않도록 권합니다.\n• 24시간 안에는 주사 부위를 세게 문지르거나 마사지하거나 누르지 마세요.\n• 당분간 얼굴 마사지, 괄사 또는 가정용 미용기기 사용을 피하세요.\n• 이번에 이마와 눈썹 산 부위에 주사했기 때문에 초기에는 이마가 당기는 느낌이 들거나 눈썹의 움직임 범위가 달라질 수 있습니다.\n• 보툴리눔 톡신 효과는 시간이 지나면서 서서히 안정되며, 약 2주 뒤에 전체 효과를 다시 평가하시길 권합니다.\n• 눈썹이나 눈꺼풀이 뚜렷하게 처지거나 표정 비대칭이 계속되면 저희에게 연락해 주세요. 의사의 평가를 마련해 드리겠습니다.\n\n💧 4. Re2O 리투오(麗透氧) 피부 회복 시술 – 1 Vial\n\n• 시술 후 가벼운 붉어짐, 부기, 압통, 멍, 작은 주사 자국 또는 일시적인 작은 융기가 나타날 수 있습니다.\n• 작은 융기와 부기는 보통 며칠 안에 점차 가라앉고, 멍은 완전히 사라지는 데 약 1–2주가 걸릴 수 있습니다.\n• 24–48시간 동안은 특히 작은 주사 구멍이 남아 있는 부위에 화장을 가급적 피하세요.\n• 손을 깨끗이 하고 주사 부위를 불필요하게 만지지 마세요.\n• 작은 융기를 직접 마사지하거나 짜거나 문지르지 마세요.\n• 의료진의 안내에 따라 순하게 세안하고 수분 공급·보습·회복 계열의 스킨케어 제품을 사용하시길 권합니다.\n• 5–7일 동안은 레티놀, 고농도 비타민 C, AHA/BHA, 스크럽 및 각질 제거 제품 사용을 피하세요.\n• 1주일 동안은 사우나, 증기욕, 뜨거운 물 목욕, 격한 운동 및 과도한 음주를 피하세요.\n• 매일 자외선 차단을 잘 하고 장시간 직사광선 노출을 피하세요.\n\n⏳ 효과는 언제 나타나나요?\n\n🔥 XERF + Ultherapy\n• 일부는 시술 직후 초기 리프팅과 탄탄해지는 효과를 느낄 수 있지만 이것이 최종 효과는 아닙니다.\n• XERF는 고주파 에너지로 콜라겐 재형성을 자극해 피부 탄력과 탄성을 개선하도록 돕고, Ultherapy는 집속 초음파 에너지를 깊은 조직에 작용시켜 피부 처짐과 얼굴 윤곽 개선을 돕습니다.\n• 일부는 4–8주부터 개선을 느끼기 시작하며, 더 뚜렷한 리프팅과 탄력 효과는 보통 2–3개월에 걸쳐 점차 나타납니다.\n\n✨ One-Day Signature 4모드 레이저\n\n• 일부 색소(잡티)는 먼저 일시적으로 더 진해졌다가 피부가 회복되면서 점차 옅어질 수 있습니다.\n• 피부 톤의 균일함, 색소 침착 및 전반적인 피부결의 개선은 보통 2–4주 또는 그 이후에 점차 나타납니다.\n• 일부 색소 문제는 여러 번의 시술이 필요할 수 있으며, 실제 효과는 색소의 종류와 깊이에 따라 다릅니다.\n\n💉 Xeomin 독일산 보툴리눔 톡신\n\n• 효과는 보통 3–7일부터 서서히 나타나기 시작하며, 약 2주 뒤에 더 온전한 효과를 평가할 수 있습니다.\n• 이마 주름, 미간 주름 및 관련 근육 움직임으로 생기는 표정 주름을 개선하는 데 도움이 됩니다.\n• 효과는 보통 약 3–4개월 유지되며, 실제 기간은 개인 체질과 근육 움직임에 따라 다릅니다.\n\n💧 Re2O\n\n• 주로 피부 회복, 탄력 및 전반적인 피부결 개선을 목표로 합니다.\n• 일부는 2–4주 뒤부터 피부 질감이 개선되는 것을 점차 느낄 수 있습니다.\n• 피부 재형성과 회복에는 시간이 필요하며, 실제 효과는 개인의 피부 상태와 시술 횟수에 따라 다릅니다.\n\n💗 특별 안내\n\n오늘 고주파, 초음파 리프팅, 레이저, 주사 시술을 함께 받으셨기 때문에 초기에는 피부가 평소보다 더 민감할 수 있고, 붉어짐, 건조함, 부기, 당기는 느낌, 깊은 곳의 뻐근한 통증 또는 일시적인 작은 융기가 더 뚜렷하게 나타날 수도 있습니다.\n첫 1주일은 순한 세안, 수분 공급, 보습, 회복 관리와 자외선 차단을 중심으로 하시고, 당분간 자극적인 스킨케어 제품, 고온 환경 및 얼굴을 세게 마사지하는 것을 피하세요.\n\n⚠️ 다음과 같은 경우에는 가능한 한 빨리 저희에게 연락해 의료진의 평가를 받으세요:\n\n• 계속 심해지는 붉은 부기 또는 통증\n• 물집, 비정상적인 분비물 또는 발열\n• 계속 심해지는 저림 또는 얼굴 근육 힘 빠짐\n• 눈썹 또는 눈꺼풀의 뚜렷한 처짐\n• 주사 부위에 계속 커지는 단단한 덩어리가 생김\n\n갑작스러운 시력 이상, 피부가 비정상적으로 하얗게 변하거나 보라회색을 띠는 경우, 극심한 통증, 호흡 또는 삼킴 곤란이 생기면 즉시 응급 의료 도움을 받으세요.\n불편하시거나 궁금한 점이 있으면 언제든지 저희에게 연락해 주세요. 감사합니다!💗"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A48:Q48"
+              },
+              {
+                "id": "W-20261202-T032",
+                "recordIds": [
+                  "W-20261202-T032"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "글로우 페이셜",
+                "category": "예약 문의",
+                "verdict": "normal-ops",
+                "reason": "예약 확정 양식의 12월 3일 10:00이 대화에서 합의한 시간과 같고, 가이드 08 예약 확정 문자와 같은 네이버 지도 링크와 상담료 10,000원 문구가 들어 있다. 동반 1인 예약 요청에는 이름과 생년월일을 받아 예약으로 이어졌다.",
+                "questionDate": "2026-12-02",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Rob · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hi, I want to get a facial, if possible for tomorrow",
+                    "ko": "안녕하세요, 페이셜을 받고 싶은데 가능하면 내일 받을 수 있을까요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Robert James Perez\n[생년월일 가림]\nAmerican. English \n12/03/2026 morning \nFacial with glow \nGoogle",
+                    "ko": "Robert James Perez\n[생년월일 가림]\n미국인. 영어\n12/03/2026 오전\n글로우 페이셜\n구글"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Yess",
+                    "ko": "네!"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Do you have space for one more person",
+                    "ko": "한 명 더 같이 받을 자리가 있나요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hilario Noveno \n[생년월일 가림]",
+                    "ko": "힐라리오 노베노\n[생년월일 가림]"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hi 😊 Would 10:00 AM work well for you?",
+                    "ko": "안녕하세요 😊 오전 10시 괜찮으세요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "yes may I have the name and date of birth to book an appointment please",
+                    "ko": "네, 예약을 위해 성함과 생년월일을 알려 주시겠어요?"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Your reservation has been scheduled for the following date and time:\n\n📅 Day : 3rd / Dec / 2026\n⏰ Time : 10:00\n\n📍Location : 66 Yanghwa-ro, Mapo, Seoul, 6F  \n\nLink for location \n* Naver Map : https://naver.me/5ap1E0ph\n* Google : https://maps.app.goo.gl/WPtmsPPFVFxyXG2J8\n\n💳 Please bring your Alien Registration Card or Passport with you.\n💗 If you only have a consultation on the day of your appointment and do not proceed with any treatment, a consultation fee of ₩10,000 will apply.💗\n\nWe look forward to meeting you soon.🥰\n\nThank you 🙂\n\nBeauty Blossom Global Clinic Team🌸",
+                    "ko": "다음 날짜와 시간으로 예약이 잡혔습니다:\n\n📅 날짜 : 2026년 12월 3일\n⏰ 시간 : 10:00\n\n📍위치 : 서울 마포구 양화로 66, 6층  \n\n위치 링크 \n* 네이버 지도 : https://naver.me/5ap1E0ph\n* 구글 : https://maps.app.goo.gl/WPtmsPPFVFxyXG2J8\n\n💳 외국인등록증 또는 여권을 지참해 주세요.\n💗 예약 당일 상담만 받으시고 시술을 진행하지 않으시면 상담료 ₩10,000이 부과됩니다.💗\n\n곧 뵙기를 기다리겠습니다.🥰\n\n감사합니다 🙂\n\n뷰티블라썸 글로벌 클리닉 팀🌸"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A49:Q49"
+              }
+            ],
+            "merged": [
+              {
+                "recordId": "W-20261202-T001",
+                "intoDate": "2026-12-01",
+                "intoId": "W-20261202-T001"
+              },
+              {
+                "recordId": "W-20261202-T008",
+                "intoDate": "2026-12-01",
+                "intoId": "W-20261202-T008"
+              },
+              {
+                "recordId": "W-20261202-T010",
+                "intoDate": "2026-12-01",
+                "intoId": "W-20261202-T010"
+              },
+              {
+                "recordId": "W-20261202-T011",
+                "intoDate": "2026-12-01",
+                "intoId": "W-20261202-T011"
+              }
+            ],
+            "unavailable": {
+              "recordIds": [
+                "W-20261202-U001",
+                "W-20261202-U002"
+              ],
+              "reasons": [
+                {
+                  "reason": "답변 전 새 채팅 메시지",
+                  "recordIds": [
+                    "W-20261202-U001",
+                    "W-20261202-U002"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "platform": "whatsapp",
           "date": "2026-12-01",
           "status": "partial",
           "auditState": "source-availability-partial",
@@ -199049,7 +209384,7 @@ window.SUPERVISION_DATA = {
           "conversations": [],
           "issues": [],
           "followUps": [],
-          "reviewScope": "와츠앱 12월 1일 활동한 28방 중 25방의 질문과 답변을 확인해 상담 카드 40건을 만들었다. 답변 전 새 채팅 메시지 6건은 판정하지 않았다. 수신기에 남은 메시지만 읽었고 이 날짜의 전체 상담 수는 미확인이다. 이 중 7건은 문의한 날짜의 상담 카드에 합쳤다.",
+          "reviewScope": "와츠앱 12월 1일 활동한 28방 중 25방의 질문과 답변을 확인해 상담 카드 40건을 만들었다. 답변 전 새 채팅 메시지 6건은 판정하지 않았다. 수신기에 남은 메시지만 읽었고 이 날짜의 전체 상담 수는 미확인이다. 이 중 7건은 문의한 날짜의 상담 카드에 합쳤다. 이후 응답한 이 날짜 문의 4건을 추가했다.",
           "availabilityCoverage": {
             "targetDate": "2026-12-01",
             "observedAt": "2026-12-02T00:00:10.629Z",
@@ -199059,7 +209394,7 @@ window.SUPERVISION_DATA = {
             "observedCandidateCount": 28,
             "bodyRoomsOpened": 25,
             "actualBodyDateMembership": "confirmed-subset",
-            "reason": "수신기가 최근 24시간 안에 받은 메시지만 보관해 3시간마다 저장한 스냅샷(이 날짜와 겹치는 저장 13회, 마지막 저장 2026-12-02 09:00 KST)에 남은 메시지를 읽었다. 저장본이 이어지지 않은 구간은 없었다.",
+            "reason": "수신기가 최근 24시간 안에 받은 메시지만 보관해 3시간마다 저장한 스냅샷(이 날짜와 겹치는 저장 13회, 마지막 저장 2026-12-02 09:00 KST)에 남은 메시지를 읽었다. 저장본이 이어지지 않은 구간은 없었다. 이후 응답한 이 날짜 문의 4건을 추가했다.",
             "safetyNotes": [
               "저장된 대화에서 원문·화자·날짜를 대조한 메시지만 상담 카드에 연결했다.",
               "방 안에서 입력·전송·읽음 처리 없이 받은 메시지만 읽었다.",
@@ -200314,6 +210649,114 @@ window.SUPERVISION_DATA = {
               "targetDayState": "unknown",
               "targetDate": "2026-12-01",
               "hasOriginal": false
+            },
+            {
+              "id": "W-20261202-T001",
+              "country": null,
+              "consultationAt": "2026-12-01T15:22:58+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-01T15:22:58+09:00",
+                "lastAt": "2026-12-01T15:22:58+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-02T10:02:57+09:00",
+                "lastAt": "2026-12-02T10:02:59+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A2:Q2",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T008",
+              "country": null,
+              "consultationAt": "2026-12-01T20:12:31+09:00",
+              "language": "중국어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-01T20:12:31+09:00",
+                "lastAt": "2026-12-01T20:12:31+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T09:57:10+09:00",
+                "lastAt": "2026-12-02T09:57:10+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A12:Q12",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T010",
+              "country": null,
+              "consultationAt": "2026-12-01T22:23:56+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 2,
+                "firstAt": "2026-12-01T22:23:56+09:00",
+                "lastAt": "2026-12-01T22:25:42+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-02T09:59:31+09:00",
+                "lastAt": "2026-12-02T09:59:31+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A14:Q14",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "operating-only",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true
+            },
+            {
+              "id": "W-20261202-T011",
+              "country": null,
+              "consultationAt": "2026-12-01T22:31:34+09:00",
+              "language": "영어",
+              "sourceState": "observed",
+              "question": {
+                "state": "withheld-private",
+                "messageCount": 1,
+                "firstAt": "2026-12-01T22:31:34+09:00",
+                "lastAt": "2026-12-01T22:31:34+09:00"
+              },
+              "answer": {
+                "state": "withheld-private",
+                "messageCount": 3,
+                "firstAt": "2026-12-02T10:00:18+09:00",
+                "lastAt": "2026-12-02T10:00:36+09:00"
+              },
+              "verdict": "unreviewed",
+              "reason": "상담 카드에서 판정했다.",
+              "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A15:Q15",
+              "scopeNote": "대화 본문 확보. 원문과 한국어 번역은 제한 원장 행에 보관했다.",
+              "recordKind": "clinical",
+              "targetDayState": "confirmed",
+              "targetDate": "2026-12-01",
+              "hasOriginal": true
             }
           ],
           "qaReviewFinalization": {
@@ -201904,6 +212347,156 @@ window.SUPERVISION_DATA = {
                   }
                 ],
                 "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1041852505&range=A41:Q41"
+              },
+              {
+                "id": "W-20261202-T001",
+                "recordIds": [
+                  "W-20261202-T001"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "LDM",
+                "category": "시술 설명",
+                "verdict": "normal",
+                "reason": "가이드 01은 LDM을 초음파로 건조함·민감함·시술 후 피부 컨디션을 관리하는 장비라고 안내하며 담당자의 설명과 같은 방향이다. 날짜를 묻는 질문에는 어느 날짜를 말하는지 되물어 응대했다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Priscilla Liang · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "Hi what is LDM for ? And for which day?",
+                    "ko": "안녕하세요, LDM은 어떤 용도인가요? 그리고 어느 날에 하는 건가요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello!  LDM is a gentle ultrasound treatment that helps soothe sensitive skin, improve hydration, reduce redness, and support skin recovery. It can also be combined with other treatments on the same day to help calm your skin afterwards. 💗",
+                    "ko": "안녕하세요!  LDM은 민감한 피부를 진정시키고, 수분감을 개선하고, 붉은기를 줄이고, 피부 회복을 돕는 순한 초음파 관리입니다. 같은 날 다른 시술과 함께 받으면 시술 후 피부를 진정시키는 데에도 도움이 됩니다. 💗"
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "May I know which date you're referring to?",
+                    "ko": "어느 날짜를 말씀하시는 건지 알려 주시겠어요?"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A2:Q2"
+              },
+              {
+                "id": "W-20261202-T008",
+                "recordIds": [
+                  "W-20261202-T008"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "울쎄라·써마지",
+                "category": "시술 변경 경위 문의",
+                "verdict": "normal-ops",
+                "reason": "고객이 울쎄라 600샷과 써마지 300샷이 아니라 다른 구성으로 진행된 이유를 묻자 직원이 먼저 시술 기록과 일정을 확인한 뒤 답하겠다고 안내했고, 같은 날 확인 결과가 이어서 나갔다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Coyee · 방문 구분: 재진 (근거: \"我哋先幫您確認一下療程紀錄同安排\")"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "唔好意思呀 我想問下我唔係話做600超聲刀+ 300 鳳凰電波咩？ 點解掉轉左做嘅",
+                    "ko": "죄송한데요, 제가 울쎄라(초음파) 600샷 + 써마지(봉황전파) 300샷을 한다고 말하지 않았나요? 왜 서로 바꿔서 하신 건가요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "您好～唔好意思呀！我哋先幫您確認一下療程紀錄同安排，確認清楚後會再盡快回覆您，麻煩您稍等一下🙏🏻",
+                    "ko": "안녕하세요~ 죄송합니다! 먼저 시술 기록과 일정을 확인해 보고, 확인되는 대로 최대한 빨리 다시 답변드리겠습니다. 잠시만 기다려 주세요🙏🏻"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A12:Q12"
+              },
+              {
+                "id": "W-20261202-T010",
+                "recordIds": [
+                  "W-20261202-T010"
+                ],
+                "kind": "ops",
+                "country": null,
+                "procedure": "확인되지 않음",
+                "category": "인사·접수 양식",
+                "verdict": "normal-ops",
+                "reason": "고객이 짧은 인사와 접수 양식의 마지막 항목만 보내자 직원이 무엇을 도와드릴지 물었다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Melanie Tacson · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "h8",
+                    "ko": "h8(뜻이 분명하지 않은 짧은 글)"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "How you found us:",
+                    "ko": "저희를 알게 된 경로:"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello,  how may I help you ?",
+                    "ko": "안녕하세요, 무엇을 도와드릴까요?"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A14:Q14"
+              },
+              {
+                "id": "W-20261202-T011",
+                "recordIds": [
+                  "W-20261202-T011"
+                ],
+                "kind": "consult",
+                "country": null,
+                "procedure": "온다",
+                "category": "가격 문의",
+                "verdict": "image",
+                "reason": "직원이 얼굴 온다 가격 문의에 프로모션 가격표 이미지 2장과 안내 문장으로 답했다.",
+                "questionDate": "2026-12-01",
+                "finalReplyDate": "2026-12-02",
+                "customer": [
+                  {
+                    "note": "환자명: Peng Buenaobra-Agullo · 방문 구분: 확인되지 않음"
+                  },
+                  {
+                    "date": "2026-12-01",
+                    "original": "Hello how much for onda treatment for face pls?",
+                    "ko": "안녕하세요, 얼굴 온다 시술은 얼마인가요?"
+                  }
+                ],
+                "staff": [
+                  {
+                    "date": "2026-12-02",
+                    "original": "[image] 첨부 미리보기 미지원",
+                    "lang": "ko",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "[image] 첨부 미리보기 미지원",
+                    "lang": "ko",
+                    "image": true
+                  },
+                  {
+                    "date": "2026-12-02",
+                    "original": "Hello!  Here is our promotional price list for your reference.\nIf you have any questions or would like to make a reservation, please feel free to contact us anytime!",
+                    "ko": "안녕하세요!  참고하실 수 있도록 프로모션 가격표를 보내드립니다.\n문의가 있으시거나 예약을 원하시면 언제든지 편하게 연락해 주세요!"
+                  }
+                ],
+                "privateRecordUrl": "https://docs.google.com/spreadsheets/d/1633OOS-YLm2s0UdgWvg4bA_n798Bc3aElIy6ssyC4Sc/edit#gid=1073941043&range=A15:Q15"
               }
             ],
             "merged": [
@@ -253743,6 +264336,6 @@ window.SUPERVISION_DATA = {
   },
   "reportingCoverage": {
     "startDate": "2026-10-29",
-    "endDate": "2026-12-01"
+    "endDate": "2026-12-02"
   }
 };
